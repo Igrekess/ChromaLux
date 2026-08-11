@@ -1,4 +1,4 @@
-# ChromaLux Studio 0.6.8
+# ChromaLux Studio 0.7.2
 
 [English](#english) · [Français](#français)
 
