@@ -1,4 +1,4 @@
-# ChromaLux Studio 0.7.2
+# ChromaLux Studio 0.7.8
 
 [English](#english) · [Français](#français)
 
@@ -19,7 +19,7 @@ complementary foundations:
 - **SCS**, the tonal and chromatic processing domain shared by grading tools,
   perceptual masks, color probes, and scopes.
 
-ChromaLux 0.6.8 is an alpha version for Apple Silicon Macs running macOS 26
+ChromaLux 0.7.8 is an alpha version for Apple Silicon Macs running macOS 26
 Tahoe or later.
 
 ### HALO — reconstructing the RAW image
@@ -402,7 +402,7 @@ Detection or copying therefore does not guarantee decoding.
 
 ### Package contents
 
-- [ChromaLux-0.6.8.dmg](https://github.com/Igrekess/ChromaLux/releases/download/v0.6.8/ChromaLux-0.6.8.dmg) — signed, notarized, and stapled
+- [ChromaLux-0.7.8.dmg](https://github.com/Igrekess/ChromaLux/releases/download/v0.7.8/ChromaLux-0.7.8.dmg) — signed, notarized, and stapled
   macOS application;
 - [French User Guide](documentation_utilisateur/Guide-utilisateur-ChromaLux-FR.pdf);
 - [English User Guide](documentation_utilisateur/ChromaLux-User-Guide-EN.pdf);
@@ -504,7 +504,7 @@ Les mêmes repères sont utilisés par les outils de grading, les masques, les
 pipettes et les scopes, ce qui rend le résultat plus prévisible et plus facile
 à contrôler.
 
-### Fonctionnalités de ChromaLux 0.6.8
+### Fonctionnalités de ChromaLux 0.7.8
 
 #### Sessions, import et protection des originaux
 
@@ -671,7 +671,7 @@ film–laboratoire–scanner.
   fond, différence de despill et confiance.
 
 Le remplacement ChromaKey directement dans le Live View n’est pas une fonction
-de la 0.6.8.
+de la 0.7.8.
 
 Le DNG issu de Double exposition utilise actuellement une matrice générique
 sRGB-D65 ; la récupération du profil réel de chaque boîtier reste différée.
@@ -842,7 +842,7 @@ décodage.
 
 ### Contenu du paquet
 
-- [ChromaLux-0.6.8.dmg](https://github.com/Igrekess/ChromaLux/releases/download/v0.6.8/ChromaLux-0.6.8.dmg) — application macOS signée,
+- [ChromaLux-0.7.8.dmg](https://github.com/Igrekess/ChromaLux/releases/download/v0.7.8/ChromaLux-0.7.8.dmg) — application macOS signée,
   notarisée et agrafée ;
 - [Guide utilisateur en français](documentation_utilisateur/Guide-utilisateur-ChromaLux-FR.pdf) ;
 - [User Guide in English](documentation_utilisateur/ChromaLux-User-Guide-EN.pdf) ;
