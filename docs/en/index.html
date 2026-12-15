@@ -3,109 +3,140 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>ChromaLux 0.9.5 · macOS beta</title>
-<meta name="description" content="Your photographic darkroom on Mac. From RAW development to print, shape the light, colour and grain of your photographs.">
+<title>ChromaLux Studio · From sensor to eye</title>
+<meta name="description" content="ChromaLux is a photographic darkroom for Mac. Shape the light, give colours depth and develop a look for your series, from RAW to print.">
+<meta name="theme-color" content="#fafaf8">
+<link rel="icon" href="../assets/logo.png">
 <link rel="canonical" href="https://igrekess.github.io/ChromaLux/en/">
 <link rel="alternate" hreflang="fr" href="https://igrekess.github.io/ChromaLux/">
 <link rel="alternate" hreflang="en" href="https://igrekess.github.io/ChromaLux/en/">
-<link rel="icon" type="image/png" href="../assets/logo.png">
-<meta property="og:title" content="ChromaLux 0.9.5 · macOS beta">
-<meta property="og:description" content="Your photographic darkroom on Mac. From RAW development to print, shape the light, colour and grain of your photographs.">
-<meta property="og:image" content="https://igrekess.github.io/ChromaLux/assets/serie-tug.webp">
 <meta property="og:type" content="website">
+<meta property="og:site_name" content="ChromaLux Studio">
+<meta property="og:title" content="ChromaLux Studio · From sensor to eye">
+<meta property="og:description" content="ChromaLux is a photographic darkroom for Mac. Shape the light, give colours depth and develop a look for your series, from RAW to print.">
 <meta property="og:url" content="https://igrekess.github.io/ChromaLux/en/">
-<link rel="stylesheet" href="../style.css">
-<script src="../site.js" defer></script>
+<meta property="og:image" content="https://igrekess.github.io/ChromaLux/assets/serie-diner.webp">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="../assets/style.css">
+<link rel="stylesheet" href="../assets/experience.css">
+<link rel="stylesheet" href="../assets/laboratory.css">
+<link rel="stylesheet" href="../assets/public.css">
+<script src="../assets/app.js" defer></script>
+<script src="../assets/experience.js" defer></script>
+<script src="../assets/public.js" defer></script>
 </head>
-<body class="chroma">
+<body id="top">
 <a class="skip" href="#main">Skip to content</a>
-<header id="top" class="wrap">
- <a class="wordmark" href="#top"><img src="../assets/logo.png" alt="" class="mark" loading="eager" decoding="async"><span>ChromaLux</span></a>
- <nav><a href="#film">Film</a><a href="#studio">Studio</a><a href="#installation">Downloads</a></nav>
- <div class="util">
- <a class="language" lang="fr" href="../" aria-label="Français">FR</a>
- <a class="repo" href="https://github.com/Igrekess/ChromaLux">GitHub <svg aria-hidden="true" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
- </div>
-</header>
+<header class="header"><nav class="wrap nav" aria-label="Main navigation">
+<a class="brand" href="index.html"><img width="34" height="34" src="../assets/logo.png" alt=""><span class="wordmark">ChromaLux</span><span class="chip">beta 0.9.5</span></a>
+<button class="menu-button" aria-expanded="false" aria-controls="navlinks">Menu</button>
+<div class="navlinks" id="navlinks"><a href="application.html">The shoot</a><a href="couleur.html">Colour & HALO</a><a href="film.html">Darkroom</a><a href="editions.html">Standard & Pro</a><div class="language" aria-label="Language"><a lang="fr" hreflang="fr" href="../index.html">FR</a><a lang="en" hreflang="en" href="index.html" aria-current="true">EN</a></div></div>
+<a class="button cl-get" href="telechargement.html">Download <span aria-hidden="true">↓</span></a>
+</nav></header>
 <main id="main">
+        <section class="opening">
+          <div class="opening-photo">
+            <img src="../assets/serie-diner.webp" srcset="../assets/serie-diner-840.webp 840w, ../assets/serie-diner.webp 2500w" sizes="100vw" width="2500" height="1684" alt="A red booth by the window overlooking the sea." class="opening-image" loading="eager" fetchpriority="high" decoding="async">
+            <div class="wrap opening-copy">
+              <p class="eyebrow">RAW development for Mac</p>
+              <h1>From the sensor<br>to your eye,<br><span class="serif">closer to the light.</span></h1>
+              <p class="opening-lead">ChromaLux is a photographic darkroom for Mac. Shape the light, give colours depth and develop a look for your series, from RAW to print.</p>
+              <div class="actions">
+          <a class="button accent" id="play" href="../assets/film.mp4"><svg width="14" height="16" viewBox="0 0 14 16" aria-hidden="true"><path fill="currentColor" d="M1 1L13 8L1 15Z"/></svg>Watch the film · 59 s</a>
+          <a class="text-link" href="#voir">Compare renderings</a></div>
+            </div>
+            <span class="opening-credit">Fujifilm Superia Premium 400 · © Yan Senez</span>
+          </div>
+          <div class="wrap">
+          <div class="image-signature">
+            <h2><span class="serif">From your eye to your heart.</span></h2>
+            <p>Development that respects light and texture, leaving room for emotion.</p>
+          </div>
+          </div>
+        </section>
 
-<section class="wrap hero">
- <div class="intro">
-  <p class="eyebrow"><i></i> ChromaLux Studio &nbsp; / &nbsp; 0.9.5 beta</p>
-  <h1>From sensor to eye,<br><em>from eye to heart.</em></h1>
-  <p class="lede">Your photographic darkroom on Mac. From RAW development to print, shape the light, colour and grain of your photographs.</p>
-  <div class="cta"><a class="button primary" href="https://github.com/Igrekess/ChromaLux/releases/download/v0.9.5-beta/ChromaLux-0.9.5-beta.dmg"><svg aria-hidden="true" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v13m-5-5 5 5 5-5M4 16v5h16v-5"/></svg>Download DMG</a><button class="button quiet" id="play" aria-haspopup="dialog"><svg aria-hidden="true" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M6 3v18l14-9Z"/></svg>Watch film · 59 s</button></div>
-<p class="system">Apple silicon Mac &nbsp; · &nbsp; macOS 26+ &nbsp; · &nbsp; 297 MB</p>
-  <a class="pack" href="https://github.com/Igrekess/ChromaLux/releases/download/v0.9.5-beta/ChromaLux-Film-Pack-Essentials-0.9.5.clpack">Then install Film Essentials <svg aria-hidden="true" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v13m-5-5 5 5 5-5M4 16v5h16v-5"/></svg></a>
- </div>
- <div class="gallery" role="group" aria-label="Film simulations">
-   <div aria-live="polite"><figure data-slide="0"><img src="../assets/serie-tug.webp" alt="Tugboat at dusk." class="" loading="eager" decoding="async"><figcaption><span>01 / 03</span> Fujifilm Velvia 100 <span>© Yan Senez</span></figcaption></figure><figure data-slide="1" hidden><img src="../assets/serie-vegas.webp" alt="Las Vegas sign." class="" loading="lazy" decoding="async"><figcaption><span>02 / 03</span> Fujifilm 160 NPC Professional <span>© Yan Senez</span></figcaption></figure><figure data-slide="2" hidden><img src="../assets/serie-window.webp" alt="Light through a window in an abandoned building." class="" loading="lazy" decoding="async"><figcaption><span>03 / 03</span> Kodak Portra 160 <span>© Yan Senez</span></figcaption></figure></div>
-   <div class="arrows"><button data-shift="-1" aria-label="Previous photograph"><svg aria-hidden="true" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12H3m7 7-7-7 7-7"/></svg></button>
-   <button data-shift="1" aria-label="Next photograph"><svg aria-hidden="true" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12h18m-7-7 7 7-7 7"/></svg></button></div>
- </div>
-</section>
-<dialog id="player"><button id="close" aria-label="Close"><svg aria-hidden="true" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M5 5l14 14M19 5 5 19"/></svg></button>
-<video controls playsinline preload="none" src="../assets/film.mp4" aria-label="The photographic darkroom on Mac"></video></dialog>
-<section id="film" class="tone">
-<div class="wrap pairblock">
- <div class="compare widget">
-  <div class="layers">
-   <img src="../assets/serie-boat-digital.webp" alt="Digital photograph of the boat full of stuffed animals in Detroit." class="" loading="lazy" decoding="async">
-   <img src="../assets/serie-boat-match-paper.webp" alt="Portra simulation graded to match the scanned print." class="after" loading="lazy" decoding="async">
-   <span class="rail"><svg aria-hidden="true" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M8 7l-5 5 5 5m8-10 5 5-5 5"/></svg></span>
-   <input type="range" aria-label="Share of digital version" min="0" max="100" value="45" id="mix">
-   <span class="left">Digital</span><span class="right">Portra 160VC</span>
-  </div>
-  <figcaption>Drag the divider across the same digital exposure.</figcaption>
- </div>
- <div><p class="eyebrow">01 / The darkroom</p>
-  <h2>From negative<br><em>to paper.</em></h2>
-  <p>Select an emulsion, adjust the filters and paper grade, then try preflashing or solarisation. The simulator follows the stages of development and printing.</p>
-  <p>For this boat photographed in Detroit, Yan Senez adjusted the Portra 160VC simulation and the light leak by comparing them with a scan of his darkroom print.</p>
-  <a class="textlink" href="../assets/serie-boat-paper.webp">View the scanned print<svg aria-hidden="true" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
- </div>
-</div>
-</section>
-<section id="studio" class="wrap split ruled">
- <div><p class="eyebrow">02 / In the studio</p>
- <h2>Colour across<br><em>a series.</em></h2>
- <p>HALO develops the RAW file. The SCS colour space helps you refine a hue or invert a negative. Use Look to balance contrast, colour and pigment density.</p>
- <p>Build local adjustments in the node editor and connect several corrections to a single slider. Then review the whole series on a contact sheet.</p>
- <a class="textlink" href="https://github.com/Igrekess/ChromaLux/releases/download/v0.9.5-beta/ChromaLux-Presentation-EN.pdf">Illustrated presentation · 45 pages <svg aria-hidden="true" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v13m-5-5 5 5 5-5M4 16v5h16v-5"/></svg></a></div>
- <div><div class="switcher widget"><div class="modes"><button data-mode="0" aria-pressed="true">Film</button><button data-mode="1" aria-pressed="false">Nodes</button><button data-mode="2" aria-pressed="false">Look</button><button data-mode="3" aria-pressed="false">Contact sheet</button></div><a href="../assets/studio-095-film-en.webp" class="shot" data-panel="0"><img src="../assets/studio-095-film-en.webp" alt="Film simulator applied to the GOD cash register photograph" class="" loading="lazy" decoding="async"><span class="zoom"><svg aria-hidden="true" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></span></a><a href="../assets/studio-095-nodes-en.webp" class="shot" data-panel="1" hidden><img src="../assets/studio-095-nodes-en.webp" alt="Two grading branches in the node editor" class="" loading="lazy" decoding="async"><span class="zoom"><svg aria-hidden="true" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></span></a><a href="../assets/studio-095-look-en.webp" class="shot" data-panel="2" hidden><img src="../assets/studio-095-look-en.webp" alt="Controls in the Look workspace" class="" loading="lazy" decoding="async"><span class="zoom"><svg aria-hidden="true" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></span></a><a href="../assets/studio-095-contact-en.webp" class="shot" data-panel="3" hidden><img src="../assets/studio-095-contact-en.webp" alt="Images arranged on a contact sheet" class="" loading="lazy" decoding="async"><span class="zoom"><svg aria-hidden="true" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></span></a></div><p class="caption">Screenshots from 0.9.4 · Click to enlarge.</p></div>
-</section>
-<section class="grain tone">
- <div class="wrap pairblock">
-  <div><img src="../assets/serie-god-native.webp" alt="Grain at 100% on the blue metal of a cash register." class="grainpic" loading="lazy" decoding="async">
-   <figcaption>Agfa Vista 800 &nbsp; / &nbsp; Native crop · 672 × 448 px</figcaption></div>
-  <div><p class="eyebrow">03 / Texture</p>
-  <h2>Film grain,<br><em>up close.</em></h2>
-  <p>Follow the grain from the bright background into the blue metal. Open the detail to inspect the pixels at their native size.</p>
-  <a class="textlink" href="../assets/serie-god-native.webp">Open at 100%<svg aria-hidden="true" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a></div>
- </div>
-</section>
-<section id="installation" class="wrap split ruled">
- <div><p class="eyebrow">04 / Downloads</p>
-  <h2>Open your<br><em>darkroom.</em></h2>
-  <p>Drag ChromaLux to Applications, then open the Film Essentials pack. Only install the optional Nikon component if you shoot tethered with a Nikon camera.</p>
-  <p>Pro tools are available during the beta. Back up your originals and test on a copy of your session.</p>
-  <a class="textlink" href="https://github.com/Igrekess/ChromaLux/releases/tag/v0.9.5-beta">All files and checksums<svg aria-hidden="true" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
- </div>
- <div><a class="row" href="https://github.com/Igrekess/ChromaLux/releases/download/v0.9.5-beta/ChromaLux-0.9.5-beta.dmg"><span>ChromaLux Studio 0.9.5<small>Signed and notarized DMG · 297 MB</small></span><svg aria-hidden="true" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v13m-5-5 5 5 5-5M4 16v5h16v-5"/></svg></a>
- <a class="row" href="https://github.com/Igrekess/ChromaLux/releases/download/v0.9.5-beta/ChromaLux-Film-Pack-Essentials-0.9.5.clpack"><span>Film Essentials<small>78 stocks and 13 papers · 9.5 MB</small></span><svg aria-hidden="true" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v13m-5-5 5 5 5-5M4 16v5h16v-5"/></svg></a>
- <a class="row" href="https://github.com/Igrekess/ChromaLux/releases/download/v0.9.5-beta/Installer-ChromaLux.pdf"><span>Installation guide in French<small>PDF · 7 pages</small></span><svg aria-hidden="true" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v13m-5-5 5 5 5-5M4 16v5h16v-5"/></svg></a>
- <a class="row" href="https://raw.githubusercontent.com/Igrekess/ChromaLux/main/documentation_utilisateur/ChromaLux-User-Guide-EN.pdf"><span>Illustrated guide<small>0.9.4 · PDF · 258 pages</small></span><svg aria-hidden="true" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v13m-5-5 5 5 5-5M4 16v5h16v-5"/></svg></a>
- <a class="row" href="https://github.com/Igrekess/ChromaLux/blob/main/documentation_utilisateur/ChromaLux-0.9.5.md"><span>0.9.5 supplement<small>Light leaks and provenance</small></span><svg aria-hidden="true" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
- <a class="row" href="https://github.com/Igrekess/ChromaLux/releases/download/v0.9.5-beta/Portrait-doux.clsnodes"><span>Portrait doux<small>Node editor recipe</small></span><svg aria-hidden="true" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v13m-5-5 5 5 5-5M4 16v5h16v-5"/></svg></a>
- </div>
-</section>
+        <section class="section wrap experience" id="voir"><div class="section-head"><div><p class="eyebrow">Start by looking</p><h2>One adjustment.<br><span class="serif">See what changes.</span></h2></div><p>Switch between renderings and follow one detail at a time, from the red of a drum to the cables of a tower.</p></div><div class="example-nav" role="group" aria-label="Choose an example" hidden><button type="button" data-example="look" aria-controls="example-look" aria-pressed="true">Shape colour<small>Look</small></button><button type="button" data-example="light" aria-controls="example-light" aria-pressed="false">Brighten<small>Simplex Color Space</small></button><button type="button" data-example="texture" aria-controls="example-texture" aria-pressed="false">Look at texture<small>HALO</small></button><button type="button" data-example="darkroom" aria-controls="example-darkroom" aria-pressed="false">Explore film<small>ChromaLux Film</small></button></div><article class="example-panel" id="example-look"><div class="example-copy"><p class="eyebrow">Look</p><h3>Richer colour.<br><span class="serif">Deeper tones.</span></h3><p>Look at the red drum on the left and the teal in the foreground. Switch between the two views. Colour increases saturation. Pigment adds density to vivid colours.</p><p class="example-benefit">Use a handful of controls in Look to give a whole series a consistent feel.</p><a class="text-link" href="application.html#look">Explore the Look activity</a></div><div class="example-visual"><div class="render-demo " data-default="1"><div class="render-controls" role="group" aria-label="Choose a rendering" hidden><button type="button" data-render="0" aria-pressed="false" aria-controls="look-view">Starting point</button><button type="button" data-render="1" aria-pressed="true" aria-controls="look-view">Colour +28 · Pigment +65</button></div><div class="render-frames" id="look-view"><figure data-frame="0"><img src="../assets/barrels-neutral.jpg" srcset="../assets/barrels-neutral-840.webp 840w, ../assets/barrels-neutral.jpg 2200w" sizes="(max-width: 800px) 94vw, 760px" width="2200" height="1468" alt="Rusted drums before colour adjustments" class="" loading="lazy" decoding="async"><figcaption>Starting point</figcaption></figure><figure data-frame="1"><img src="../assets/barrels.jpg" srcset="../assets/barrels-840.webp 840w, ../assets/barrels.jpg 2200w" sizes="(max-width: 800px) 94vw, 760px" width="2200" height="1468" alt="Same drums with denser reds and blues" class="" loading="lazy" decoding="async"><figcaption>Colour +28 · Pigment +65</figcaption></figure></div></div><details class="example-conditions"><summary>What this example shows</summary><p>Two ChromaLux renderings of the same Nikon D800 RAW with the same exposure (+1.5 EV). The second view uses the creative response in Look. The browser applies no colour filter.</p></details></div></article><article class="example-panel" id="example-light"><div class="example-copy"><p class="eyebrow">Simplex Color Space</p><h3>Change the light.<br><span class="serif">Keep hold of the colour.</span></h3><p>Switch from the starting point to a brighter exposure. Follow the colour patches and the grey row: only the exposure setting has changed.</p><p class="example-benefit">SCS separates light and colour to limit adjustments that call for further corrections.</p><a class="text-link" href="couleur.html">Understand the two stages of SCS</a></div><div class="example-visual"><div class="render-demo " data-default="0"><div class="render-controls" role="group" aria-label="Choose a rendering" hidden><button type="button" data-render="0" aria-pressed="true" aria-controls="light-view">Starting point</button><button type="button" data-render="1" aria-pressed="false" aria-controls="light-view">Brighten by 1 stop</button></div><div class="render-frames" id="light-view"><figure data-frame="0"><img src="../assets/chart-sg-d850-minus1.jpg" srcset="../assets/chart-sg-d850-minus1-840.webp 840w, ../assets/chart-sg-d850-minus1.jpg 1800w" sizes="(max-width: 800px) 94vw, 760px" width="1800" height="1200" alt="ColorChecker Digital SG chart: starting exposure" class="" loading="lazy" decoding="async"><figcaption>Starting point</figcaption></figure><figure data-frame="1"><img src="../assets/chart-sg-d850-0.jpg" srcset="../assets/chart-sg-d850-0-840.webp 840w, ../assets/chart-sg-d850-0.jpg 1800w" sizes="(max-width: 800px) 94vw, 760px" width="1800" height="1200" alt="Same RAW, exposure increased by one stop in ChromaLux" class="" loading="lazy" decoding="async"><figcaption>Brighten by 1 stop</figcaption></figure></div></div><details class="example-conditions"><summary>What this example shows</summary><p>Two exports of the same Nikon D850 RAW photograph of a ColorChecker Digital SG chart, rendered in ChromaLux 0.9.3. Exposure −1 then 0 EV; white balance and all other settings unchanged. The browser displays the exports without recalculating colour. A visual example does not establish invariance across all images, particularly at clipping.</p></details></div></article><article class="example-panel" id="example-texture"><div class="example-copy"><p class="eyebrow">HALO</p><h3>Texture,<br><span class="serif">up close.</span></h3><p>Switch between the unsharpened starting point and factory sharpening. Follow the cables and the steel lattice against the sky. Then look at the even areas between the lines.</p><p class="example-benefit">HALO aims for a calm starting image, with less noise and false colour. Sharpness follows, as you choose.</p><a class="text-link" href="halo.html">See more details with HALO</a></div><div class="example-visual"><div class="render-demo render-crop" data-default="0"><div class="render-controls" role="group" aria-label="Choose a rendering" hidden><button type="button" data-render="0" aria-pressed="true" aria-controls="texture-view">No sharpening</button><button type="button" data-render="1" aria-pressed="false" aria-controls="texture-view">Factory sharpening</button></div><div class="render-frames" id="texture-view"><figure data-frame="0"><img src="../assets/G05_roi01_cls0.jpg" width="480" height="480" alt="Lattice tower · ChromaLux without sharpening" class="" loading="lazy" decoding="async"><figcaption>No sharpening</figcaption></figure><figure data-frame="1"><img src="../assets/G05_roi01_cls.jpg" width="480" height="480" alt="Same tower · ChromaLux with factory sharpening" class="" loading="lazy" decoding="async"><figcaption>Factory sharpening</figcaption></figure></div></div><details class="example-conditions"><summary>What this example shows</summary><p>480 × 480-pixel crop from a photograph by Yan Senez, developed in ChromaLux 0.9.0 beta r5 with Natural rendering, without sharpening, then with the 200% factory sharpening. Shown at 100% on larger screens, reduced on mobile. The browser displays the exports without recalculation. Results vary by scene and sensor.</p></details></div></article><article class="example-panel" id="example-darkroom"><div class="example-copy"><p class="eyebrow">ChromaLux Film</p><h3>A film stock.<br><span class="serif">Then your print.</span></h3><p>From the digital starting point to four film stocks: Pro 400H and Portra 160 colour negative, HP5 Plus black and white, Ektachrome E100 slide. Look at the light in the sky, the boat’s colours and the texture of the stuffed animals.</p><p class="example-benefit">Film, development, grain, paper: stages and controls to build your interpretation.</p><a class="text-link" href="film.html">Explore the ChromaLux Film darkroom</a></div><div class="example-visual"><div class="render-demo " data-default="2"><div class="render-controls" role="group" aria-label="Choose a rendering" hidden><button type="button" data-render="0" aria-pressed="false" aria-controls="darkroom-view">Digital starting point</button><button type="button" data-render="1" aria-pressed="false" aria-controls="darkroom-view">Simulation · Pro 400H</button><button type="button" data-render="2" aria-pressed="true" aria-controls="darkroom-view">Simulation · Portra 160</button><button type="button" data-render="3" aria-pressed="false" aria-controls="darkroom-view">Simulation · HP5 Plus</button><button type="button" data-render="4" aria-pressed="false" aria-controls="darkroom-view">Simulation · Ektachrome E100</button></div><div class="render-frames" id="darkroom-view"><figure data-frame="0"><img src="../assets/film-093-boat-digital.webp" srcset="../assets/film-093-boat-digital-840.webp 840w, ../assets/film-093-boat-digital.webp 1920w" sizes="(max-width: 800px) 94vw, 760px" width="1920" height="1281" alt="Boat with stuffed animals · Nikon D800" class="" loading="lazy" decoding="async"><figcaption>Digital starting point</figcaption></figure><figure data-frame="1"><img src="../assets/film-093-boat-pro400h.webp" srcset="../assets/film-093-boat-pro400h-840.webp 840w, ../assets/film-093-boat-pro400h.webp 1920w" sizes="(max-width: 800px) 94vw, 760px" width="1920" height="1281" alt="Boat with stuffed animals · ChromaLux Film · Fujifilm Pro 400H" class="" loading="lazy" decoding="async"><figcaption>Simulation · Pro 400H</figcaption></figure><figure data-frame="2"><img src="../assets/film-093-boat-portra160.webp" srcset="../assets/film-093-boat-portra160-840.webp 840w, ../assets/film-093-boat-portra160.webp 1920w" sizes="(max-width: 800px) 94vw, 760px" width="1920" height="1281" alt="Boat with stuffed animals · ChromaLux Film · Kodak Portra 160" class="" loading="lazy" decoding="async"><figcaption>Simulation · Portra 160</figcaption></figure><figure data-frame="3"><img src="../assets/film-093-boat-hp5.webp" srcset="../assets/film-093-boat-hp5-840.webp 840w, ../assets/film-093-boat-hp5.webp 1920w" sizes="(max-width: 800px) 94vw, 760px" width="1920" height="1281" alt="Boat with stuffed animals · ChromaLux Film · Ilford HP5 Plus" class="" loading="lazy" decoding="async"><figcaption>Simulation · HP5 Plus</figcaption></figure><figure data-frame="4"><img src="../assets/film-093-boat-e100.webp" srcset="../assets/film-093-boat-e100-840.webp 840w, ../assets/film-093-boat-e100.webp 1920w" sizes="(max-width: 800px) 94vw, 760px" width="1920" height="1281" alt="Boat with stuffed animals · ChromaLux Film · Kodak Ektachrome E100" class="" loading="lazy" decoding="async"><figcaption>Simulation · Ektachrome E100</figcaption></figure></div></div><details class="example-conditions"><summary>What this example shows</summary><p>One Nikon D800 RAW developed in ChromaLux 0.9.3. Each Film Essentials simulation combines a stock with its development and print settings. The Film page also shows a digitised 6×9 negative of the same scene.</p></details></div></article></section>
+        <section class="section wrap lab-paths" aria-label="Two ways to work with film"><article><p class="eyebrow">ChromaLux Film</p><h2>Create<br>a film rendering.</h2><p>Start from a digital RAW file. Choose a film, shape its development and interpret the print.</p><a class="text-link" href="film.html">Explore film simulation</a></article><article><p class="eyebrow">Negatives · Pro</p><h2>Rediscover<br>your photographs on film.</h2><p>Start from a camera capture of a negative. Analyse its base, reveal the positive and choose its balance.</p><a class="text-link" href="negatifs.html">Explore negative inversion</a></article></section>
 
-<section class="feedback wrap">
- <div><h2>Beta feedback?</h2><p>Issues are public. Keep photos, registries and keys private.</p></div>
- <a class="button primary" href="https://github.com/Igrekess/ChromaLux/issues/new/choose">Send feedback<svg aria-hidden="true" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
-</section>
-</main>
-<footer class="wrap"><span>© 2026 Yan Senez &nbsp; / &nbsp; ChromaLux</span>
-<a href="https://igrekess.github.io/REMANENCE-Beta/en/">REMANENCE <svg aria-hidden="true" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
-<a href="#top">Back to top ↑</a></footer>
+        <section class="cl-compare" id="film"><div class="wrap cl-grid">
+        <div class="cl-intro"><p class="eyebrow">Detroit · Kodak Portra 160VC</p>
+        <h2>One boat,<br><span class="serif">two readings.</span></h2>
+        <p>The grass looks warmer in the print. The pink sky stands out in the inverted negative. I graded the same digital RAW twice to match those colours and drew the light leak in ChromaLux.</p>
+        <p class="cl-note">Pick a film reference and drag the divider to compare it with my simulation on the right.</p>
+        <a class="text-link" href="film.html#portra">Explore both grades</a></div>
+        <figure><div class="cl-switch" role="group" aria-label="Film reference" hidden><button type="button" data-pair="0" aria-pressed="true" aria-controls="pair-0">Print</button><button type="button" data-pair="1" aria-pressed="false" aria-controls="pair-1">Negative</button></div>
+        <div class="cl-layers"><div class="cl-pair" id="pair-0" ><img src="../assets/serie-boat-match-paper.webp" srcset="../assets/serie-boat-match-paper-840.webp 840w, ../assets/serie-boat-match-paper.webp 1950w" sizes="(max-width: 850px) 100vw, 760px" width="1950" height="1302" alt="Simulation graded to match the reference" class="" loading="lazy" decoding="async"><img src="../assets/serie-boat-paper.webp" srcset="../assets/serie-boat-paper-840.webp 840w, ../assets/serie-boat-paper.webp 1950w" sizes="(max-width: 850px) 100vw, 760px" width="1950" height="1261" alt="Scanned print" class="reference" loading="lazy" decoding="async"><span>Scanned print</span><span>ChromaLux</span></div><div class="cl-pair" id="pair-1" hidden><img src="../assets/serie-boat-match-neg.webp" srcset="../assets/serie-boat-match-neg-840.webp 840w, ../assets/serie-boat-match-neg.webp 1950w" sizes="(max-width: 850px) 100vw, 760px" width="1950" height="1302" alt="Simulation graded to match the reference" class="" loading="lazy" decoding="async"><img src="../assets/serie-boat-neg.webp" srcset="../assets/serie-boat-neg-840.webp 840w, ../assets/serie-boat-neg.webp 1950w" sizes="(max-width: 850px) 100vw, 760px" width="1950" height="1354" alt="Inverted negative" class="reference" loading="lazy" decoding="async"><span>Inverted negative</span><span>ChromaLux</span></div><div class="cl-divider" aria-hidden="true"><span>‹ ›</span></div>
+        <input id="mix" type="range" min="0" max="100" value="50" aria-label="Film reference coverage"></div>
+        <figcaption>Separate exposures with slightly different framing. Profile from the Film Base pack.</figcaption></figure>
+        </div></section><section class="section wrap ethos" id="philosophie">
+          <div><p class="eyebrow">Why ChromaLux</p><h2>Find a direct<br><span class="serif">relationship with the image.</span></h2>
+          <p class="signature"><strong>Yan Senez</strong><br>Photographer, retoucher and colourist<br>Image processing expert</p></div>
+          <div><blockquote>“I put filters on my lenses and tried vintage glass. I played with curves in Lab, in RGB, in split light… but I never quite found the connection I had with an image when I worked with film.”</blockquote>
+          <p>After twenty years of working with images, I designed ChromaLux. I wanted the freedom of the darkroom again. How deep should the blue of evening become? How much light should remain in the window?</p>
+          <p>For me, mathematics and a photographer’s eye go hand in hand. In SCS, light and colour proportions have their own coordinates. I can open up a shadow and keep the blue I saw in it.</p></div>
+        </section>
+
+        <section class="wrap twilight" aria-label="Two photographs at dusk">
+          <div><figure class="plate"><a data-zoom href="../assets/serie-left.webp"><img src="../assets/serie-left.webp" srcset="../assets/serie-left-840.webp 840w, ../assets/serie-left.webp 1313w" sizes="45vw" width="1313" height="1951" alt="A curved façade against the blue of dusk." class="" loading="lazy" decoding="async"></a></figure><figure class="plate"><a data-zoom href="../assets/serie-right.webp"><img src="../assets/serie-right.webp" srcset="../assets/serie-right-840.webp 840w, ../assets/serie-right.webp 1313w" sizes="45vw" width="1313" height="1951" alt="The last orange light in a narrow street." class="" loading="lazy" decoding="async"></a></figure></div>
+          <p>Daylight fades. The blue remains. <span>Two photographs with a Fujifilm Pro 800 simulation · © Yan Senez</span></p>
+        </section>
+        <section class="section wrap" id="seance"><div class="section-head"><div><p class="eyebrow">A photograph belongs to a shoot</p><h2>From brief to print.<br><span class="serif">Keep the thread.</span></h2></div><p>Preparing instructions, identifying images, building a selection, delivering and backing up: ChromaLux also handles the work around image development.</p></div>
+          <div id="studio"><div class="cl-switch" role="group" aria-label="Studio views" hidden><button type="button" data-mode="look" aria-controls="studio-look" aria-pressed="true">Look</button><button type="button" data-mode="film" aria-controls="studio-film" aria-pressed="false">Film</button><button type="button" data-mode="nodes" aria-controls="studio-nodes" aria-pressed="false">Nodes</button><button type="button" data-mode="contact" aria-controls="studio-contact" aria-pressed="false">Contact sheet</button></div><div id="studio-look" data-panel="look" ><figure class="studio-screen"><a href="../assets/studio-095-look-en.webp" data-zoom><img src="../assets/studio-095-look-en.webp" srcset="../assets/studio-095-look-en-840.webp 840w, ../assets/studio-095-look-en.webp 2060w" sizes="(max-width: 1380px) 94vw, 1280px" width="2060" height="1160" alt="The GOD cash register with an Agfa Vista 800 simulation. Graded by Yan Senez." class="" loading="lazy" decoding="async"><span>Enlarge</span></a><figcaption>The GOD cash register with an Agfa Vista 800 simulation. Graded by Yan Senez.</figcaption></figure></div><div id="studio-film" data-panel="film" hidden><figure class="studio-screen"><a href="../assets/studio-095-film-en.webp" data-zoom><img src="../assets/studio-095-film-en.webp" srcset="../assets/studio-095-film-en-840.webp 840w, ../assets/studio-095-film-en.webp 2060w" sizes="(max-width: 1380px) 94vw, 1280px" width="2060" height="1160" alt="From choosing a film stock to the final print in ChromaLux Film." class="" loading="lazy" decoding="async"><span>Enlarge</span></a><figcaption>From choosing a film stock to the final print in ChromaLux Film.</figcaption></figure></div><div id="studio-nodes" data-panel="nodes" hidden><figure class="studio-screen"><a href="../assets/studio-095-nodes-en.webp" data-zoom><img src="../assets/studio-095-nodes-en.webp" srcset="../assets/studio-095-nodes-en-840.webp 840w, ../assets/studio-095-nodes-en.webp 2060w" sizes="(max-width: 1380px) 94vw, 1280px" width="2060" height="1160" alt="Two branches of the recipe handle the red lettering and blue metal." class="" loading="lazy" decoding="async"><span>Enlarge</span></a><figcaption>Two branches of the recipe handle the red lettering and blue metal.</figcaption></figure></div><div id="studio-contact" data-panel="contact" hidden><figure class="studio-screen"><a href="../assets/studio-095-contact-en.webp" data-zoom><img src="../assets/studio-095-contact-en.webp" srcset="../assets/studio-095-contact-en-840.webp 840w, ../assets/studio-095-contact-en.webp 1640w" sizes="(max-width: 1380px) 94vw, 1280px" width="1640" height="924" alt="All eighteen photographs in a single contact sheet." class="" loading="lazy" decoding="async"><span>Enlarge</span></a><figcaption>All eighteen photographs in a single contact sheet.</figcaption></figure></div></div>
+          <nav class="workflow journey-links" aria-label="Stages of the shoot"><a href="application.html#import">Import</a><a href="application.html#look">Look</a><a href="application.html#brief">Brief</a><a href="application.html#metadata">Metadata</a><a href="application.html#develop">Development</a><a href="application.html#contact">Contact sheet</a><a href="application.html#print">Print</a><a href="application.html#backup">Backup</a></nav>
+        </section>
+
+        <section class="section wrap production"><div class="section-head"><div><p class="eyebrow">Tools around your vision</p><h2>The intent, the images,<br>and everything around them.</h2></div><p>An instruction stays with its photograph. Credits become a caption. A selection becomes a contact sheet. The work of the shoot can be preserved alongside the originals.</p></div>
+          <div class="production-layout"><div class="contact-figure"><figure class="studio-screen"><a href="../assets/studio-095-contact-en.webp" data-zoom><img src="../assets/studio-095-contact-en.webp" srcset="../assets/studio-095-contact-en-840.webp 840w, ../assets/studio-095-contact-en.webp 1640w" sizes="(max-width: 1380px) 94vw, 1280px" width="1640" height="924" alt="Eighteen photographs from the shoot on a single contact sheet." class="" loading="lazy" decoding="async"><span>Enlarge</span></a><figcaption>Eighteen photographs from the shoot on a single contact sheet.</figcaption></figure>
+            <p><a class="text-link" href="application.html">Explore all the tools for your shoot</a></p>
+          </div><div class="production-tools"><details class="production-tool" open>
+            <summary><span>Brief</span><small>Draw it, say it, show it.</small></summary>
+            <div><p>Mark an area, type or dictate an instruction, attach a reference. Your intent stays with the photograph, ready for retouching and production discussions.</p><a class="text-link" href="application.html#brief">Explore this tool</a></div>
+            </details><details class="production-tool" >
+            <summary><span>Metadata</span><small>Credit, name, find.</small></summary>
+            <div><p>Client, series, team, copyright, titles and keywords: describe the production and its images. Reuse this information in file naming and contact sheet captions.</p><a class="text-link" href="application.html#metadata">Explore this tool</a></div>
+            </details><details class="production-tool" >
+            <summary><span>Contact sheet</span><small>Select, arrange, present.</small></summary>
+            <div><p>Build a contact sheet from your developed images. Choose the grid, margins, colour profile, captions and logo to prepare a presentation of your work.</p><a class="text-link" href="application.html#contact">Explore this tool</a></div>
+            </details><details class="production-tool" >
+            <summary><span>Print</span><small>Soft-proof, lay out, print.</small></summary>
+            <div><p>Prepare a page, choose your ICC profile and inspect the soft proof. Set grain and sharpening at output size, then print or export the file for your lab.</p><a class="text-link" href="application.html#print">Explore this tool</a></div>
+            </details><details class="production-tool" >
+            <summary><span>Backup</span><small>Copy, verify, preserve · Pro</small></summary>
+            <div><p>With ChromaLux Pro, back up your session to several drives, including its images, adjustments and documents. Verify copies and review the history while you keep working.</p><a class="text-link" href="application.html#backup">Explore this tool</a></div>
+            </details></div></div>
+        </section>
+
+        <section class="section wrap folio" aria-label="Photographs by Yan Senez">
+          <div class="section-head"><h2>From one blue<br><span class="serif">to the next.</span></h2>
+          <p>A postcard sky, an almost white horizon, evening settling over the harbour. In these three photographs, Yan Senez gives blue a different weight each time.</p></div>
+          <div class="folio-strip">
+            <figure class="plate"><a data-zoom href="../assets/serie-pier.webp"><img src="../assets/serie-pier.webp" srcset="../assets/serie-pier-840.webp 840w, ../assets/serie-pier.webp 1313w" sizes="(max-width: 800px) 92vw, 550px" width="1313" height="1951" alt="A figure on the pier and a bird against a pale sky." class="" loading="lazy" decoding="async"></a><figcaption>Fujifilm Pro 800</figcaption></figure>
+            <figure class="plate"><a data-zoom href="../assets/serie-vegas.webp"><img src="../assets/serie-vegas.webp" srcset="../assets/serie-vegas-840.webp 840w, ../assets/serie-vegas.webp 1950w" sizes="(max-width: 800px) 92vw, 550px" width="1950" height="1313" alt="Red lettering on the Las Vegas sign against a blue sky." class="" loading="lazy" decoding="async"></a><figcaption>Fujifilm 160 NPC Professional</figcaption></figure>
+            <figure class="plate"><a data-zoom href="../assets/serie-tug.webp"><img src="../assets/serie-tug.webp" srcset="../assets/serie-tug-840.webp 840w, ../assets/serie-tug.webp 1950w" sizes="(max-width: 800px) 92vw, 550px" width="1950" height="1314" alt="Evening blue settles over a tugboat." class="" loading="lazy" decoding="async"></a><figcaption>Fujifilm Velvia 100</figcaption></figure>
+          </div>
+          <p class="plate-note">Some of these film simulations come from earlier versions of the catalogue.</p>
+        </section>
+        <section class="section wrap"><div class="section-head"><div><p class="eyebrow">Two editions, one philosophy</p><h2>Free Standard.<br>Open Pro beta.</h2></div><div><p>Standard is free. Version 0.9.5 includes Pro through 14 January 2027. After that, ChromaLux continues to run in Standard without a licence key.</p><div class="actions"><a class="text-link" href="editions.html">Explore the editions</a></div></div></div></section>
+
+        <section class="section dark" id="installation"><div class="wrap cl-grid">
+          <div><p class="eyebrow">ChromaLux Studio · 0.9.5 beta</p>
+          <h2>Your turn.<br><span class="serif">Your photographs.</span></h2>
+          <p>Apple silicon Mac · macOS 26 or later</p>
+          <a class="text-link" href="telechargement.html">Installation, guides and resources</a></div>
+          <div class="cl-links"><a href="https://github.com/Igrekess/ChromaLux/releases/download/v0.9.5-beta/ChromaLux-0.9.5-beta.dmg"><span><strong>ChromaLux Studio</strong><small>Mac app · 297 MB</small></span><span aria-hidden="true">↓</span></a><a href="https://github.com/Igrekess/ChromaLux/releases/download/v0.9.5-beta/ChromaLux-Film-Pack-Essentials-0.9.5.clpack"><span><strong>Film Essentials</strong><small>78 film stocks, 13 papers · 9.5 MB</small></span><span aria-hidden="true">↓</span></a><a href="https://github.com/Igrekess/ChromaLux/releases/download/v0.9.5-beta/ChromaLux-Presentation-EN.pdf"><span><strong>Presentation</strong><small>English PDF · 28 MB</small></span><span aria-hidden="true">↓</span></a></div>
+        </div></section>
+        <dialog id="player" aria-label="ChromaLux introduction">
+          <div><a href="https://github.com/Igrekess/ChromaLux/releases/download/v0.9.5-beta/ChromaLux-59s.mp4">Full resolution film</a><button type="button" id="close" autofocus>Close ×</button></div>
+          <video controls playsinline preload="none" src="../assets/film.mp4"></video>
+        </dialog></main>
+<footer class="footer"><div class="wrap"><div class="footer-top">
+<a class="brand" href="index.html"><span class="wordmark">ChromaLux</span></a>
+<div class="footer-links">
+<a href="application.html">The shoot</a><a href="couleur.html">SCS</a><a href="halo.html">HALO</a>
+<a href="film.html">Film</a><a href="negatifs.html">Negatives</a><a href="editions.html">Standard & Pro</a>
+<a href="telechargement.html#guides">Guides</a><a href="https://github.com/Igrekess/ChromaLux/releases/download/v0.9.5-beta/ChromaLux-Presentation-EN.pdf">Presentation PDF</a>
+<a href="https://github.com/Igrekess/ChromaLux">GitHub ↗</a><a href="mailto:yan.senez@gmail.com">Contact</a>
+</div></div>
+<small>ChromaLux Studio and photographs © 2026 Yan Senez. Proprietary software. Film Essentials is distributed under CC BY-SA 4.0.</small>
+</div></footer>
 </body></html>

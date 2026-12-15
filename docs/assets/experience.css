@@ -1,0 +1,45 @@
+/* Photograph first, then the gesture and its explanation. */
+.hero-philosophy{padding-top:58px}
+.hero-philosophy .hero-copy{margin-bottom:36px}
+.hero-philosophy h1{font-size:clamp(46px,4.7vw,68px)}
+.hero-philosophy .hero-context{font-size:17px;line-height:1.65}
+.experience{scroll-margin-top:24px}
+.example-nav{display:flex;border-bottom:1px solid var(--line);gap:36px;margin-bottom:42px}
+.example-nav button{border:0;border-bottom:3px solid transparent;background:none;color:var(--muted);text-align:left;padding:15px 0 18px;font-size:19px}
+.example-nav button small{display:block;font-size:14px;margin-top:4px;font-weight:400}
+.example-nav button[aria-pressed=true]{color:var(--ink);border-bottom-color:var(--accent)}
+.example-panel{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.65fr);gap:65px;align-items:start;padding:15px 0 35px}
+.example-panel[hidden],.render-frames figure[hidden],[hidden]{display:none!important}
+.example-copy{padding-top:10px}
+.example-copy h3{font-size:clamp(30px,3vw,43px);line-height:1.15;font-weight:400;letter-spacing:-.035em;margin-bottom:24px}
+.example-copy p{color:var(--muted)}
+.example-copy .eyebrow{font-size:13px}
+.example-benefit{border-left:2px solid var(--accent);padding-left:18px;font-size:16px;margin:25px 0}
+.render-controls{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:16px}
+.render-controls button{font-size:14px;border:1px solid #b6bcb3;background:transparent;color:var(--ink);padding:10px 15px;border-radius:3px;min-height:44px}
+.render-controls button[aria-pressed=true]{background:var(--ink);border-color:var(--ink);color:white}
+.render-frames{background:var(--soft)}
+.render-frames img{width:100%;height:auto;aspect-ratio:3/2;object-fit:contain}
+.render-frames figcaption{padding:10px 16px;font-size:14px;color:var(--muted)}
+.render-crop .render-frames img{width:480px;max-width:100%;aspect-ratio:1;object-fit:contain;margin:auto}
+.example-conditions{padding:14px 0 0;margin-top:10px;border-bottom:0}
+.example-conditions summary{font-size:14px;font-weight:400}
+.example-conditions p{font-size:14px;margin:14px 0 0;color:var(--muted)}
+.beta-invitation .section-head{align-items:center;margin-bottom:45px}
+.beta-invitation .section-head p{font-size:18px;line-height:1.75}
+.beta-invitation .section-head .eyebrow{font-size:13px;margin-bottom:20px}
+.beta-invitation .section-head .beta-terms{font-size:14px}
+.beta-route{display:flex;gap:22px;flex-wrap:wrap;border-top:1px solid #ffffff35;padding-top:23px;margin-bottom:18px;font-size:15px}
+.beta-route span+span{padding-left:22px;border-left:1px solid #ffffff35}
+.beta-invitation .micro{font-size:13px}
+@media(max-width:1050px){.example-panel{gap:30px}.example-nav{gap:25px}}
+@media(max-width:800px){.hero-philosophy{padding-top:40px}.hero-philosophy h1{font-size:clamp(42px,8vw,62px)}.example-panel{grid-template-columns:1fr;gap:22px}.example-visual{order:-1}.example-nav{gap:0;justify-content:space-between;margin-bottom:25px}.example-nav button{font-size:15px;max-width:33%;padding-right:8px;line-height:1.45}.example-nav button small{font-size:12px}.example-copy{padding-top:0}.example-copy h3{font-size:34px}.render-controls button{padding:10px 12px}.beta-route{flex-direction:column;gap:12px}.beta-route span+span{border:0;padding-left:0}.beta-invitation .section-head{gap:28px}}
+.example-nav{flex-wrap:wrap;column-gap:clamp(15px,3vw,50px)}
+.example-copy .eyebrow{font-size:.875rem}
+.portrait-example{padding-top:40px}
+@media(max-width:800px){
+ .example-nav{display:grid;grid-template-columns:1fr 1fr;gap:0 16px}
+ .example-nav button{max-width:none;padding:12px 0}
+ .example-nav button small{font-size:.8125rem}
+ .portrait-example{padding-top:16px}
+}
