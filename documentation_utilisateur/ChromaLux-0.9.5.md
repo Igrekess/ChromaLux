@@ -1,6 +1,6 @@
-# ChromaLux 0.9.5 bêta · 15 décembre 2026
+# ChromaLux 0.9.5 · bêta privée · 15 décembre 2026
 
-Installez **ChromaLux-0.9.5-beta.dmg**, puis **ChromaLux-Film-Pack-Essentials-0.9.5.clpack**. Le chapitre 3 du guide *Installer ChromaLux* concerne la capture connectée Nikon.
+Si vous faites partie de la bêta privée, installez d’abord l’application reçue sur invitation, puis **ChromaLux-Film-Pack-Essentials-0.9.5.clpack**. Le chapitre 3 du guide *Installer ChromaLux* concerne la capture connectée Nikon.
 
 ## Dessiner la lumière sur la pellicule
 
@@ -18,9 +18,9 @@ Ajoutez jusqu’à huit fuites par variante avec **+**. Chaque fuite a ses propr
 
 ---
 
-# ChromaLux 0.9.5 beta · 15 December 2026
+# ChromaLux 0.9.5 · private beta · 15 December 2026
 
-Install **ChromaLux-0.9.5-beta.dmg** first, then **ChromaLux-Film-Pack-Essentials-0.9.5.clpack**. Chapter 3 of the French installation guide covers Nikon tethering.
+Invited testers should install the private build first, then **ChromaLux-Film-Pack-Essentials-0.9.5.clpack**. Chapter 3 of the French installation guide covers Nikon tethering.
 
 ## Draw light on film
 

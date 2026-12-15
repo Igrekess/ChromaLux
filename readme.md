@@ -1,6 +1,8 @@
 # <img src="docs/assets/logo.png" width="36" alt=""> ChromaLux Studio
 
-**[Découvrir le site](https://igrekess.github.io/ChromaLux/) · [English](#english) · [Télécharger la bêta 0.9.5](https://igrekess.github.io/ChromaLux/telechargement.html) · [GitHub Releases](https://github.com/Igrekess/ChromaLux/releases/tag/v0.9.5-beta)**
+**[Découvrir le site](https://igrekess.github.io/ChromaLux/) · [English](#english) · [Présentation et ressources](https://igrekess.github.io/ChromaLux/telechargement.html)**
+
+**Bêta privée · Private beta** — L’application est réservée aux testeurs invités. The application is available to invited testers only.
 
 <a href="https://igrekess.github.io/ChromaLux/"><img src="docs/assets/serie-diner-840.webp" width="49%" alt="Banquette rouge au bord de la fenêtre, simulation Fujifilm Superia Premium 400"></a> <a href="https://igrekess.github.io/ChromaLux/#philosophie"><img src="docs/assets/serie-tug-840.webp" width="49%" alt="Remorqueur au crépuscule, simulation Fujifilm Velvia 100"></a>
 
@@ -42,17 +44,15 @@ J’ai aussi photographié cette scène sur film 6 × 9. **[Déplacez le curseur
 
 *Cliquez pour passer de Look au simulateur de film, à l’éditeur de nœuds et à la planche contact.*
 
-### Installer la bêta
+### Bêta privée sur Mac
 
-**Mac à puce Apple M1 ou ultérieure · macOS 26 minimum · Application signée et notarisée**
+ChromaLux Studio 0.9.5 fonctionne sur les Mac à puce Apple sous macOS 26 ou ultérieur. L’accès à l’application se fait sur invitation.
 
-1. [Téléchargez ChromaLux Studio 0.9.5](https://github.com/Igrekess/ChromaLux/releases/download/v0.9.5-beta/ChromaLux-0.9.5-beta.dmg). Ouvrez le DMG et glissez ChromaLux dans Applications.
-2. Ouvrez le [pack Film Essentials](https://github.com/Igrekess/ChromaLux/releases/download/v0.9.5-beta/ChromaLux-Film-Pack-Essentials-0.9.5.clpack) pour installer **78 pellicules et 13 papiers**.
-3. Pour piloter un Nikon compatible, installez ensuite le composant fourni dans le DMG. [Notice d’installation](documentation_utilisateur/Installer-ChromaLux.pdf)
+[Demander une démonstration](mailto:yan.senez@gmail.com) · [Comparer Standard et Pro](https://igrekess.github.io/ChromaLux/editions.html) · [Guides et ressources](https://igrekess.github.io/ChromaLux/telechargement.html)
 
-[Standard est gratuit](https://igrekess.github.io/ChromaLux/editions.html). La 0.9.5 donne accès à Pro jusqu’au **14 janvier 2027 inclus**. Ensuite, sans clé, ChromaLux reste utilisable en Standard. Sauvegardez vos originaux et testez la bêta sur une copie de votre séance.
+Le [pack Film Essentials](https://github.com/Igrekess/ChromaLux/releases/download/v0.9.5-beta/ChromaLux-Film-Pack-Essentials-0.9.5.clpack) contient **78 pellicules et 13 papiers**. Son utilisation nécessite ChromaLux.
 
-### Deux essais avec la 0.9.5
+### Deux nouveautés de la 0.9.5
 
 - **[Fuites de lumière](documentation_utilisateur/ChromaLux-0.9.5.md)** · Tracez un segment dans le simulateur, ajustez la diffusion puis changez de pellicule. La lumière intervient avant le développement. Superposez jusqu’à huit fuites par variante.
 - **[Provenance](https://igrekess.github.io/ChromaLux/application.html#provenance)** · Activez la signature et l’empreinte à l’import, puis déposez un JPEG pour rechercher sa source dans votre registre local chiffré. Vérifiez les correspondances visuelles proposées. Pour essayer sur des dossiers entiers, découvrez [REMANENCE](https://igrekess.github.io/REMANENCE-Beta/).
@@ -99,17 +99,15 @@ I also shot this scene on 6 × 9 film. **[Drag the divider across the boat](http
 
 *Click to switch between Look, the film simulator, the node editor and the contact sheet.*
 
-### Install the beta
+### Private beta for Mac
 
-**Apple silicon Mac (M1 or newer) · macOS 26 or later · Signed and notarized application**
+ChromaLux Studio 0.9.5 runs on Apple silicon Macs with macOS 26 or later. Access to the application is by invitation only.
 
-1. [Download ChromaLux Studio 0.9.5](https://github.com/Igrekess/ChromaLux/releases/download/v0.9.5-beta/ChromaLux-0.9.5-beta.dmg). Open the disk image and drag ChromaLux to Applications.
-2. Open [Film Essentials](https://github.com/Igrekess/ChromaLux/releases/download/v0.9.5-beta/ChromaLux-Film-Pack-Essentials-0.9.5.clpack) to install **78 film stocks and 13 papers**.
-3. For Nikon tethering, run the optional installer included in the disk image. [Installation guide in French](documentation_utilisateur/Installer-ChromaLux.pdf)
+[Arrange a demo](mailto:yan.senez@gmail.com) · [Compare Standard and Pro](https://igrekess.github.io/ChromaLux/en/editions.html) · [Guides and resources](https://igrekess.github.io/ChromaLux/en/telechargement.html)
 
-[Standard is free](https://igrekess.github.io/ChromaLux/en/editions.html). Version 0.9.5 includes Pro through **14 January 2027**. After that, ChromaLux continues to run in Standard without a licence key. Back up your originals and try the beta on a copy of your session.
+[Film Essentials](https://github.com/Igrekess/ChromaLux/releases/download/v0.9.5-beta/ChromaLux-Film-Pack-Essentials-0.9.5.clpack) includes **78 film stocks and 13 papers**. The pack requires ChromaLux.
 
-### Two things to try in 0.9.5
+### Two new features in 0.9.5
 
 - **[Light leaks](documentation_utilisateur/ChromaLux-0.9.5.md)** · Draw a line, adjust the falloff and switch film stocks. Light enters the simulation before development. Layer up to eight leaks per variant.
 - **[Provenance](https://igrekess.github.io/ChromaLux/en/application.html#provenance)** · Enable signing and fingerprinting on import. Drop a JPEG to search for its source in your encrypted local registry. Review any visual matches. To test whole folders, try [REMANENCE](https://igrekess.github.io/REMANENCE-Beta/en/).
@@ -122,6 +120,6 @@ Issues are public. Omit private photographs, client details, personal file paths
 
 [Archive API 0.6.5](documentation_api/README.md) · [SHA-256](https://github.com/Igrekess/ChromaLux/releases/download/v0.9.5-beta/SHA256SUMS) · [CDDL components](https://github.com/Igrekess/ChromaLux/releases/download/v0.9.5-beta/ChromaLux-0.9.5-raw-codecs-CDDL-sources.tar.xz)
 
-ChromaLux Studio et photographies © Yan Senez. Logiciel propriétaire. Les licences des composants tiers figurent dans le DMG. Film Essentials est distribué sous CC BY-SA 4.0. Certaines simulations présentées proviennent de versions antérieures du catalogue.
+ChromaLux Studio et photographies © Yan Senez. Logiciel propriétaire. Les licences des composants tiers accompagnent l’application. Film Essentials est distribué sous CC BY-SA 4.0. Certaines simulations présentées proviennent de versions antérieures du catalogue.
 
-ChromaLux Studio and photographs © Yan Senez. Proprietary software. Third-party notices are included in the DMG. Film Essentials is distributed under CC BY-SA 4.0. Some simulations shown here use earlier versions of the film catalogue.
+ChromaLux Studio and photographs © Yan Senez. Proprietary software. Third-party notices are included with the application. Film Essentials is distributed under CC BY-SA 4.0. Some simulations shown here use earlier versions of the film catalogue.
