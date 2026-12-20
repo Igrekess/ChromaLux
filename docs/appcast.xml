@@ -1,9 +1,23 @@
-<?xml version="1.0" standalone="yes"?><!-- sparkle-sign-warning:
+<?xml version="1.0" standalone="yes"?>
+<!-- sparkle-sign-warning:
 IMPORTANT: This file was signed by Sparkle. Any modifications to this file requires re-signing this file with generate_appcast or sign_update! The signed signature will be embedded at the end of this file.
---><rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
+-->
+<rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
     <channel>
         <title>ChromaLux</title>
         <sparkle:bundleIdentifier>org.chromalux.ChromaLux</sparkle:bundleIdentifier>
+        <item>
+            <title>0.9.5.17</title>
+            <pubDate>Mon, 21 Dec 2026 00:07:51 +0100</pubDate>
+            <sparkle:channel>internal</sparkle:channel>
+            <sparkle:version>0.9.5.17</sparkle:version>
+            <sparkle:shortVersionString>0.9.5.17</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <sparkle:releaseNotesLink sparkle:edSignature="OdbcmjvfifP/NwMRDM7ov8+Y9Pt1gpqPIlFDa04T/AahGl94DSQnm1/Kzx2pY2xcZ3KIhWTwXy339A7GdN6HDg==" sparkle:length="1428">https://igrekess.github.io/ChromaLux/release-notes/ChromaLux-0.9.5.17.html</sparkle:releaseNotesLink>
+            <sparkle:releaseNotesLink xml:lang="fr" sparkle:edSignature="Nzx1H91/y036UQqlWGPRWXzRWtXYlxAKAoC1/y4DehPgTpkOQyiLCHi7Wz7JcAiuBsZrGxsDQ3D9PdlTyGvFDA==" sparkle:length="1540">https://igrekess.github.io/ChromaLux/release-notes/ChromaLux-0.9.5.17.fr.html</sparkle:releaseNotesLink>
+            <enclosure url="https://github.com/Igrekess/ChromaLux/releases/download/v0.9.5.17/ChromaLux-0.9.5.17.dmg" length="301682710" type="application/octet-stream" sparkle:edSignature="QH4rZrZ/W6RxWZo3FS7EDQvFUiukvCwG/Ka4ekCTZtBAtd5jUsO2XjvrUVTxwXb84ScQc9ic0IIvRrjHPeHRBg=="/>
+        </item>
         <item>
             <title>0.9.5.16</title>
             <pubDate>Sun, 20 Dec 2026 20:26:54 +0100</pubDate>
@@ -18,7 +32,8 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
             <enclosure url="https://github.com/Igrekess/ChromaLux/releases/download/v0.9.5.16/ChromaLux-0.9.5.16.dmg" length="300148333" type="application/octet-stream" sparkle:edSignature="cuYHJRzzAttYFF40N0lUUZGnakAHYKm1wp9lcPeMT/qDLd4v7jOi36W5yr96IQmYvrW0o2ntCZxLVz4IVGX1DA=="></enclosure>
         </item>
     </channel>
-</rss><!-- sparkle-signatures:
-edSignature: 3z0FInWEwOdRYYWFC3XkTM8rybhHOKfTy4EYvxUfXvsl3ivTb7zY/r1wtUr1foe3BksJu5EjGTjvM1fQsd0oCQ==
-length: 2137
+</rss>
+<!-- sparkle-signatures:
+edSignature: XLZuz9lMOH3QYsJPEe3oXjXC1/YWb5fwRz4k2ELJEhxqhEAnDxwdnYZ1DaC1IqhXPxPo6+oPCSsMtATpwt8NBg==
+length: 3462
 -->
