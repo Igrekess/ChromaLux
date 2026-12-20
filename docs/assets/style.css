@@ -149,9 +149,10 @@
 /* Keep the expanded darkroom navigation within the tablet viewport. */
 @media(min-width:801px) and (max-width:1100px){.nav{min-height:74px;flex-wrap:wrap;gap:0;position:relative}.menu-button{display:block}.navlinks{display:none;flex-direction:column;align-items:stretch;width:100%;padding:10px 0 25px;gap:18px;font-size:15px}.navlinks.open{display:flex}.language{border:0;padding:0}.navlinks .button{font-size:15px}}
 
-/* ChromaLux's original amber, teal and violet title gradient. */
+/* Title gradient from the ChromaLux logo (red, amber, green, blue, violet), darkened for contrast on paper. */
 @supports ((background-clip:text) or (-webkit-background-clip:text)){
- .serif{background-image:linear-gradient(95deg,#e08d12 0%,#1fa497 50%,#8b5bd0 100%);-webkit-background-clip:text;background-clip:text;color:transparent}
+ .serif{background-image:linear-gradient(95deg,#c8423e 0%,#c27510 25%,#23864f 50%,#2472a8 75%,#7451c9 100%);-webkit-background-clip:text;background-clip:text;color:transparent}
+ .dark .serif{background-image:linear-gradient(95deg,#f58a8a 0%,#f7c26b 25%,#7fdc9f 50%,#7cc8f0 75%,#b5a6f8 100%)}
 }
 @media print{.serif{background:none;color:inherit}}
 @media (forced-colors:active){.serif{background:none;color:CanvasText}}
@@ -165,7 +166,7 @@
 .opening-copy h1 .serif{font-size:.89em;line-height:1.09;letter-spacing:-.04em}
 @supports (background-clip:text){
  @media screen and (forced-colors:none){
-  .opening-copy .serif{background-image:linear-gradient(100deg,#ffc775,#73dec5 52%,#c9b0ff)}
+  .opening-copy .serif{background-image:linear-gradient(100deg,#f58a8a,#f7c26b 25%,#7fdc9f 50%,#7cc8f0 75%,#b5a6f8)}
  }
 }
 .opening-copy .eyebrow{color:#e6dfd8;font-size:.875rem;letter-spacing:.16em;margin:0 0 24px}
@@ -296,3 +297,18 @@ html:has(.screen-dialog[open]){overflow:hidden}
  .folio-strip figure:first-child a{background:#eeefea}
  .folio-strip figcaption{font-size:.875rem}
 }
+
+/* What's new in 0.9.5.16 */
+.new-panels{display:grid;grid-template-columns:1.4fr 1fr;gap:22px;align-items:start;margin-bottom:50px}
+.new-panels img{width:100%;border-radius:4px;background:#2a2a2a}
+.new-panels figcaption{font-size:13px;color:var(--muted);padding-top:10px}
+.new-features{grid-template-columns:repeat(3,1fr);gap:35px 45px}
+.new-features h3{font-size:20px}
+.new-tag{display:inline-block;vertical-align:middle;margin-left:6px;border:1px solid var(--line);border-radius:30px;padding:1px 9px;font-size:11px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}
+.whats-new .note{margin-top:50px}
+.new-list{list-style:none;margin:0;padding:0;columns:2;column-gap:30px}
+.new-list li{break-inside:avoid;padding:9px 0;border-bottom:1px solid var(--line);font-size:15px;color:var(--muted)}
+.new-list a{color:var(--ink);text-decoration:none;font-weight:550}
+.new-list a:hover{color:var(--accent)}
+@media(max-width:1000px){.new-features{grid-template-columns:1fr 1fr}}
+@media(max-width:800px){.new-panels,.new-features{grid-template-columns:1fr}.new-list{columns:1}}

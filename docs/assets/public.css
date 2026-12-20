@@ -8,8 +8,8 @@ html{scroll-padding-top:24px}
 .wordmark{letter-spacing:-.052em}
 @supports (background-clip:text){
   @media(forced-colors:none){
-    .wordmark,.serif{background-image:linear-gradient(100deg,#995411,#10796e 52%,#7244ac);background-clip:text;color:transparent}
-    .dark .serif,.opening-copy .serif{background-image:linear-gradient(100deg,#ffc775,#73dec5 52%,#c9b0ff)}
+    .wordmark,.serif{background-image:linear-gradient(100deg,#a8322f,#985a0c 25%,#1c7044 50%,#1d6191 75%,#6243b0);background-clip:text;color:transparent}
+    .dark .serif,.opening-copy .serif{background-image:linear-gradient(100deg,#f58a8a,#f7c26b 25%,#7fdc9f 50%,#7cc8f0 75%,#b5a6f8)}
   }
 }
 #play{display:inline-flex;align-items:center;gap:10px}
