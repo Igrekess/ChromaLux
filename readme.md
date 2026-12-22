@@ -16,7 +16,7 @@ Jusqu’où laisser monter le bleu du soir ? Combien de lumière garder dans la 
 
 **Yan Senez** · Photographe, retoucheur, étalonneur et expert en traitement de l’image
 
-[Voir le film de 59 secondes](https://github.com/Igrekess/ChromaLux/releases/download/v0.9.5-beta/ChromaLux-59s.mp4) · [Feuilleter le dossier de présentation](https://github.com/Igrekess/ChromaLux/releases/download/v0.9.5.16/ChromaLux-Presentation-FR.pdf) · [Demander une démonstration](mailto:yan.senez@gmail.com)
+[Voir le film de 59 secondes](https://github.com/Igrekess/ChromaLux/releases/download/v0.9.5-beta/ChromaLux-59s.mp4) · [Feuilleter le dossier de présentation](https://github.com/Igrekess/ChromaLux/releases/download/v0.9.5.18/ChromaLux-Presentation-FR.pdf) · [Demander une démonstration](mailto:yan.senez@gmail.com)
 
 ### Une barque à Detroit, trois interprétations du même RAW
 
@@ -71,7 +71,7 @@ How deep should the evening blue become? How much light should I keep in the win
 
 **Yan Senez** · Photographer, retoucher, colourist and image processing expert
 
-[Explore the website](https://igrekess.github.io/ChromaLux/en/) · [Watch the 59-second film](https://github.com/Igrekess/ChromaLux/releases/download/v0.9.5-beta/ChromaLux-59s.mp4) · [Presentation PDF](https://github.com/Igrekess/ChromaLux/releases/download/v0.9.5.16/ChromaLux-Presentation-EN.pdf) · [Arrange a demo](mailto:yan.senez@gmail.com)
+[Explore the website](https://igrekess.github.io/ChromaLux/en/) · [Watch the 59-second film](https://github.com/Igrekess/ChromaLux/releases/download/v0.9.5-beta/ChromaLux-59s.mp4) · [Presentation PDF](https://github.com/Igrekess/ChromaLux/releases/download/v0.9.5.18/ChromaLux-Presentation-EN.pdf) · [Arrange a demo](mailto:yan.senez@gmail.com)
 
 ### One boat in Detroit, three readings of the same RAW
 

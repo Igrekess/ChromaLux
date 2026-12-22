@@ -298,7 +298,8 @@ html:has(.screen-dialog[open]){overflow:hidden}
  .folio-strip figcaption{font-size:.875rem}
 }
 
-/* What's new in 0.9.5.16 */
+/* What’s new */
+.whats-new-earlier{margin-top:clamp(56px,8vw,104px)}
 .new-panels{display:grid;grid-template-columns:1.4fr 1fr;gap:22px;align-items:start;margin-bottom:50px}
 .new-panels img{width:100%;border-radius:4px;background:#2a2a2a}
 .new-panels figcaption{font-size:13px;color:var(--muted);padding-top:10px}
