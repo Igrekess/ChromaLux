@@ -7,6 +7,18 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
         <title>ChromaLux</title>
         <sparkle:bundleIdentifier>org.chromalux.ChromaLux</sparkle:bundleIdentifier>
         <item>
+            <title>0.9.5.18</title>
+            <pubDate>Tue, 22 Dec 2026 20:10:44 +0100</pubDate>
+            <sparkle:channel>testers</sparkle:channel>
+            <sparkle:version>0.9.5.18</sparkle:version>
+            <sparkle:shortVersionString>0.9.5.18</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <sparkle:releaseNotesLink sparkle:edSignature="/+DZLUQC4h4JuI6PQb5fYOp41D3XMTlN+sXAjjD5Ui2BrsP4CiEkIZ3g7PpOaaaD780GKxX5FPXUY/0BpZscCQ==" sparkle:length="15141">https://igrekess.github.io/ChromaLux/release-notes/ChromaLux-0.9.5.18.html</sparkle:releaseNotesLink>
+            <sparkle:releaseNotesLink xml:lang="fr" sparkle:edSignature="GnrOo+ar0AD3l17M/j0Z9w8u6sGhZNcA/XnBgFLGnYY38zODu+33VLgu6IMrSQLIZmCV8N66DUsYKUt8r/VAAA==" sparkle:length="16959">https://igrekess.github.io/ChromaLux/release-notes/ChromaLux-0.9.5.18.fr.html</sparkle:releaseNotesLink>
+            <enclosure url="https://github.com/Igrekess/ChromaLux/releases/download/v0.9.5.18/ChromaLux-0.9.5.18.dmg" length="383055458" type="application/octet-stream" sparkle:edSignature="aP1PhjNXk52Klw66373refl5c8ayvwJ5SPmC2NR6vMcN40sMVSGN398tMrvMQKI8op3VsLQD0lOZ+nzea/0wCg=="/>
+        </item>
+        <item>
             <title>0.9.5.17</title>
             <pubDate>Mon, 21 Dec 2026 00:07:51 +0100</pubDate>
             <sparkle:channel>internal</sparkle:channel>
@@ -34,6 +46,6 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     </channel>
 </rss>
 <!-- sparkle-signatures:
-edSignature: XLZuz9lMOH3QYsJPEe3oXjXC1/YWb5fwRz4k2ELJEhxqhEAnDxwdnYZ1DaC1IqhXPxPo6+oPCSsMtATpwt8NBg==
-length: 3462
+edSignature: LoD4rIET7q36tQrUQiBD/PWx8ApCm/RjKe1sYPjlmN2DcyDoH13Dv5GBLJQpA0SnpmcphEKEZdoSVZpHYgLTDQ==
+length: 4785
 -->

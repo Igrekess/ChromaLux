@@ -1,0 +1,120 @@
+<!-- sparkle-sign-warning:
+IMPORTANT: This file was signed by Sparkle. Any modifications to this file requires updating signatures in appcasts that reference this file! This will involve re-running generate_appcast or sign_update.
+-->
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><title>ChromaLux 0.9.5.18 — update notes</title><style>body{font:13px -apple-system,sans-serif;margin:12px 16px;line-height:1.45}h2{font-size:15px}h3{font-size:13px}</style></head>
+<body>
+<p>This version installs from within ChromaLux: choose <strong>ChromaLux &gt; Check for Updates…</strong>, then <strong>Install and Relaunch</strong>. Your photos, sessions, settings and presets are not touched.</p>
+<h3>Color Editor: Target mode</h3>
+<p>In the <strong>Advanced</strong> tab of the <strong>Color Editor</strong>, a range can take the colour it must have in the image, rather than an offset. You state the result you want, “this green”, and ChromaLux sets the range’s <strong>Hue</strong>, <strong>Saturation</strong> and <strong>Lightness</strong> itself to reach it. The calculated sliders stay visible and can be changed.</p>
+<ul>
+<li>Select a range and switch from <strong>Offset</strong> to <strong>Target</strong>. The image does not change: the target starts from the colour the range already shows.</li>
+<li>Type the colour you want in hexadecimal, in RGB (sRGB, Adobe RGB or Display P3), in CMYK through a profile, or in Simplex Color Space π/Y. Or click <strong>Pick target colour</strong>, then in the viewer.</li>
+<li>Two swatches compare the target and the colour reached; the status line gives the gap left. After a slider changed by hand or a setting made further down, <strong>Reach</strong> calculates the sliders again. <strong>Re-measure</strong> reads the range’s colour again.</li>
+<li>Target mode works on a RAW, a JPEG or a TIFF, for the ranges of the Advanced tab. It is not available for the Global row, the bands of the Basic tab or a range masked by an Oval or a Rectangle.</li>
+<li>A skin tone can be a target too. While skin protection is on, it keeps protecting the skin: ChromaLux stops at the closest colour and the status line suggests turning the protection off.</li>
+<li>Across a series, copying settings, styles and sync carry the target, not the sliders. Each image measures its own colour and sets its own sliders, even without being opened, and an export waits for this calculation. For a skin tone, the target only gives the hue and saturation: each person’s skin keeps its own lightness.</li>
+<li><strong>DigiTek</strong> can read and set a target, for example “make the bag #8E643D”. It says whether the colour is reached and the gap left.</li>
+</ul>
+<h3>AI Selection Brush</h3>
+<p>In the toolbar’s <strong>Masking</strong> menu, the <strong>AI Selection Brush</strong> selects an area of the photo in one click: the hair, the face, the body skin, the clothing or the background.</p>
+<ul>
+<li>Hover over the photo: the area shows in cyan, without changing anything. Click to select it. Command-click adds another area, or removes one already taken. Esc leaves the brush and keeps the selection.</li>
+<li>Each separate patch of skin, one arm or the other, can be selected on its own.</li>
+<li>The selection goes into the mask of the active adjustment layer, or creates one. The brush and the eraser are still there to correct it.</li>
+<li>The analysis runs on your Mac. The brush also works on a photo without a face.</li>
+</ul>
+<h3>SCS Magnetic Lasso</h3>
+<p>In the <strong>Masking</strong> menu, the <strong>SCS Magnetic Lasso</strong> cuts out a subject by following its colour and luminance edges: circle it roughly, the outline snaps to the edge. <strong>Snapping</strong>, <strong>Search radius</strong> and <strong>Feather</strong> set the last loop; <strong>+ Add</strong> and <strong>− Exclude</strong> extend the selection or leave a hole in it, and Option suspends snapping. The loops go into the mask of the active layer, where the brush and the eraser remain available.</p>
+<h3>Skin, hair and clothing (Experimental Preview)</h3>
+<p>The <strong>Face skin</strong> module becomes <strong>Skin, hair and clothing</strong>. On a portrait analyzed before, click <strong>Reanalyze</strong> in <strong>Face selection</strong> to use the new controls. They all start at zero.</p>
+<ul>
+<li><strong>Even skin</strong> gains <strong>Neck</strong>, which evens the skin below the jaw independently of <strong>Amount</strong>, along with <strong>Reduce redness</strong> and <strong>Reduce skin shine</strong>. At 100, <strong>Texture</strong> keeps all the fine grain of colour and light.</li>
+<li><strong>Body skin</strong>: <strong>Body skin uniformity</strong>, and <strong>Match face and body</strong>, which brings the colour of the neck and body closer to the face.</li>
+<li><strong>Hair</strong>: <strong>Hair Equilibrium</strong>, <strong>Hair highlights</strong> and <strong>Hair colour</strong>.</li>
+<li><strong>Clothing</strong>: <strong>Clothing Equilibrium</strong> and <strong>Clothing colour</strong>, which changes only coloured fabric: the whites and greys of a print keep their colour.</li>
+<li>Colours are chosen in a colour picker: they change the hue while keeping the light and the detail. <strong>Original</strong> removes the tint.</li>
+<li><strong>Imperfections</strong>: new corrections take the grain from the source area and the colour from the skin around the spot. A redder or paler source bleeds its tint less.</li>
+<li><strong>Show regions (geometry)</strong> also shows the lips, the body skin, the hair and the clothing.</li>
+</ul>
+<h3>Eyes (Experimental Preview)</h3>
+<ul>
+<li><strong>Light crescent</strong> lights a soft arc at the bottom of the iris. Try 30 to 40, then compare both eyes.</li>
+<li><strong>Iris Equilibrium</strong>, from −200 to +200, deepens colour and darkens midtones, or lightens and softens.</li>
+<li><strong>Iris colour</strong> brings the iris towards the chosen hue while keeping its light and its streaks. The pupil is protected.</li>
+<li><strong>Vessels</strong> fades the fine red lines in the white of the eye, eye by eye. Set it at 100% zoom.</li>
+<li>The iris contour fits better on a new analysis.</li>
+</ul>
+<h3>Lips and teeth (Experimental Preview)</h3>
+<p>The <strong>Teeth</strong> module becomes <strong>Lips and teeth</strong>. Its <strong>Lips</strong> section sets the colour and density of the lips without touching the teeth.</p>
+<ul>
+<li><strong>Equilibrium</strong> doses colour and light, as for the iris. <strong>Lip colour</strong> changes the hue while keeping the lightness.</li>
+<li><strong>Feathering</strong> softens the edges towards the inside of the lips: 50 to start with, less on thin lips.</li>
+<li>On a new analysis, the mask follows the edge of the lips more closely and leaves out the mouth opening and the teeth.</li>
+</ul>
+<h3>Exposure Evaluation (Experimental Preview)</h3>
+<p>The gauge is more discreet beside the image: its colours are muted, and the marker and the verdict carry the reading, in green, orange or red as before.</p>
+<h3>Vision Crop</h3>
+<p><strong>AI Crop</strong> is now called <strong>Vision Crop</strong>. Its settings, its presets and the photos already cropped do not change.</p>
+<h3>White balance eyedropper</h3>
+<p>After an area reading, the status bar gives the share of the area left out, for example “2% of the area ignored (reflections)”, instead of a number of pixels.</p>
+<h3>Provenance: possible series and related frames</h3>
+<p>In <strong>File &gt; Image provenance… &gt; Find the source</strong>, <strong>Explore related frames</strong> looks in your registry for the other shots close to the photo you dropped.</p>
+<ul>
+<li>The results group into <strong>possible series</strong>: a series named by a keyword, for example “Series: Rivages” (or “Série: Rivages”, from ChromaLux in French), or a possible burst, shot in the same folder within a few seconds.</li>
+<li>These groups are leads: only the individual records are signed.</li>
+<li><strong>Copy series keyword</strong> copies the name of the chosen series.</li>
+</ul>
+<h3>ChromaLux Archives (Experimental Preview)</h3>
+<ul>
+<li>ChromaLux gets ready for <strong>ChromaLux Archives</strong>, the application that will find your photos across all your sessions. When Archives asks, ChromaLux opens a photo in the right variant and makes a session’s previews once you agree. Once ChromaLux is closed, Archives can synchronise titles, notes and keywords, hierarchies included.</li>
+<li>Archives is not distributed yet: nothing changes until it is installed.</li>
+</ul>
+<h3>SCS dust removal for film scans (Experimental Preview)</h3>
+<p>In the <strong>Correction tools</strong> module, <strong>SCS dust removal…</strong> finds the dust, fibres and scratches of a scanned negative or slide. You check each repair before it touches the photo.</p>
+<ul>
+<li>The analysis reads the native linear scan at full resolution, before inversion, development and cropping, and takes the corrections already made into account. It runs on your Mac.</li>
+<li>The window shows a density preview of the scan, turned and mirrored like the photo. It opens on the raw negative, where dust shows best; <strong>Invert scan</strong> (I) shows it as a positive, without changing the photo, and the last choice is kept. <strong>Mask</strong> (H) shows or hides the outlines.</li>
+<li><strong>Sensitivity</strong> starts at 65, which offers the best-ranked areas. Raise it to see more, without repeating the analysis. Additional dust spots show in amber; the <strong>Dust</strong>, <strong>Fibre</strong> and <strong>Scratch</strong> boxes filter the list.</li>
+<li>The arrows move from one area to the next and <strong>Detail</strong> frames it. A mask can be moved, given another <strong>Radius</strong> or redrawn with <strong>Redraw</strong>; <strong>Add</strong> adds a missed defect, with a click or by tracing the centre of a fibre.</li>
+<li><strong>Preview repair</strong> (Space) calculates the repair and compares it with the original. <strong>Accept</strong> (A) keeps it, and calculates it first if needed; <strong>Reject</strong> (R or Delete) dismisses a false detection, <strong>Real defect, repair unsuitable</strong> marks a real defect whose repair does not suit: it does not go on the layer.</li>
+<li>Cmd-click, Shift-click or a frame drawn with Shift selects several areas, Cmd-A every area to review: <strong>Accept (n)</strong> and <strong>Reject (n)</strong> decide them in one go.</li>
+<li><strong>Accept all</strong> (⇧A) repairs and accepts in one go every visible area still to review. Rejected areas stay dismissed, areas with no clean source stay to review, and you can still reject a repair before creating the layer.</li>
+<li>After <strong>Accept</strong>, <strong>Reject</strong> or the arrows, the next area shows at the window's zoom, so you can see where it sits on the scan. <strong>Detail</strong> shows it close up.</li>
+<li><strong>Create layer</strong> puts only the accepted repairs on a new correction layer, “SCS dust removal”, of the active variant. It can be hidden, changed or deleted like the others, and undone in one step. Closing the window without creating the layer leaves the photo unchanged.</li>
+<li>For these repairs, <strong>Keep color detail</strong> goes up to 100% to keep the colour grain of the film.</li>
+<li>The results may still change. Check at 100% the fine details of the scene, such as wires or rigging, the film edges and very bright areas. Faint spots remain hard to find at the starting sensitivity.</li>
+</ul>
+<h3>Relight SCS (Experimental Preview)</h3>
+<p><strong>Relight SCS</strong> adds or removes light on a person after the shot. It has its own tab in <strong>Develop</strong>, right after <strong>Retouch</strong>.</p>
+<ul>
+<li>Up to six light sources in one layer, directional, point, spot, softbox or strip, as sculpting, diffuse or rim light, white or coloured. Each source first lights the whole silhouette; draw it on the preview to place it.</li>
+<li><strong>Correct mask…</strong> opens an editor of the illuminated area's outline: push the edge, join a stroke, add or exclude a part, with a stroke that snaps to the edges of the photo. <strong>Auto masks</strong> restores the automatic masks.</li>
+<li><strong>Apply lighting</strong> creates a “Relight SCS” layer, editable at any time. The viewer and the export of a photo apply this layer.</li>
+<li>To follow the person’s volumes, Relight SCS relies on a depth map of the photo. The model that estimates it ships with ChromaLux: there is nothing to install. Everything is computed on your Mac; your photos never leave it.</li>
+<li>The map is relative, with no distance in metres. It is computed once, then frozen into the layer. The first estimate of a session can take a few seconds while the model loads.</li>
+<li>Relight SCS simulates neither cast shadows nor reflections. Fine hair and thin objects can get a wrong depth: check them at 100%; a manual mask may be needed.</li>
+</ul>
+<h3>X-Trans RAW demosaicing</h3>
+<ul>
+<li>X-Trans RAW files from Fujifilm cameras are now demosaiced by <strong>HALO V5</strong> at full resolution, for viewing and export: fine detail and edges are rendered more finely.</li>
+<li>Photos already edited get this rendering the next time they are displayed. RAW files and saved settings are not touched.</li>
+<li>To go back to the previous rendering, choose <strong>ChromaLux &gt; Settings…</strong>, <strong>Editing</strong> tab, and check <strong>Use classic HALO</strong> under <strong>X-Trans demosaicing</strong>, then restart ChromaLux.</li>
+</ul>
+<h3>Faster demosaicing</h3>
+<p>At full resolution, HALO demosaics Bayer and X-Trans RAW files faster, with exactly the same pixels.</p>
+<h3>Correction tools</h3>
+<ul>
+<li>The <strong>Clone Stamp</strong> picks its source better and matches the light better near reflections. The <strong>Healing Brush</strong> and the <strong>Patch Tool</strong> respect colour edges better.</li>
+<li>The <strong>Red Eye Tool</strong> less often takes an amber colour for red.</li>
+<li>Corrections already made keep their rendering.</li>
+<li>The power button of the <strong>Correction tools</strong> module hides or shows again every correction layer at once, to compare with and without retouching.</li>
+</ul>
+<h3>Fixes</h3>
+<ul>
+<li>In <strong>Relight SCS</strong>, burnt-out skin highlights no longer show as cyan pixels in the preview.</li>
+<li>In the <strong>Color Editor</strong>, on a JPEG or a TIFF, the eyedropper measures the colour where the editor reads it, as on a RAW: the range lands exactly on the clicked colour, and the hover ring shows too.</li>
+<li>After a change to a correction layer, the thumbnail of a negative scan no longer goes back to the uninverted negative.</li>
+<li>While a correction layer is selected (such as the one SCS dust removal creates), the development controls stay greyed out, and leaving the activity goes back to the Background layer. An adjustment no longer seems lost when the activity changes.</li>
+</ul>
+</body></html>

@@ -1,0 +1,120 @@
+<!-- sparkle-sign-warning:
+IMPORTANT: This file was signed by Sparkle. Any modifications to this file requires updating signatures in appcasts that reference this file! This will involve re-running generate_appcast or sign_update.
+-->
+<!DOCTYPE html>
+<html lang="fr"><head><meta charset="utf-8"><title>ChromaLux 0.9.5.18 — notes de mise à jour</title><style>body{font:13px -apple-system,sans-serif;margin:12px 16px;line-height:1.45}h2{font-size:15px}h3{font-size:13px}</style></head>
+<body>
+<p>Cette version s’installe depuis ChromaLux : choisissez <strong>ChromaLux &gt; Rechercher les mises à jour…</strong>, puis <strong>Installer et relancer</strong>. Vos photos, sessions, réglages et préréglages ne sont pas touchés.</p>
+<h3>Éditeur de couleurs : le mode Cible</h3>
+<p>Dans l’onglet <strong>Avancé</strong> de l’<strong>Éditeur de couleurs</strong>, une plage peut recevoir la couleur qu’elle doit avoir dans l’image, au lieu d’un décalage. Vous indiquez le résultat voulu, « ce vert-là », et ChromaLux règle lui-même la <strong>Teinte</strong>, la <strong>Saturation</strong> et la <strong>Luminosité</strong> de la plage pour l’atteindre. Les curseurs calculés restent visibles et modifiables.</p>
+<ul>
+<li>Sélectionnez une plage et passez de <strong>Décalage</strong> à <strong>Cible</strong>. L’image ne change pas : la cible part de la couleur que la plage montre déjà.</li>
+<li>Saisissez la couleur voulue en hexadécimal, en RVB (sRGB, Adobe RGB ou Display P3), en CMJN à travers un profil, ou en π/Y du Simplex Color Space. Ou cliquez sur <strong>Prélever la couleur cible</strong>, puis dans le viewer.</li>
+<li>Deux pastilles comparent la cible et la couleur atteinte ; la ligne d’état donne l’écart restant. Après un curseur retouché à la main ou un réglage fait plus loin, <strong>Atteindre</strong> recalcule les curseurs. <strong>Remesurer</strong> relit la couleur de la plage.</li>
+<li>Le mode Cible fonctionne sur un RAW, un JPEG ou un TIFF, pour les plages de l’onglet Avancé. Il n’existe pas pour la ligne Global, les bandes de l’onglet Basique ni une plage masquée par un Ovale ou un Rectangle.</li>
+<li>Une carnation peut aussi être visée. Si la protection des tons chair est active, elle continue de garder la peau : ChromaLux s’arrête au plus près et la ligne d’état propose de couper la protection.</li>
+<li>En série, la copie des réglages, les styles et la synchronisation emportent la cible, pas les curseurs. Chaque image mesure sa propre couleur et règle ses curseurs, même sans être ouverte, et un export attend la fin de ce calcul. Pour une carnation, la cible ne donne que la teinte et la saturation : la peau de chaque personne garde sa luminosité.</li>
+<li><strong>DigiTek</strong> sait lire et poser une cible, par exemple « mets le sac à #8E643D ». Il dit si la couleur est atteinte et l’écart qui reste.</li>
+</ul>
+<h3>Pinceau de sélection IA</h3>
+<p>Dans le menu <strong>Masquage</strong> de la barre d’outils, le <strong>Pinceau de sélection IA</strong> sélectionne d’un clic une zone de la photo : les cheveux, le visage, la peau du corps, les vêtements ou l’arrière-plan.</p>
+<ul>
+<li>Survolez la photo : la zone apparaît en cyan, sans rien modifier. Cliquez pour la sélectionner. ⌘-clic ajoute une autre zone, ou retire une zone déjà prise. Échap quitte le pinceau en gardant la sélection.</li>
+<li>Chaque partie de peau séparée, un bras ou l’autre, se sélectionne seule.</li>
+<li>La sélection va dans le masque du calque de réglage actif, ou en crée un. Le pinceau et la gomme restent là pour la corriger.</li>
+<li>L’analyse se fait sur votre Mac. Le pinceau fonctionne aussi sur une photo sans visage.</li>
+</ul>
+<h3>Lasso magnétique SCS</h3>
+<p>Dans le menu <strong>Masquage</strong>, le <strong>Lasso magnétique SCS</strong> détoure un sujet en suivant ses bords de couleur et de luminance : entourez-le approximativement, le contour s’accroche au bord. <strong>Aimantation</strong>, <strong>Rayon de recherche</strong> et <strong>Contour progressif</strong> règlent la dernière boucle ; <strong>+ Ajouter</strong> et <strong>− Exclure</strong> complètent la sélection ou y ménagent un trou, et ⌥ suspend l’aimantation. Les boucles vont dans le masque du calque actif, où le pinceau et la gomme restent disponibles.</p>
+<h3>Peau, cheveux et vêtements (Préversion expérimentale)</h3>
+<p>Le module <strong>Peau du visage</strong> devient <strong>Peau, cheveux et vêtements</strong>. Sur un portrait déjà analysé, cliquez sur <strong>Réanalyser</strong> dans <strong>Sélection du visage</strong> pour profiter des nouveaux réglages. Tous partent de zéro.</p>
+<ul>
+<li><strong>Unifier la peau</strong> gagne <strong>Cou</strong>, qui unifie la peau sous la mâchoire indépendamment de <strong>Quantité</strong>, ainsi que <strong>Atténuer les rougeurs</strong> et <strong>Atténuer les brillances</strong>. À 100, <strong>Texture</strong> garde tout le grain fin de couleur et de lumière.</li>
+<li><strong>Peau du corps</strong> : <strong>Uniformité de la peau du corps</strong>, et <strong>Accord visage et corps</strong>, qui rapproche le teint du cou et du corps de celui du visage.</li>
+<li><strong>Cheveux</strong> : <strong>Équilibre des cheveux</strong>, <strong>Reflets des cheveux</strong> et <strong>Couleur des cheveux</strong>.</li>
+<li><strong>Vêtements</strong> : <strong>Équilibre des vêtements</strong> et <strong>Couleur des vêtements</strong>, qui ne change que les tissus colorés : les blancs et les gris d’un motif gardent leur couleur.</li>
+<li>Les couleurs se choisissent dans un nuancier : elles changent la teinte en gardant la lumière et le détail. <strong>Original</strong> retire la teinte.</li>
+<li><strong>Imperfections</strong> : les nouvelles corrections prennent le grain dans la zone source et la couleur dans la peau autour du point. Une source plus rouge ou plus pâle déteint moins.</li>
+<li><strong>Afficher les zones (géométrie)</strong> montre aussi les lèvres, la peau du corps, les cheveux et les vêtements.</li>
+</ul>
+<h3>Yeux (Préversion expérimentale)</h3>
+<ul>
+<li><strong>Croissant de lumière</strong> éclaire un arc doux au bas de l’iris. Essayez 30 à 40, puis comparez les deux yeux.</li>
+<li><strong>Équilibre de l’iris</strong>, de −200 à +200, renforce la couleur et fonce les tons moyens, ou éclaircit et adoucit.</li>
+<li><strong>Couleur de l’iris</strong> rapproche l’iris de la teinte choisie en gardant sa lumière et ses stries. La pupille est protégée.</li>
+<li><strong>Vaisseaux</strong> atténue les fins traits rouges du blanc de l’œil, œil par œil. Réglez-le à 100 % de zoom.</li>
+<li>Le contour de l’iris est mieux ajusté sur une nouvelle analyse.</li>
+</ul>
+<h3>Lèvres et dents (Préversion expérimentale)</h3>
+<p>Le module <strong>Dents</strong> devient <strong>Lèvres et dents</strong>. Sa rubrique <strong>Lèvres</strong> règle la couleur et la densité des lèvres sans toucher aux dents.</p>
+<ul>
+<li><strong>Équilibre</strong> dose la couleur et la lumière, comme pour l’iris. <strong>Couleur des lèvres</strong> change la teinte en gardant la luminosité.</li>
+<li><strong>Contour progressif</strong> adoucit les bords vers l’intérieur des lèvres : 50 au départ, moins sur des lèvres fines.</li>
+<li>Sur une nouvelle analyse, le masque suit mieux le bord des lèvres et laisse de côté l’ouverture de la bouche et les dents.</li>
+</ul>
+<h3>Évaluation de l’exposition (Préversion expérimentale)</h3>
+<p>La jauge se fait plus discrète à côté de l’image : ses couleurs s’atténuent, et ce sont le repère et le verdict qui portent la lecture, en vert, orange ou rouge comme avant.</p>
+<h3>Recadrage Vision</h3>
+<p>Le <strong>Recadrage IA</strong> s’appelle désormais <strong>Recadrage Vision</strong>. Ses réglages, ses préréglages et les photos déjà recadrées ne changent pas.</p>
+<h3>Pipette de balance des blancs</h3>
+<p>Après une mesure de zone, la barre d’état indique la part de la zone écartée, par exemple « 2 % de la zone ignorée (reflets) », au lieu d’un nombre de pixels.</p>
+<h3>Provenance : séries possibles et vues proches</h3>
+<p>Dans <strong>Fichier &gt; Provenance d’une image… &gt; Retrouver la source</strong>, <strong>Explorer les vues proches</strong> cherche dans votre registre les autres prises voisines de la photo déposée.</p>
+<ul>
+<li>Les résultats se regroupent en <strong>séries possibles</strong> : une série nommée par un mot-clé, par exemple « Série: Rivages » (ou « Series: Rivages », venu de ChromaLux en anglais), ou une rafale possible, prise dans le même dossier en quelques secondes.</li>
+<li>Ces regroupements sont des pistes : seules les fiches individuelles sont signées.</li>
+<li><strong>Copier le mot-clé de série</strong> copie le nom de la série choisie.</li>
+</ul>
+<h3>ChromaLux Archives (Préversion expérimentale)</h3>
+<ul>
+<li>ChromaLux se prépare à <strong>ChromaLux Archives</strong>, l’application qui retrouvera vos photos dans toutes vos sessions. Quand Archives le demande, ChromaLux ouvre une photo dans la bonne variante et fabrique les aperçus d’une session après votre accord. Une fois ChromaLux fermé, Archives peut synchroniser titres, notes et mots-clés, hiérarchies comprises.</li>
+<li>Archives n’est pas encore distribuée : rien ne change tant qu’elle n’est pas installée.</li>
+</ul>
+<h3>Dépoussiérage SCS des scans de film (Préversion expérimentale)</h3>
+<p>Dans le module <strong>Outils de correction</strong>, <strong>Dépoussiérage SCS…</strong> repère les poussières, les fibres et les rayures d’un négatif ou d’une diapositive numérisés. Vous vérifiez chaque réparation avant qu’elle ne touche la photo.</p>
+<ul>
+<li>L’analyse lit le scan linéaire natif en pleine résolution, avant l’inversion, le développement et le recadrage, et tient compte des corrections déjà faites. Elle se fait sur votre Mac.</li>
+<li>La fenêtre montre un aperçu de densité du scan, tourné et retourné comme la photo. Il s’ouvre sur le négatif brut, où les poussières se voient le mieux ; <strong>Inverser le scan</strong> (I) l’affiche en positif, sans rien changer à la photo, et le dernier choix est retenu. <strong>Masque</strong> (H) affiche ou masque les contours.</li>
+<li><strong>Sensibilité</strong> part de 65, qui propose les zones les mieux classées. Augmentez-la pour en voir davantage, sans relancer l’analyse. Les poussières supplémentaires apparaissent en orange ; les cases <strong>Poussière</strong>, <strong>Fibre</strong> et <strong>Rayure</strong> filtrent la liste.</li>
+<li>Les flèches passent d’une zone à l’autre et <strong>Détail</strong> la cadre. Un masque se déplace, change de <strong>Rayon</strong> ou se redessine avec <strong>Retracer</strong> ; <strong>Ajouter</strong> ajoute un défaut oublié, d’un clic ou en traçant le milieu d’une fibre.</li>
+<li><strong>Aperçu de la réparation</strong> (Espace) calcule la réparation et la compare à l’original. <strong>Accepter</strong> (A) la retient, et la calcule d’abord si besoin ; <strong>Rejeter</strong> (R ou Suppr) écarte une fausse détection, <strong>Défaut réel, réparation à revoir</strong> signale un vrai défaut dont la réparation ne convient pas : il n’entre pas dans le calque.</li>
+<li>Cmd-clic, Maj-clic ou un cadre tracé avec Maj sélectionnent plusieurs zones, Cmd-A toutes celles à vérifier : <strong>Accepter (n)</strong> et <strong>Rejeter (n)</strong> en décident d’un coup.</li>
+<li><strong>Tout accepter</strong> (⇧A) répare et accepte d’un coup toutes les zones visibles encore à vérifier. Les zones rejetées restent écartées, celles sans source propre restent à vérifier, et vous pouvez encore rejeter une réparation avant de créer le calque.</li>
+<li>Après <strong>Accepter</strong>, <strong>Rejeter</strong> ou les flèches, la zone suivante s’affiche au zoom de la fenêtre : on voit où elle se trouve sur le scan. <strong>Détail</strong> la montre en gros plan.</li>
+<li><strong>Créer le calque</strong> place les seules réparations acceptées dans un nouveau calque de correction, « Dépoussiérage SCS », de la variante active. Il se masque, se modifie ou se supprime comme les autres, et s’annule en une fois. Fermer la fenêtre sans créer le calque ne change rien à la photo.</li>
+<li>Pour ces réparations, <strong>Détail couleur</strong> monte jusqu’à 100 % afin de garder le grain coloré du film.</li>
+<li>Les résultats peuvent encore évoluer. Vérifiez à 100 % les détails fins de la scène, comme les fils ou les haubans, les bords du film et les zones très claires. Les points peu contrastés restent difficiles à repérer à la sensibilité de départ.</li>
+</ul>
+<h3>Relight SCS (Préversion expérimentale)</h3>
+<p><strong>Relight SCS</strong> ajoute ou retire de la lumière sur une personne après la prise de vue. Il a son propre onglet dans <strong>Développer</strong>, juste après <strong>Retouche</strong>.</p>
+<ul>
+<li>Jusqu’à six sources de lumière dans un calque, directionnelles, ponctuelles, spots, boîtes à lumière ou bandes, en modelage, en éclairage diffus ou en contre-jour, blanches ou colorées. Chaque source éclaire d’abord toute la silhouette ; tracez-la sur l’aperçu pour la placer.</li>
+<li><strong>Corriger le masque…</strong> ouvre un éditeur du contour de la zone éclairée : pousser le bord, raccorder un trait, ajouter ou exclure une partie, avec un trait qui s’accroche aux bords de la photo. <strong>Masques auto</strong> rétablit les masques automatiques.</li>
+<li><strong>Appliquer l’éclairage</strong> crée un calque « Relight SCS », modifiable à tout moment. Le viewer et l’export d’une photo appliquent ce calque.</li>
+<li>Pour suivre les volumes de la personne, Relight SCS s’appuie sur une carte de profondeur de la photo. Le modèle qui l’estime est fourni avec ChromaLux : rien à installer. Tout se calcule sur votre Mac ; vos photos ne le quittent jamais.</li>
+<li>La carte est relative, sans distance en mètres. Elle est calculée une fois, puis figée dans le calque. La première estimation d’une session peut demander quelques secondes, le temps de charger le modèle.</li>
+<li>Relight SCS ne simule ni les ombres portées ni les reflets. Les cheveux fins et les objets minces peuvent recevoir une profondeur fausse : vérifiez-les à 100 %, un masque manuel peut être nécessaire.</li>
+</ul>
+<h3>Dématriçage des RAW X-Trans</h3>
+<ul>
+<li>Les RAW X-Trans des boîtiers Fujifilm sont maintenant dématricés par <strong>HALO V5</strong> en pleine résolution, à l’affichage comme à l’export : les détails et les contours fins sont rendus plus finement.</li>
+<li>Les photos déjà réglées profitent de ce rendu au prochain affichage. Les fichiers RAW et les réglages enregistrés ne sont pas touchés.</li>
+<li>Pour retrouver le rendu précédent, choisissez <strong>ChromaLux &gt; Réglages…</strong>, onglet <strong>Édition</strong>, et cochez <strong>Utiliser HALO classique</strong> sous <strong>Dématriçage X-Trans</strong>, puis redémarrez ChromaLux.</li>
+</ul>
+<h3>Dématriçage plus rapide</h3>
+<p>En pleine résolution, HALO dématrice plus vite les RAW Bayer et X-Trans, avec exactement les mêmes pixels.</p>
+<h3>Outils de correction</h3>
+<ul>
+<li>Le <strong>Tampon</strong> choisit mieux sa source et raccorde mieux la lumière près des reflets. Le <strong>Correcteur</strong> et la <strong>Pièce</strong> respectent mieux les bords de couleur.</li>
+<li><strong>Yeux rouges</strong> prend moins souvent une couleur ambrée pour du rouge.</li>
+<li>Les corrections déjà faites gardent leur rendu.</li>
+<li>L’interrupteur du module <strong>Outils de correction</strong> masque ou réaffiche d’un coup tous les calques de correction, pour comparer avec et sans retouche.</li>
+</ul>
+<h3>Corrections</h3>
+<ul>
+<li>Dans <strong>Relight SCS</strong>, les hautes lumières brûlées de la peau ne s’affichent plus en pixels cyan dans l’aperçu.</li>
+<li>Dans l’<strong>Éditeur de couleurs</strong>, sur un JPEG ou un TIFF, la pipette mesure la couleur là où l’éditeur la lit, comme sur un RAW : la plage retombe exactement sur la couleur cliquée, et l’anneau de survol s’affiche aussi.</li>
+<li>Après une modification d’un calque de correction, la miniature d’un scan de négatif ne revient plus au négatif non inversé.</li>
+<li>Quand un calque de correction est sélectionné (par exemple celui que crée le dépoussiérage SCS), les réglages de développement restent grisés, et quitter l’activité ramène sur le calque Background. Un réglage ne semble plus perdu au changement d’activité.</li>
+</ul>
+</body></html>
