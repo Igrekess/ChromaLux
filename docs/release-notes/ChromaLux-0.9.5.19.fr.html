@@ -1,0 +1,85 @@
+<!-- sparkle-sign-warning:
+IMPORTANT: This file was signed by Sparkle. Any modifications to this file requires updating signatures in appcasts that reference this file! This will involve re-running generate_appcast or sign_update.
+-->
+<!DOCTYPE html>
+<html lang="fr"><head><meta charset="utf-8"><title>ChromaLux 0.9.5.19 — notes de mise à jour</title><style>body{font:13px -apple-system,sans-serif;margin:12px 16px;line-height:1.45}h2{font-size:15px}h3{font-size:13px}</style></head>
+<body>
+<p>Cette version s’installe depuis ChromaLux : choisissez <strong>ChromaLux &gt; Rechercher les mises à jour…</strong>, puis <strong>Installer et relancer</strong>. Vos photos, sessions, réglages et préréglages ne sont pas touchés.</p>
+<h3>Profondeur de champ (Work In Progress)</h3>
+<p><strong>Profondeur de champ</strong> simule une profondeur de champ plus courte après la prise de vue : les plans situés devant ou derrière la mise au point se floutent, avec l’ouverture, la forme du bokeh et la signature de votre choix. Le module a son propre onglet, <strong>DOF</strong>, dans <strong>Développer</strong> (<strong>Ajustements</strong> dans l’interface Complet), juste après <strong>Relight SCS</strong>. Un profil existant reçoit cet onglet une fois.</p>
+<ul>
+<li>Cliquez sur un plan de l’aperçu pour y faire le point, puis choisissez une <strong>Ouverture simulée</strong> de f/1 à f/16 (f/2,8 au départ). La vue <strong>Zone de netteté</strong> teinte en rouge ce qui reste net.</li>
+<li>La grande fenêtre (<strong>Agrandir</strong>) charge l’image en plus haute définition quand vous zoomez. Un cercle marque le point cliqué et le zoom se centre sur lui ; la touche F affiche ou masque la zone de netteté.</li>
+<li><strong>Appliquer le flou</strong> crée un calque « Profondeur de champ », modifiable à tout moment. Une fenêtre suit chaque étape, jusqu’à ce que le viewer montre le flou. Le viewer et l’export appliquent ce calque.</li>
+<li><strong>Contours et premier plan</strong> règle le passage du flou aux bords du sujet ; par défaut, les objets flous du premier plan recouvrent une partie du fond, comme avec un vrai objectif. <strong>Personnaliser le bokeh</strong> règle la forme de l’ouverture, l’œil de chat, le liseré et le bokeh tournant.</li>
+<li>Le titre du module et sa grande fenêtre portent la mention <strong>Work In Progress</strong> : le rendu du flou peut encore changer. Vérifiez les mèches fines et les contours à 100 %.</li>
+</ul>
+<h3>Profondeur (Préversion expérimentale)</h3>
+<p><strong>Profondeur</strong> sélectionne les plans de la scène compris entre deux profondeurs, par exemple le sujet seul ou le fond seul, et écrit cette sélection dans le masque du calque actif. Il n’a pas d’onglet : ouvrez-le par <strong>Masquage &gt; Plage de profondeur…</strong> ou ajoutez-le par <strong>Ajouter un module</strong>, catégorie <strong>Retouche</strong>.</p>
+<ul>
+<li>Cliquez sur un plan de l’aperçu pour centrer la plage sur lui, puis élargissez les fondus pour une transition plus douce. <strong>Appliquer au calque</strong> écrit le masque ; le pinceau et la gomme restent disponibles.</li>
+<li><strong>Exporter la carte…</strong> enregistre la carte de profondeur en PNG ou TIFF 16 bits, aux dimensions de la photo recadrée.</li>
+</ul>
+<h3>Carte de profondeur</h3>
+<p>Profondeur, Profondeur de champ et Relight SCS s’appuient sur la même carte de profondeur, estimée sur votre Mac. Le modèle qui l’estime est fourni avec ChromaLux : rien à installer, et vos photos ne quittent pas l’ordinateur.</p>
+<ul>
+<li>Pendant le calcul de l’aperçu rapide, une barre de progression indique l’étape en cours. Le premier calcul d’une session peut demander plusieurs secondes, le temps de charger le modèle.</li>
+<li>Sur une grande photo, <strong>Créer la carte HD</strong> calcule une carte à la définition de la photo, que les trois modules partagent : les contours des cheveux et du sujet sont plus précis, sans nouveau calcul d’un module à l’autre.</li>
+<li>Dans <strong>Calques</strong>, sur un calque Profondeur de champ sans masque, la ligne <strong>Affichage du masque</strong> devient <strong>Carte de profondeur</strong> : <strong>Superposition</strong> et <strong>Masque N/B</strong> montrent la carte de ce calque dans le viewer, sans rien changer à la photo ni à l’export.</li>
+<li>Les trois modules occupent toute la hauteur libre de leur colonne : les réglages de Relight SCS ne défilent plus dans une petite zone.</li>
+</ul>
+<h3>Importer une session Capture One avec Refractio</h3>
+<p>Quand l’application Refractio est installée sur votre Mac, le menu <strong>Fichier</strong> propose <strong>Importer une session Capture One avec Refractio…</strong> et <strong>Importer un export Refractio…</strong>. ChromaLux n’installe pas Refractio : les deux commandes apparaissent dès que l’application est présente.</p>
+<ul>
+<li>Fermez la session dans Capture One, puis choisissez son fichier <code>.cosessiondb</code>, ou un catalogue <code>.cocatalog</code>. Une fenêtre récapitule l’import avant toute écriture : originaux, variantes, albums et favoris, notes, couleurs et mots-clés, fichiers indisponibles.</li>
+<li>Une session Capture One dont des originaux sont dans son dossier devient une session ChromaLux sur place. Le fichier <code>.clssession</code> se place à côté du <code>.cosessiondb</code>, et les sidecars ChromaLux à côté de chaque original. Rien n’est déplacé ni copié, et les fichiers de Capture One ne sont pas modifiés. Les originaux situés hors du dossier de la session sont signalés et ne sont pas importés.</li>
+<li>Un catalogue, ou une session dont aucun original n’est dans son dossier, devient une session qui référence les originaux. Gardez le dossier masqué créé à côté du fichier de session.</li>
+<li>Pour les originaux déjà retouchés dans ChromaLux, choisissez <strong>Garder leurs retouches ChromaLux</strong> (par défaut) ou <strong>Leur ajouter les variantes Capture One</strong>.</li>
+<li>Chaque variante Capture One devient une variante ChromaLux, avec sa note et sa couleur ; le rose devient gris. Les albums, les favoris, les titres, les légendes et les mots-clés suivent.</li>
+<li>Le profil ICC local d’un style est retrouvé et activé dans <strong>Interprétation RAW</strong>, où il apparaît comme <strong>ICC local</strong> avec la mention <strong>(expérimental)</strong>. <strong>Défaut boîtier — repli automatique</strong> revient au profil habituel. Les autres réglages Capture One ne sont pas appliqués à l’import.</li>
+<li>Les couleurs du Finder ne changent que si vous choisissez <strong>Remplacer les couleurs standard du Finder</strong>. Vos tags personnels sont conservés.</li>
+</ul>
+<h3>Inspiration : partir d’un JPEG Capture One (Préversion expérimentale)</h3>
+<p>Dans l’onglet <strong>Inspiration</strong> de <strong>Look</strong>, deux actions partent du JPEG qu’un de vos RAW a donné dans Capture One. ChromaLux compare ce JPEG au rendu du RAW et propose des réglages ordinaires, que vous retrouvez et modifiez dans leurs modules. Rien n’est écrit avant <strong>Appliquer</strong>, et ⌘Z annule l’opération en une étape.</p>
+<ul>
+<li><strong>Retrouver le rendu d’un JPEG Capture One…</strong> : sélectionnez le RAW d’origine dans le Navigateur, puis choisissez son JPEG. La fenêtre montre le JPEG de référence, le RAW actuel et le résultat proposé, avec une intensité de 0 à 100 %.</li>
+<li>Appliquez à <strong>Cette variante RAW uniquement</strong>, à la <strong>Sélection du navigateur</strong> ou au <strong>Dossier</strong>. <strong>Image à contrôler</strong> fait défiler les autres images avant d’appliquer.</li>
+<li><strong>Autres variantes RAW</strong> règle leur exposition : décalage de la référence (par défaut), exposition de chaque image avec la courbe, couleur seule, décalage fixe, ou <strong>Adapter l’exposition à chaque RAW (expérimental)</strong>. Ce dernier mesure chaque image ; pour chacune, gardez l’écart commun, l’écart proposé ou votre valeur.</li>
+<li><strong>Traduire les réglages Capture One…</strong> règle une seule variante RAW, importée avec Refractio, à partir de son JPEG. Par défaut, <strong>Température, exposition et contraste</strong> ne modifie que trois curseurs : la <strong>Température</strong> de la Balance des blancs, l’<strong>Exposition</strong> et le <strong>Contraste</strong>. Le profil actif est conservé ; sans zone neutre fiable, la température ne change pas.</li>
+<li>Trois autres méthodes vont plus loin : <strong>HDR, couleur du JPEG et contraste local</strong>, <strong>Couleur et détail, conserver la lumière</strong> et <strong>Huit réglages importés</strong>. Elles peuvent écrire dans la Plage tonale, les Courbes du film, l’Éditeur de couleurs et le module Détail. <strong>Inclure la couleur du JPEG</strong>, <strong>Contraste local</strong> et <strong>Renforcer la couleur des tons moyens</strong> comparent chaque étape avant d’appliquer.</li>
+<li>Le JPEG doit venir de ce RAW, avec le même cadrage et peu de retouches. Sinon, ChromaLux le refuse et ne change rien.</li>
+</ul>
+<h3>Export JPEG : l’encodeur jpegli</h3>
+<p>Chaque recette d’export JPEG propose un <strong>Encodeur JPEG</strong> : <strong>Standard</strong>, l’encodeur habituel, par défaut, ou <strong>jpegli</strong>.</p>
+<ul>
+<li>À qualité égale, jpegli garde la même fidélité avec des fichiers plus légers, sauf vers 95 % où les deux pèsent autant. À 100 %, ses fichiers font environ la moitié, pour une fidélité un peu moindre.</li>
+<li>À partir de 97 %, jpegli garde toute la définition des couleurs.</li>
+<li>Les deux écrivent des JPEG ordinaires, avec le même profil ICC, la même résolution et les mêmes métadonnées. Le choix est enregistré avec la recette ; le FastJPEG reste en Standard.</li>
+</ul>
+<h3>Retouche de portrait simplifiée</h3>
+<p>La retouche de portrait se concentre sur la peau et les yeux. L’onglet <strong>Retouche</strong> réunit <strong>Outils de correction</strong>, <strong>Sélection du visage</strong>, <strong>Peau, cheveux et vêtements</strong> et <strong>Yeux</strong>.</p>
+<ul>
+<li>Le module <strong>Lèvres et dents</strong> est retiré, ainsi que les réglages de l’iris (<strong>Iris</strong>, <strong>Croissant de lumière</strong>, <strong>Équilibre de l’iris</strong>, <strong>Couleur de l’iris</strong>) et <strong>Couleur des cheveux</strong> et <strong>Couleur des vêtements</strong>. <strong>Yeux</strong> garde <strong>Blanc de l’œil</strong>, <strong>Blanc de l’œil : couleur</strong> et <strong>Vaisseaux</strong> ; les cheveux et les vêtements gardent leur <strong>Équilibre</strong>.</li>
+<li>Les réglages retirés déjà posés restent enregistrés avec la photo, mais ne s’appliquent plus au rendu.</li>
+<li><strong>Zones à protéger</strong> sépare trois gestes : <strong>Protéger</strong> peint une zone, <strong>Gommer</strong> en retire une partie au pinceau et <strong>Supprimer le tracé</strong> efface d’un clic le tracé surligné. <strong>Afficher les protections</strong> montre les zones protégées ; <strong>Tout effacer</strong>, ou <strong>Effacer pour ce visage</strong>, les retire. ⌘Z rétablit chaque geste.</li>
+<li>Une imperfection couverte par une protection puis libérée retrouve sa correction.</li>
+</ul>
+<h3>Film et tirage</h3>
+<ul>
+<li>Sur un RAW, <strong>Aperçu des pellicules…</strong> montre chaque pellicule sur la photo telle que vous l’avez développée, calques locaux compris, tirée sur le papier que la pellicule recommande. <strong>Conserver le papier actuel</strong> garde le papier de la photo pour comparer les pellicules entre elles.</li>
+<li>Deux procédés expérimentaux rejoignent les papiers de <strong>Tirage argentique</strong> : <strong>Cibachrome CCP-D · P10 normal · Exp.</strong> et <strong>Cibachrome CCP-D · P10 +2 min · Exp.</strong>, pour tirer des diapositives. Leur densité vient de mesures publiées et leur couleur est estimée ; la ligne sous le papier le rappelle. Ils font partie du pack <strong>Film Essentials</strong> de cette version, distribué à part : installez-le de nouveau pour les obtenir.</li>
+<li>Sur un papier couleur, sans <strong>Gris équilibrés sur les gris du papier</strong>, chaque couche d’un négatif couleur garde sa propre courbe jusqu’au noir : les ombres gardent la couleur que leur donne la fiche de la pellicule. Les photos déjà tirées peuvent changer légèrement dans les ombres.</li>
+</ul>
+<h3>Nouvelle session</h3>
+<p>Dans la fenêtre <strong>Nouvelle session</strong>, la zone <strong>Ajouter des dossiers de capture</strong> est maintenant décochée par défaut : une nouvelle session n’a plus douze sous-dossiers de capture sans que vous l’ayez demandé. Cochez-la pour retrouver la série proposée.</p>
+<h3>Mises à jour</h3>
+<ul>
+<li>ChromaLux recherche une nouvelle version une fois par heure au plus, au lieu d’une fois par jour : une nouvelle bêta se voit le jour même.</li>
+<li>Les fenêtres de mise à jour et la progression du téléchargement restent au-dessus de ChromaLux : un clic dans l’application ne les fait plus disparaître. Elles se masquent quand vous passez à une autre application.</li>
+</ul>
+<h3>Corrections</h3>
+<ul>
+<li>Dans <strong>Relight SCS</strong>, sculpter la silhouette n’allume plus de faux contre-jour sur ses bords ; les contre-jours voulus ne changent pas.</li>
+<li>Dans la retouche de portrait, sur une photo tournée, l’histogramme et les scopes se mettent à jour dès la première correction.</li>
+</ul>
+</body></html>

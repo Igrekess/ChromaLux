@@ -1,0 +1,85 @@
+<!-- sparkle-sign-warning:
+IMPORTANT: This file was signed by Sparkle. Any modifications to this file requires updating signatures in appcasts that reference this file! This will involve re-running generate_appcast or sign_update.
+-->
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><title>ChromaLux 0.9.5.19 — update notes</title><style>body{font:13px -apple-system,sans-serif;margin:12px 16px;line-height:1.45}h2{font-size:15px}h3{font-size:13px}</style></head>
+<body>
+<p>This version installs from within ChromaLux: choose <strong>ChromaLux &gt; Check for Updates…</strong>, then <strong>Install and Relaunch</strong>. Your photos, sessions, settings and presets are not touched.</p>
+<h3>Depth of field (Work In Progress)</h3>
+<p><strong>Depth of field</strong> simulates a shallower depth of field after the shot: the planes in front of or behind the focus are blurred, with the aperture, bokeh shape and signature you choose. The module has its own tab, <strong>DOF</strong>, in <strong>Develop</strong> (<strong>Adjust</strong> in the Complete interface), right after <strong>Relight SCS</strong>. An existing profile receives this tab once.</p>
+<ul>
+<li>Click a plane in the preview to focus on it, then choose a <strong>Simulated aperture</strong> from f/1 to f/16 (f/2.8 at the start). The <strong>Focus zone</strong> view tints in red what stays sharp.</li>
+<li>The large window (<strong>Enlarge</strong>) loads the picture at a higher resolution when you zoom. A circle marks the clicked point and the zoom centres on it; the F key shows or hides the focus zone.</li>
+<li><strong>Apply blur</strong> creates a “Depth of field” layer, which you can change at any time. A window follows each step, until the viewer shows the blur. The viewer and export apply this layer.</li>
+<li><strong>Edges and foreground</strong> sets how the blur passes the subject's edges; by default, blurred foreground objects cover part of the background, as with a real lens. <strong>Customize bokeh</strong> sets the aperture shape, cat's eye, rim and swirl.</li>
+<li>The module's title and its large window say <strong>Work In Progress</strong>: the blur rendering may still change. Check fine strands and edges at 100%.</li>
+</ul>
+<h3>Depth (Experimental Preview)</h3>
+<p><strong>Depth</strong> selects the planes of the scene between two depths, for instance the subject alone or the background alone, and writes that selection into the active layer's mask. It has no tab: open it with <strong>Masking &gt; Depth range…</strong> or add it with <strong>Add module</strong>, <strong>Retouch</strong> category.</p>
+<ul>
+<li>Click a plane in the preview to centre the range on it, then widen the fades for a softer transition. <strong>Apply to layer</strong> writes the mask; the brush and eraser remain available.</li>
+<li><strong>Export depth…</strong> saves the depth map as a 16-bit PNG or TIFF, at the size of the cropped photo.</li>
+</ul>
+<h3>Depth map</h3>
+<p>Depth, Depth of field and Relight SCS rely on the same depth map, estimated on your Mac. The model that estimates it ships with ChromaLux: nothing to install, and your photos never leave the computer.</p>
+<ul>
+<li>While the quick preview is computed, a progress bar shows the current stage. The first computation of a session can take several seconds, while the model loads.</li>
+<li>On a large photo, <strong>Create HD map</strong> computes a map at the photo's resolution, which the three modules share: hair and subject edges are more precise, with no new computation from one module to the next.</li>
+<li>In <strong>Layers</strong>, on a Depth of field layer with no mask, the <strong>Mask display</strong> row becomes <strong>Depth map</strong>: <strong>Overlay</strong> and <strong>Matte</strong> show that layer's map in the viewer, without changing the photo or the export.</li>
+<li>The three modules fill the free height of their column: the Relight SCS settings no longer scroll in a small box.</li>
+</ul>
+<h3>Import a Capture One session with Refractio</h3>
+<p>When the Refractio application is installed on your Mac, the <strong>File</strong> menu offers <strong>Import Capture One Session with Refractio…</strong> and <strong>Import Refractio Export…</strong>. ChromaLux does not install Refractio: both commands appear as soon as the application is present.</p>
+<ul>
+<li>Close the session in Capture One, then choose its <code>.cosessiondb</code> file, or a <code>.cocatalog</code> catalog. A window sums up the import before anything is written: originals, variants, albums and favorites, ratings, colors and keywords, unavailable files.</li>
+<li>A Capture One session with originals inside its folder becomes a ChromaLux session in place. The <code>.clssession</code> file goes next to the <code>.cosessiondb</code>, and the ChromaLux sidecars next to each original. Nothing is moved or copied, and Capture One's files are not modified. Originals outside the session folder are reported and not imported.</li>
+<li>A catalog, or a session with no original inside its folder, becomes a session that references the originals. Keep the hidden folder created next to the session file.</li>
+<li>For originals already edited in ChromaLux, choose <strong>Keep their ChromaLux edits</strong> (default) or <strong>Add the Capture One variants to them</strong>.</li>
+<li>Each Capture One variant becomes a ChromaLux variant, with its rating and color; pink becomes gray. Albums, favorites, titles, captions and keywords follow.</li>
+<li>A style's local ICC profile is found and enabled in <strong>RAW Interpretation</strong>, where it shows as <strong>Local ICC</strong> marked <strong>(experimental)</strong>. <strong>Camera default — automatic fallback</strong> returns to the usual profile. The other Capture One settings are not applied at import.</li>
+<li>Finder colors change only if you choose <strong>Replace standard Finder colors</strong>. Your personal tags are kept.</li>
+</ul>
+<h3>Inspiration: starting from a Capture One JPEG (Experimental Preview)</h3>
+<p>In the <strong>Inspiration</strong> tab of <strong>Look</strong>, two actions start from the JPEG that one of your RAW files gave in Capture One. ChromaLux compares that JPEG with the RAW rendering and proposes ordinary settings, which you find and change in their modules. Nothing is written before <strong>Apply</strong>, and ⌘Z undoes the operation in one step.</p>
+<ul>
+<li><strong>Match a Capture One JPEG…</strong>: select the original RAW in the Browser, then choose its JPEG. The window shows the reference JPEG, the current RAW and the proposed result, with a strength from 0 to 100%.</li>
+<li>Apply to <strong>This RAW variant only</strong>, the <strong>Browser selection</strong> or the <strong>Folder</strong>. <strong>Preview image</strong> steps through the other pictures before you apply.</li>
+<li><strong>Other RAW variants</strong> sets their exposure: the reference offset (default), each picture's exposure with the curve, color only, a fixed offset, or <strong>Adapt exposure to each RAW (experimental)</strong>. The last one measures each picture; for each, keep the shared offset, the suggested one or your own value.</li>
+<li><strong>Translate Capture One settings…</strong> adjusts a single RAW variant, imported with Refractio, from its JPEG. By default, <strong>Temperature, exposure and contrast</strong> changes only three sliders: the White Balance <strong>Temperature</strong>, <strong>Exposure</strong> and <strong>Contrast</strong>. The active profile is kept; without a reliable neutral area, the temperature does not change.</li>
+<li>Three other methods go further: <strong>HDR, JPEG color and local contrast</strong>, <strong>Color and detail, keep current light</strong> and <strong>Eight imported controls</strong>. They can write into Tonal Range, Film Curves, the Color Editor and the Detail module. <strong>Include JPEG color</strong>, <strong>Local contrast</strong> and <strong>Richer midtones</strong> compare each step before you apply.</li>
+<li>The JPEG must come from that RAW, with the same framing and little retouching. Otherwise ChromaLux refuses it and changes nothing.</li>
+</ul>
+<h3>JPEG export: the jpegli encoder</h3>
+<p>Each JPEG export recipe offers a <strong>JPEG Encoder</strong>: <strong>Standard</strong>, the usual encoder, by default, or <strong>jpegli</strong>.</p>
+<ul>
+<li>At the same quality, jpegli keeps the same fidelity with lighter files, except around 95% where both weigh the same. At 100%, its files are about half the size, a little less faithful.</li>
+<li>From 97%, jpegli keeps the full colour resolution.</li>
+<li>Both write ordinary JPEG files, with the same ICC profile, resolution and metadata. The choice is saved with the recipe; FastJPEG stays with Standard.</li>
+</ul>
+<h3>Simpler portrait retouch</h3>
+<p>Portrait retouch now focuses on the skin and the eyes. The <strong>Retouch</strong> tab holds <strong>Correction tools</strong>, <strong>Face selection</strong>, <strong>Skin, hair and clothing</strong> and <strong>Eyes</strong>.</p>
+<ul>
+<li>The <strong>Lips and teeth</strong> module is removed, as are the iris controls (<strong>Iris</strong>, <strong>Light crescent</strong>, <strong>Iris Equilibrium</strong>, <strong>Iris colour</strong>) and <strong>Hair colour</strong> and <strong>Clothing colour</strong>. <strong>Eyes</strong> keeps <strong>White</strong>, <strong>White: colour</strong> and <strong>Vessels</strong>; hair and clothing keep their <strong>Equilibrium</strong>.</li>
+<li>Removed settings already in place stay saved with the photo, but no longer apply to the rendering.</li>
+<li><strong>Protected areas</strong> separates three gestures: <strong>Paint</strong> paints an area, <strong>Erase</strong> brushes part of it away and <strong>Delete stroke</strong> deletes the highlighted stroke in one click. <strong>Show protections</strong> shows the protected areas; <strong>Clear all</strong>, or <strong>Clear this face</strong>, removes them. ⌘Z restores each gesture.</li>
+<li>A blemish covered by a protection and then freed gets its correction back.</li>
+</ul>
+<h3>Film and print</h3>
+<ul>
+<li>On a RAW, <strong>Film Preview…</strong> shows each film stock on the photo as you developed it, local layers included, printed on the paper the stock recommends. <strong>Keep current paper</strong> keeps the photo's paper to compare the stocks with one another.</li>
+<li>Two experimental processes join the <strong>Darkroom Print</strong> papers: <strong>Cibachrome CCP-D · P10 normal · Exp.</strong> and <strong>Cibachrome CCP-D · P10 +2 min · Exp.</strong>, for printing slides. Their density comes from published measurements and their colour is estimated; the line under the paper says so. They are part of this version's <strong>Film Essentials</strong> pack, distributed separately: install it again to get them.</li>
+<li>On a colour paper, without <strong>Greys balanced on the paper's greys</strong>, each layer of a colour negative keeps its own curve down to black: the shadows keep the colour the film stock's data sheet gives them. Photos already printed may change slightly in the shadows.</li>
+</ul>
+<h3>New session</h3>
+<p>In the <strong>New Session</strong> window, the <strong>Add capture folders</strong> field is now unchecked by default: a new session no longer gets twelve capture subfolders unless you ask for them. Check it to get the proposed series back.</p>
+<h3>Updates</h3>
+<ul>
+<li>ChromaLux checks for a new version at most once an hour, instead of once a day: a new beta shows up the same day.</li>
+<li>The update windows and the download's progress stay above ChromaLux: a click in the application no longer sends them out of sight. They hide when you switch to another application.</li>
+</ul>
+<h3>Fixes</h3>
+<ul>
+<li>In <strong>Relight SCS</strong>, sculpting the silhouette no longer lights false rim light along its edges; intended rim lights do not change.</li>
+<li>In portrait retouch, on a rotated photo, the histogram and scopes update from the first correction.</li>
+</ul>
+</body></html>
