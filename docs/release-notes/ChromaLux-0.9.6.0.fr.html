@@ -1,0 +1,262 @@
+<!-- sparkle-sign-warning:
+IMPORTANT: This file was signed by Sparkle. Any modifications to this file requires updating signatures in appcasts that reference this file! This will involve re-running generate_appcast or sign_update.
+-->
+<!DOCTYPE html>
+<html lang="fr"><head><meta charset="utf-8"><title>ChromaLux 0.9.6.0 — notes de mise à jour</title><style>body{font:13px -apple-system,sans-serif;margin:12px 16px;line-height:1.45}h2{font-size:15px}h3{font-size:13px}</style></head>
+<body>
+<p>Cette version s’installe depuis ChromaLux : arrêtez le partage <strong>ChromaLux Live</strong> s’il est en cours, choisissez <strong>ChromaLux &gt; Rechercher les mises à jour…</strong>, puis <strong>Installer et relancer</strong>. Vos photos, sessions, réglages et préréglages restent en place. Le rendu de certaines photos déjà réglées change : les sections ci-dessous disent lesquelles vérifier avant de les réexporter.</p>
+<h3>Rendu de départ des RAW</h3>
+<ul>
+<li><strong>Deux rendus au choix</strong> : <strong>Linéaire</strong> montre la lumière du capteur sans courbe, pour construire vous-même le contraste. <strong>Classique</strong>, nouveau, donne une photo déjà prête à montrer : tons moyens plus clairs, noirs plus denses, couleurs un peu plus présentes. Il est le même pour tous les boîtiers.</li>
+<li><strong>Au premier lancement</strong>, ChromaLux montre la même photo dans les deux rendus et vous demande lequel appliquer à vos nouveaux RAW. Vous pouvez en changer dans <strong>Réglages &gt; Édition</strong>, ou photo par photo avec <strong>Rendu RAW</strong>. <strong>Intensité Classique</strong> dose l’écart entre les deux.</li>
+<li><strong>Naturel et Contrasté disparaissent.</strong> Vos photos en Naturel, le rendu de départ des versions précédentes, passent en <strong>Linéaire</strong>, et celles en Contrasté passent en <strong>Classique</strong>. Leurs réglages restent, mais leur aspect change : vérifiez une photo déjà livrée avant de la réexporter.</li>
+</ul>
+<h3>Photos RAW</h3>
+<ul>
+<li><strong>Des gris et des ciels plus propres</strong> : les larges taches de couleur que l’on voyait sur un mur, un ciel ou un fond gris, surtout en éclaircissant la photo ou à haute sensibilité, sont retirées dès l’ouverture. Les curseurs de réduction du bruit restent à 0.</li>
+<li><strong>Des détails plus fins</strong> : les bords fins et les textures serrées (tissu, briques, branches) sont plus précis, sans le crénelage qui s’y voyait par endroits.</li>
+<li><strong>Franges de couleur de l’objectif</strong> : le liseré rouge, vert ou violet des contours, plus fort vers les bords de la photo, est mesuré sur chaque photo et retiré dès l’ouverture. L’objectif n’a plus besoin d’être reconnu. Dans <strong>Correction optique</strong>, la case <strong>Aberration chromatique</strong> le désactive.</li>
+<li><strong>Fujifilm X-Trans, contours plus neutres</strong> : les traits fins et les bords noirs et blancs montrent moins de teintes vertes ou magenta à 100 %.</li>
+<li><strong>Points lumineux isolés</strong> : les photosites qui restent allumés, fréquents en moyen format et en pose longue, sont corrigés automatiquement.</li>
+<li><strong>Exports plus rapides</strong>, surtout avec les capteurs X-Trans de Fujifilm.</li>
+<li><strong>Netteté des variantes</strong> : quand une photo RAW a plusieurs variantes, celles dont vous n’aviez pas réglé la netteté pouvaient s’afficher et s’exporter sans la netteté par défaut ; c’est corrigé, et si vous avez livré plusieurs variantes d’une même photo, vérifiez-les et réexportez celles qui paraissent trop douces.</li>
+<li><strong>Sensor Mono</strong> : une photo Fujifilm X-Trans, ou un négatif, qui avait reçu ce réglage de noir et blanc d’une autre photo ou d’un style ne s’exportait pas ; c’est corrigé.</li>
+<li><strong>Netteté des paquets ChromaLux</strong> (.clx et .clxp) : un paquet créé à partir d’une photo RAW garde maintenant la netteté par défaut de toutes ses variantes. Dans un paquet créé avant cette version, la <strong>Quantité</strong> de la netteté peut être restée à 0 : vérifiez-la, et remontez-la si la photo paraît trop douce.</li>
+<li><strong>Un seul réglage de netteté copié</strong>, le Rayon par exemple, vers des photos RAW qui ne sont pas ouvertes ne remet plus leur Quantité à 0. Un style ou un préréglage de l’outil Détail enregistré avec la netteté par défaut la conserve aussi, y compris dans les <strong>Réglages de la prochaine capture</strong>.</li>
+<li><strong>Vos photos déjà réglées</strong> gardent leurs réglages, mais leurs détails changent légèrement à 100 %. Les tons très clairs et les lumières colorées changent aussi, à toutes les tailles : voir ci-dessous.</li>
+<li><strong>Nouveaux formats RAW</strong> : Olympus et OM System (ORF), Pentax (PEF), Hasselblad (3FR et FFF), Leica (RWL), Nikon Coolpix (NRW) et anciens Panasonic et Leica (RAW).</li>
+<li><strong>Couleurs d’appareils récents</strong> : les photos des Nikon Z5 II, Z50 II et P1100, Fujifilm X-E5 et GFX100RF, OM System OM-3, Canon PowerShot V1, Panasonic TZ95D et de trois caméras Phase One s’ouvraient ternes ; elles ont maintenant leurs couleurs.</li>
+<li><strong>Dos Phase One et Leaf Credo</strong> : certains fichiers s’ouvraient trop sombres, d’un diaphragme et parfois plus, car ChromaLux ignorait une partie de l’ISO choisi. Il en tient compte dès l’ouverture. La case <strong>Compensation du boîtier</strong> le montre et permet de l’enlever.</li>
+<li><strong>Appareils noir et blanc</strong> : les photos des Leica M Monochrom et du Pentax K-3 III Monochrome s’ouvraient vertes ; elles sont en gris neutre.</li>
+<li><strong>Ouverture plus rapide des RAW</strong> : les fichiers Nikon, Sony, Canon CR3 et CR2, Fujifilm, Phase One, Hasselblad, Olympus, OM System, Panasonic, Leica, Pentax et Ricoh se lisent plus vite, surtout quand ils sont compressés sans perte.</li>
+<li><strong>Nikon compressés</strong> : de petits points sombres pouvaient apparaître dans les zones brûlées de certains fichiers. C’est corrigé.</li>
+<li><strong>Trait blanc au bord droit ou bas</strong> : certaines photos RAW en montraient un d’un pixel dans leur aperçu et leur Fast JPEG, ou à l’écran quand le recadrage touchait ce bord. Il disparaît.</li>
+<li><strong>Masques peints, sélections IA et lasso</strong> : ils restent sur le sujet quand vous recadrez, redressez, retournez ou pivotez la photo, ou corrigez sa perspective. Un recadrage fait après le masque le décalait, et <strong>Cheveux, peau, vêtements IA</strong> ou le lasso tombaient à côté sur une photo déjà recadrée. Vos masques existants s’affichent comme avant : si l’un d’eux est décalé, refaites-le.</li>
+<li><strong>Voile rouge des masques peints</strong> : sur une photo recadrée, il s’affichait à côté du masque réel. Il le recouvre exactement.</li>
+<li><strong>Composite haute résolution du Panasonic S1R II</strong> : le fichier de 177 mégapixels s’ouvre.</li>
+<li><strong>RAW que ChromaLux ne sait pas encore développer</strong>, comme les petits RAW de Nikon et de Canon : vous voyez l’aperçu de l’appareil, et un message vous le dit au lieu d’un export en échec sans explication.</li>
+</ul>
+<h3>Lumières et couleurs vives</h3>
+<ul>
+<li><strong>Fenêtres, nuages et fronts au soleil</strong> : dans une photo RAW, les tons très clairs perdent leur couleur peu à peu à l’approche du blanc, sans la bande bleue ou rose qui pouvait s’y dessiner.</li>
+<li><strong>Noir et blanc</strong> : les fenêtres, les nuages et les lampes gardent leur modelé et montent jusqu’au blanc. Dans une photo RAW, ils s’arrêtaient à un gris clair uni.</li>
+<li><strong>Lumières bleues</strong> (LED, enseignes, projecteurs de scène) : elles éclairent la photo au lieu de l’assombrir. Un objet d’un bleu très profond, ou un ciel de crépuscule dans une photo équilibrée sur des lampes, peut aussi s’éclaircir un peu.</li>
+<li><strong>Lumières rouges, roses et orange</strong> : plus d’aplat à bord net au milieu d’une lampe ou d’une enseigne, ni de fin trait blanc dans une lampe rose ou magenta, à l’écran comme dans les exports et les tirages.</li>
+<li><strong>Lampes colorées surexposées, capteurs X-Trans</strong> : elles gardent leur couleur jusqu’au blanc, sans trou vert ni plaque grise, même quand vous baissez l’exposition. Un ciel ou une peau surexposés retrouvent aussi mieux leur couleur.</li>
+<li><strong>Photos JPEG, PNG et TIFF</strong> : une image que vous n’avez pas réglée garde exactement ses tons et ses couleurs, à l’écran comme à l’export, tant que l’espace de sortie peut les contenir. ChromaLux éclaircissait un peu ses tons clairs et retouchait ses couleurs les plus vives.</li>
+<li><strong>Éclaircir un JPEG, un PNG ou un TIFF</strong> : quand vous montez l’exposition, les nuages et les autres tons clairs gardent leur modelé au lieu de devenir tout blancs.</li>
+<li><strong>Compression du gamut</strong> : le choix « Historique » disparaît des Réglages et des recettes d’export, car il donne maintenant la même image que « Perceptuel (SCS v1) ». Vos réglages et vos recettes restent valables.</li>
+<li><strong>Vos photos déjà réglées</strong>, RAW comme JPEG, PNG et TIFF, gardent leurs réglages, mais leurs tons les plus clairs et leurs couleurs les plus vives changent. La différence se voit surtout sur les lampes, les enseignes et les fenêtres surexposées, et sur les ciels clairs d’un JPEG que vous aviez éclairci. Avant de réexporter une photo déjà livrée où une lumière forte ou une couleur très vive est visible, vérifiez-la.</li>
+</ul>
+<h3>Réglages de couleur</h3>
+<ul>
+<li><strong>Des réglages qui agissent comme l’œil voit</strong> : un même geste donne le même effet sur toutes les teintes, et sur toutes les peaux, claires ou foncées.</li>
+<li><strong>Vibrance</strong> se voit enfin : elle renforce ou atténue les couleurs discrètes à force égale, quelle que soit leur teinte. Une photo où elle est déjà réglée paraîtra plus colorée, ou plus terne avec une valeur négative.</li>
+<li><strong>Curseurs de couleur du noir et blanc</strong> : ils agissent comme un filtre devant l’objectif. Un geste moyen ne vide plus un visage, un ciel ou un feuillage, qui tombaient au noir.</li>
+<li><strong>Teinte et rotation des couleurs</strong> : un angle donne le même écart pour toutes les couleurs, sans les rendre plus vives ni plus ternes.</li>
+<li><strong>Roues de couleur</strong> : la force est la même tout autour de la roue. Le rouge est un peu moins fort qu’avant, le cyan nettement plus.</li>
+<li><strong>Masques et sélections par couleur</strong> : ils prennent autant de couleurs voisines d’un côté que de l’autre, et la pipette retient la couleur que vous cliquez.</li>
+<li><strong>Protection de la peau</strong> : elle retient les peaux avant le feuillage.</li>
+<li><strong>Vos photos déjà réglées</strong> avec ces outils changent d’aspect. Une photo en noir et blanc, une rotation de teinte ou une Vibrance forte sont à vérifier avant de réexporter.</li>
+</ul>
+<h3>Paquets ChromaLux</h3>
+<ul>
+<li><strong>Emballer en paquet</strong> relit le paquet avant de mettre la photo à la Corbeille : il doit contenir vos derniers réglages, ceux que vous changez pendant l’emballage compris. Si ce n’est pas le cas, la photo reste à sa place et ChromaLux vous le dit.</li>
+<li><strong>Emballer deux photos de même nom</strong> ne remplace plus un paquet ni un fichier déjà présent dans le dossier. Quand une photo RAW et un JPEG partagent leurs métadonnées, celles du RAW restent avec lui.</li>
+<li><strong>Déballer le paquet</strong> rend la photo avec ses derniers réglages, sa note et ses métadonnées. Le paquet ne part à la Corbeille qu’après vérification des fichiers.</li>
+<li><strong>Déballer un paquet tout juste ouvert</strong> ne laisse plus le paquet à côté de la photo.</li>
+<li><strong>Plusieurs paquets sélectionnés</strong> : coller des réglages, appliquer un style, recadrer ou faire pivoter modifie chacun d’eux. ChromaLux annonçait une réussite, mais les paquets ne changeaient pas. Si vous l’avez fait avec une version précédente, vérifiez ces paquets et recommencez au besoin.</li>
+<li><strong>Exporter un paquet à plusieurs variantes</strong> donne la variante que vous avez choisie, et un fichier pour chacune. C’était toujours la variante active : si vous avez livré plusieurs variantes d’un même paquet, vérifiez-les.</li>
+<li><strong>Supprimer une variante</strong> d’un paquet n’envoie plus le paquet entier à la corbeille de la session.</li>
+<li><strong>Sans dossier de sortie</strong>, un paquet s’exporte dans le dossier où il se trouve. De même, <strong>Créer un paquet</strong> à partir d’un paquet place le nouveau à côté du premier.</li>
+<li><strong>Les étiquettes de couleur et les tags du Finder</strong> d’un paquet restent en place quand vous changez ses réglages. Ils suivent aussi la photo quand vous l’emballez et quand vous la déballez.</li>
+<li><strong>Copier les métadonnées</strong> d’un paquet affiché copie bien les siennes. La copie était vide, et la coller effaçait celles des autres photos : si vous l’avez fait avec une version précédente, vérifiez toutes les métadonnées de ces photos : titre, description, mots-clés, copyright, crédits…</li>
+<li><strong>Exporter un paquet</strong> en JPEG, TIFF ou PNG, ou <strong>Créer un paquet</strong> à partir d’un paquet, garde son titre, ses mots-clés, ses crédits et sa note : ils manquaient dans les fichiers obtenus.</li>
+<li><strong>La note, les étiquettes et les mots-clés d’un paquet</strong> s’affichent dès que vous l’emballez, et aussi quand vous le recevez seul, sans son fichier .xmp. Ils n’apparaissaient pas, et la note ou l’étiquette que vous donniez alors pouvait les effacer.</li>
+<li><strong>Le nom et les albums de la photo</strong> sont conservés : une photo dont le nom contient un espace ou un accent ressortait du paquet sous le nom « original », et une photo emballée quittait ses albums.</li>
+<li><strong>Renommer, déplacer ou copier un paquet</strong> juste après l’avoir réglé emporte vos derniers réglages : ils pouvaient rester en arrière.</li>
+<li><strong>Ouvrir plusieurs paquets coup sur coup</strong> : l’un d’eux pouvait perdre les fichiers qui servent à le régler, et ses réglages ne s’enregistraient plus jusqu’à sa prochaine ouverture.</li>
+<li><strong>Un paquet modifié sur un autre Mac pendant que vous le réglez</strong> garde les réglages de l’autre Mac. L’exporter ou lui ajouter une variante pouvait les remplacer par les vôtres, sans rien dire. ChromaLux vous prévient, et garde les vôtres à part sur ce Mac. Déballer le paquet ne les efface plus.</li>
+<li><strong>Un paquet sur un disque en lecture seule</strong> s’ouvre sans message d’erreur tant que vous ne changez pas ses réglages.</li>
+<li><strong>Quitter juste après avoir réglé plusieurs paquets</strong> affiche la progression de leur enregistrement. Si l’un d’eux ne peut pas être enregistré, ChromaLux vous le dit avant de se fermer. Vos réglages restent sur le Mac, et ChromaLux essaie de nouveau à l’ouverture suivante.</li>
+<li><strong>Relancer ChromaLux</strong>, dans les Réglages, relance bien l’application quand vos derniers réglages sont encore en cours d’enregistrement : elle se fermait sans se rouvrir.</li>
+</ul>
+<h3>Profondeur de champ</h3>
+<ul>
+<li><strong>Un flou plus proche d’un objectif</strong> : il est calculé dans la lumière de la scène, avant vos réglages. Les petites lumières floues donnent des disques nets et réguliers.</li>
+<li><strong>Le module n’est plus en cours de mise au point</strong> : la mention <strong>Work In Progress</strong> disparaît de son titre.</li>
+<li><strong>Franges colorées</strong>, nouveau réglage, à 0 par défaut : borde les lumières floues de vert derrière la mise au point et de magenta devant. Les signatures Helios, Vintage et Anamorphique en ajoutent un peu.</li>
+<li><strong>Repères de distance</strong> : quand la profondeur d’un objet est mal estimée, tirez un point sur lui pour lui donner la distance d’un autre. Trois curseurs éloignent ou rapprochent les plans proche, milieu et lointain. L’icône <strong>Repères</strong> est sous l’aperçu, à droite de <strong>Zone de netteté</strong>.</li>
+<li><strong>Intensité</strong> remplace l’ouverture f/ : c’est la taille du flou, de 6 à 100.</li>
+<li><strong>L’image suit les réglages</strong> du panneau, avant et après l’application.</li>
+<li><strong>Appliquer le flou</strong> rend la main aussitôt. La carte de profondeur détaillée se calcule ensuite, et l’export l’attend.</li>
+<li><strong>Export plus rapide</strong> des photos qui portent ce flou.</li>
+<li>L’<strong>opacité</strong> du calque dose ce flou sans en changer le caractère : les petites lumières gardent leurs disques nets.</li>
+<li><strong>Un nouveau calque Relight SCS</strong> se place juste sous la Profondeur de champ : sa lumière devient floue avec la photo. Vous pouvez le déplacer dans le panneau <strong>Calques</strong>.</li>
+<li><strong>Bords des photos verticales, carrées ou très larges</strong> : une bande étroite, le long d’un bord, pouvait être prise pour un premier plan et recevoir un flou faux. Une photo qui n’a encore ni calque ni masque de profondeur n’a plus ce défaut. Les autres gardent leur carte de profondeur : pour enlever la bande, supprimez d’abord les calques et les masques de profondeur enregistrés sur cette photo, puis créez un nouveau calque.</li>
+<li><strong>Un pinceau, un réglage masqué ou un Relight placé sous la Profondeur de champ</strong> devient flou avec la photo, au lieu de garder un bord net.</li>
+<li><strong>Vos calques existants</strong> : leur rendu change un peu. Sur une photo recadrée, le flou paraît plus fort, car il ne dépend plus du recadrage. Avant de réexporter une photo déjà livrée, vérifiez ce calque et baissez son intensité si besoin.</li>
+<li><strong>Avec un masque, ou dans un autre mode que Normal</strong>, sur une photo dont la distorsion de l’objectif est corrigée : le flou suit la photo jusqu’aux coins, au lieu de se décaler à côté du sujet. Ces calques changent légèrement.</li>
+<li><strong>Une photo enregistrée avec cette version, puis ouverte dans une version antérieure</strong> : le flou s’affiche, sans la correction des repères de distance ni les <strong>Franges colorées</strong>, qui restent enregistrées.</li>
+</ul>
+<h3>Relight SCS</h3>
+<ul>
+<li><strong>Lampe de studio</strong>, une nouvelle source que vous placez autour du sujet : angle, hauteur, distance, taille, température. Elle porte des ombres et des reflets sur la personne et tient compte de la lumière déjà présente dans la photo. Un nouveau calque commence par elle ; <strong>Modelage</strong>, <strong>Éclairage diffus</strong> et <strong>Contre-jour</strong> restent disponibles.</li>
+<li><strong>Cinq zones à cocher</strong> : visage, cheveux, peau, vêtements et objets, au lieu d’une seule zone à la fois.</li>
+<li><strong>Couleurs fidèles à toutes les peaux</strong> : une lumière colorée se mélange à celle de la photo comme le ferait une gélatine, avec la lampe de studio comme avec les pinceaux.</li>
+<li><strong>Cheveux, barbes et contours</strong> : le fond vu entre les mèches ne s’éclaire plus, et le liseré sur les bords est bien plus discret. Dans les cheveux fins, la lumière s’efface avec les mèches au lieu de s’arrêter net.</li>
+<li><strong>Panneau plus compact</strong> : l’aperçu reste visible pendant que vous réglez, chaque curseur tient sur une ligne, et trois rubriques se replient, <strong>Lampe</strong>, <strong>Couleur</strong> et <strong>Contour et masque</strong>.</li>
+<li><strong>L’image suit les réglages</strong> du panneau dès que le calque existe, et <strong>Appliquer</strong> n’attend plus de carte détaillée.</li>
+<li><strong>Photo dont l’objectif est corrigé</strong> : la lumière reste sur le sujet jusqu’aux bords de l’image. Elle se décalait un peu avec la correction de distorsion.</li>
+<li><strong>Le module n’est plus expérimental</strong> : la mention <strong>Préversion expérimentale</strong> disparaît de son titre.</li>
+<li><strong>Vos calques existants</strong> gardent leurs sources, leurs réglages et leurs masques corrigés, mais <strong>leur rendu change</strong> : la photo est analysée de nouveau à l’ouverture, en quelques secondes. Certaines parties peuvent être plus claires, plus sombres ou plus modelées. Avant de réexporter une photo déjà livrée, vérifiez son calque Relight SCS.</li>
+<li><strong>Retour à une version antérieure</strong> : une photo dont le calque Relight SCS a été enregistré avec cette version ne peut pas y être exportée, et son aperçu manque. Le calque est conservé : la photo s’exporte de nouveau ici, sans rien refaire.</li>
+</ul>
+<h3>Vignettage</h3>
+<ul>
+<li><strong>Nouveau vignettage</strong> : une perte de lumière progressive, sans transition visible, qui suit le recadrage. Vous la centrez à la main dans l’image, ou sur le sujet.</li>
+<li><strong>Vos vignettages existants</strong> ne changent pas. Dans le module, <strong>Utiliser le nouveau vignettage</strong> les fait passer au nouveau.</li>
+</ul>
+<h3>Calques</h3>
+<ul>
+<li><strong>Les sélections IA disent ce qu’elles sélectionnent</strong> : <strong>Personne entière IA</strong>, <strong>Cheveux, peau, vêtements IA</strong> (l’ancien Pinceau de sélection IA), <strong>Objet IA</strong> et <strong>Arrière-plan IA</strong> sont réunies dans le menu Masquage.</li>
+<li><strong>Objet IA fonctionne sans rien installer</strong> : cliquez sur une fleur, une voiture ou un produit, ChromaLux sélectionne l’objet s’il se détache du décor. Il fallait jusqu’ici télécharger un modèle.</li>
+<li><strong>Voir la sélection avant de cliquer</strong> : avec <strong>Personne entière IA</strong>, <strong>Objet IA</strong> et <strong>Arrière-plan IA</strong>, la zone que le clic prendrait se teinte en bleu sous le pointeur, et ce qui est déjà sélectionné en orangé.</li>
+<li><strong>Calques que ChromaLux ne peut pas lire</strong>, parce qu’ils viennent d’une version plus récente ou d’un module absent : ils restent enregistrés avec la photo, et le panneau <strong>Calques</strong> le dit. Ils pouvaient être effacés, parfois dès l’ouverture de la photo. En attendant de pouvoir les lire, ChromaLux n’ajoute pas de calque de réglage à cette photo et refuse de l’exporter ou de l’imprimer sans eux. Le panneau <strong>Calques</strong> propose de les supprimer, et <strong>Annuler</strong> les restaure.</li>
+<li><strong>Nouvelle variante</strong> donne une variante sans calque : créée depuis une seule photo, elle reprenait ceux de la variante quittée.</li>
+<li><strong>Supprimer à la fois une variante et une autre photo</strong> affichée à côté retire bien les deux : la photo pouvait rester, sans aucun message.</li>
+<li><strong>Annuler une commande donnée à plusieurs photos</strong> rend aussi à la photo affichée les calques et les masques qu’elle avait avant, et <strong>Rétablir</strong> les change de nouveau : ils restaient comme la commande les avait laissés.</li>
+<li><strong>Annuler Nouvelle variante sur plusieurs photos RAW</strong> retire toutes les variantes créées en une seule fois, même si vous les avez déjà regardées : la première annulation ne changeait rien, et les suivantes échouaient.</li>
+</ul>
+<h3>Curseurs, courbes et roues</h3>
+<ul>
+<li>Les curseurs de <strong>saturation</strong>, de <strong>luminosité</strong> et de <strong>densité</strong> retrouvent une piste unie, plus discrète, à la place du dégradé de gris. Les dégradés de couleur (Température, Teinte…) ne changent pas.</li>
+<li>Si la photo change pendant que vous tenez un curseur, une courbe, un niveau ou une roue de couleur (flèche du clavier, photo qui arrive en capture connectée), le réglage reste sur <strong>la photo de départ</strong> : la suite du geste pouvait s’écrire dans la photo suivante.</li>
+<li>De même, si vous changez de variante pendant ce geste, la variante change et <strong>le geste s’arrête là</strong>.</li>
+<li>Un curseur que vous tenez <strong>continue de suivre la souris</strong> si une autre application passe au premier plan : il s’arrêtait, sans enregistrer la suite.</li>
+<li><strong>Éditeur de nœuds</strong> : un outil <strong>Ton</strong> ajouté agit maintenant aussi fort que celui d’origine, à réglages égaux ; il agissait environ deux fois moins. Une photo qui en contient déjà un change de rendu : vérifiez-la.</li>
+</ul>
+<h3>Affichage</h3>
+<ul>
+<li><strong>Tous les onglets de Développer visibles</strong> : la colonne de gauche s’ouvre assez large pour les montrer tous, et l’onglet Relight SCS s’appelle maintenant <strong>Relight</strong>. Une largeur déjà réglée par vous ne change pas.</li>
+<li><strong>Une grande photo JPEG ou PNG vue en entier</strong> garde la même netteté : certaines zones devenaient un peu plus nettes, puis un peu plus douces, sans arrêt.</li>
+<li><strong>Résolution des aperçus</strong> : le réglage <strong>Dimension max</strong>, dans <strong>Réglages &gt; Viewer</strong>, donne aussi la taille des aperçus développés enregistrés avec la session et celle des exports <strong>FastJPEG</strong>. À 2 880 pixels, la valeur de départ, rien ne change. Si vous choisissez une taille plus grande, les aperçus sont refaits en arrière-plan ; ils prennent alors plus de temps et de place.</li>
+<li><strong>Navigateur</strong> : les vignettes des photos JPEG, PNG et TIFF montrent vos réglages.</li>
+<li><strong>Loupe Focus</strong> : elle retrouve la zone choisie à la main, cherche les visages dans le recadrage et montre le centre d’une photo sans visage. Elle suit l’exposition dès que la main ralentit.</li>
+</ul>
+<h3>Histogramme</h3>
+<ul>
+<li><strong>Vectorscope plus lisible</strong> : les teintes sont réparties comme l’œil les perçoit, avec six couleurs nommées sur le cercle et, pour chacune, la limite de l’espace de sortie. Une seule ligne sert à toutes les peaux, claires ou foncées. Passez le pointeur sur la photo : la couleur survolée apparaît dans le vectorscope. L’engrenage permet de placer le rouge en haut ou à droite. Quand le calque choisi a un masque, seuls les pixels du masque sont en couleur ; le bouton <strong>Masque</strong> revient à la photo entière.</li>
+<li><strong>Comparer deux photos</strong> : dans le Browser, clic droit sur une photo, puis <strong>Épingler comme référence</strong>. Le bouton <strong>A</strong> qui apparaît dans l’histogramme, le vectorscope et la parade montre alors ses courbes à côté de celles de la photo affichée (<strong>B|A</strong>) ou superposées (<strong>A+B</strong>). La référence reste en place quand vous changez de photo, ce qui permet d’accorder toute une série.</li>
+<li><strong>Scopes sous la photo</strong> : <strong>Affichage &gt; Panneaux &gt; Afficher les scopes</strong> (<strong>⌥⌘B</strong>), ou le bouton <strong>Scopes</strong> de la barre d’outils, ouvre le vectorscope et la parade l’un à côté de l’autre sous le viewer. Ils sont masqués au départ, et ChromaLux garde leur taille.</li>
+<li>Avec une photo JPEG, PNG ou TIFF, l’histogramme et les autres instruments de mesure portent sur <strong>l’image entière</strong> : ils n’en montraient parfois qu’une petite partie.</li>
+<li>De même, l’aperçu avant impression et l’image en fausses couleurs que vous exportez montrent toute la photo. <strong>Les tirages et les planches contact</strong> n’étaient pas concernés.</li>
+<li><strong>Parade</strong> : elle garde une seule échelle, de 0 à 1 (en EV pour Scène).</li>
+</ul>
+<h3>Double exposition</h3>
+<ul>
+<li><strong>Deux photos de tailles ou d’orientations différentes</strong> s’assemblent maintenant correctement, en RAW, en JPEG ou les deux : la première donne le cadre, la seconde y est placée entière et centrée, et le DNG a le cadrage de l’aperçu. La fenêtre pouvait s’ouvrir vide.</li>
+<li><strong>La position, la rotation et l’échelle de B</strong> s’appliquent de la même façon à l’écran et dans le DNG, avec n’importe quel décalage : entre deux RAW de même taille, un décalage de plus d’un pixel restait sans effet. Une paire déjà recalée peut changer d’aspect.</li>
+<li><strong>Des molettes</strong> règlent la position, la rotation et l’échelle de B : faites-les glisser, ou défiler, et l’image suit. <strong>Maj</strong> ralentit dix fois le réglage, un double-clic le remet à zéro.</li>
+<li><strong>Les vignettes de A et de B</strong> gardent les proportions des photos : elles étaient écrasées en carré.</li>
+<li><strong>L’aperçu a la luminosité du DNG</strong> : il était beaucoup plus sombre. Le bouton <strong>Afficher l’image composée</strong> ramène la vue après <strong>Afficher A</strong> ou <strong>Afficher B</strong>.</li>
+<li><strong>Échanger la référence</strong> échange aussi les noms et les vignettes : <strong>Afficher A</strong> montrait l’autre photo.</li>
+</ul>
+<h3>Mire de séance</h3>
+<ul>
+<li><strong>Nouveau module, réservé à ChromaLux Pro</strong> : photographiez une mire de couleurs sous la lumière du plateau, placez ses quatre coins, et ChromaLux en tire la balance des blancs, l’exposition et les couleurs. Appliquez-les aux photos sélectionnées, ou à toutes les captures suivantes du même boîtier.</li>
+<li>Vous pouvez garder plusieurs lumières dans une session et passer de l’une à l’autre. La correction des couleurs n’est proposée que si elle rapproche vraiment la photo de la mire.</li>
+<li>Le module se trouve dans <strong>Calibration</strong> et dans la capture connectée, sous les <strong>Réglages de la prochaine capture</strong>.</li>
+<li>Il est <strong>encore en test</strong>, comme <strong>Caractériser un boîtier</strong> et l’<strong>Éditeur de profils</strong> : leur titre porte la mention <strong>Préversion expérimentale</strong>. Dites-nous ce qu’ils donnent avec votre mire et votre boîtier.</li>
+</ul>
+<h3>Caractériser un boîtier</h3>
+<ul>
+<li><strong>Nouveau module, réservé à ChromaLux Pro</strong>, à la place de <strong>Couleur (mire)</strong> dans <strong>Calibration</strong> : photographiez une mire de 24 plages sous chaque lumière que vous utilisez, et ChromaLux vous dit si le profil de votre boîtier convient.</li>
+<li>Quand une correction est utile, il crée un profil corrigé, que vous pouvez choisir par défaut pour ce boîtier. Sinon, il vous dit qu’il n’y a rien à gagner.</li>
+<li>Le module sert surtout aux boîtiers qui n’ont pas de profil ChromaLux dédié, en particulier sous une lumière chaude.</li>
+</ul>
+<h3>Brief</h3>
+<ul>
+<li><strong>Rapport PDF redessiné</strong> : la photo, ses zones numérotées et les consignes se lisent ensemble dès la première page, avec un en-tête et des pages numérotées. Le brief général vient en premier, et les références sont présentées côte à côte.</li>
+<li><strong>Votre logo dans l’en-tête</strong> : choisissez-le une fois dans le module Brief, avec <strong>Logo du PDF</strong> ; il s’imprime sur chaque page.</li>
+<li><strong>Calques masqués</strong> : les consignes d’un calque masqué n’apparaissent plus dans le PDF, et les numéros correspondent toujours à ceux de la photo.</li>
+<li><strong>Outil d’annotation resté actif</strong> : il ne garde plus les clics quand vous passez à un autre outil, par exemple pour placer les coins d’une mire ou prendre une mesure.</li>
+</ul>
+<h3>Impression</h3>
+<ul>
+<li><strong>Traits de coupe</strong> : dans le module Impression, imprimez des lignes fines aux quatre coins pour couper droit, au bord de la photo ou autour de sa bordure.</li>
+<li><strong>Bordure</strong> blanche ou noire, en millimètres. L’aperçu, le tirage et l’export montrent la même page.</li>
+</ul>
+<h3>Capture connectée</h3>
+<ul>
+<li><strong>La photo s’affiche plus tôt</strong> : pendant que le RAW arrive, la visionneuse montre déjà le JPEG qu’il contient. Quand la capture reprend les réglages de la photo affichée, et qu’elle lui ressemble, ce JPEG prend leurs couleurs.</li>
+<li><strong>Câble débranché pendant une rafale</strong> : au rebranchement, ChromaLux reçoit les photos que le boîtier a gardées en mémoire. Un boîtier Fujifilm pouvait les perdre à la connexion ou à l’ouverture du Live View. Laissez le boîtier allumé.</li>
+</ul>
+<h3>Reprendre une session Capture One</h3>
+<ul>
+<li>L’import passe maintenant toujours par un export créé dans l’application <strong>Refractio</strong> : exportez la session ou le catalogue dans Refractio, puis choisissez <strong>Fichier &gt; Importer un export Refractio…</strong>. La commande qui lisait directement une session Capture One est retirée.</li>
+<li>Les sessions déjà importées ne changent pas.</li>
+</ul>
+<h3>Vitesse et mémoire</h3>
+<ul>
+<li><strong>Exports plus rapides</strong> en JPEG et en TIFF, en plusieurs espaces couleur à la fois, ainsi que les panoramas et les fusions HDR. Le Mac reste éveillé pendant ces travaux.</li>
+<li><strong>Noter plusieurs centaines de photos</strong> d’un coup ne bloque plus la fenêtre.</li>
+<li><strong>ChromaLux s’ouvre plus vite</strong>, et directement sur la dernière photo que vous regardiez : la première photo du dossier s’affichait d’abord.</li>
+<li><strong>Quand vous relâchez un curseur</strong> sur une photo RAW, l’image définitive arrive plus tôt et en une seule fois.</li>
+<li><strong>La photo suivante s’affiche plus tôt</strong>, surtout quand vous parcourez vite un dossier de photos RAW.</li>
+<li><strong>Quand vous vous déplacez dans une photo RAW à 100 %</strong>, l’image se complète presque aussitôt, sans à-coups.</li>
+<li><strong>Quand vous tirez un curseur à 100 %</strong>, l’image suit bien mieux la main : près de deux fois plus d’images par seconde sur un RAW de 45 mégapixels.</li>
+<li><strong>Le pinceau de masque</strong> ne marque plus d’arrêt au relâchement, même sur un masque de plusieurs dizaines de traits.</li>
+<li><strong>Renommer, copier ou déplacer des centaines de photos</strong> prend beaucoup moins de temps, et ChromaLux n’a plus à analyser ces photos une seconde fois.</li>
+<li><strong>Les JPEG et les TIFF</strong> que vous faites défiler ne sont plus lus qu’une fois.</li>
+<li><strong>La Loupe Focus</strong> se place sur le visage plus tôt, et sur toutes les photos RAW : certaines n’étaient jamais analysées.</li>
+<li><strong>Les exports et la Loupe Focus</strong> demandent moins de mémoire, et la mémoire prise par une autre application ne ralentit plus ChromaLux.</li>
+<li><strong>Quand vous ne touchez à rien</strong>, ChromaLux n’occupe presque plus le processeur, y compris avec les <strong>Fausses couleurs</strong> ou des dizaines de photos sélectionnées : le Mac chauffe moins et sa batterie dure plus longtemps.</li>
+<li><strong>ChromaLux Live</strong> : sur l’iPad, la grille s’affiche plus vite, et un zoom à 100 % n’attend plus la préparation des photos que personne ne regarde. Les images envoyées pour ce zoom pèsent environ deux fois moins : elles arrivent plus vite en Wi-Fi.</li>
+<li><strong>Profondeur, Profondeur de champ et Relight SCS</strong> sont prêts plus tôt : ChromaLux charge le modèle de profondeur en arrière-plan après l’ouverture. La première carte pouvait attendre une vingtaine de secondes après une installation.</li>
+<li><strong>Exporter une grande sélection</strong> ne bloque plus la fenêtre : avec 300 photos, elle pouvait rester figée plusieurs minutes avant le premier fichier.</li>
+<li><strong>Réglages plus fluides</strong> pendant la mise à jour des aperçus, des analyses et des enregistrements, y compris sur les photos retouchées, pour l’opacité des calques et avec Sync All.</li>
+<li><strong>Démarrage plus rapide et application plus légère.</strong> Les TIFF compressés et les JPEG s’ouvrent aussi plus vite.</li>
+<li><strong>Aperçus sur le disque</strong> : dans <strong>Réglages &gt; Viewer</strong>, vous choisissez la place qui leur est réservée. Les vignettes partent en dernier.</li>
+<li><strong>Mac qui économise l’énergie ou qui chauffe</strong> : ChromaLux ne prépare que les photos visibles, et reprend le reste ensuite.</li>
+<li><strong>Au premier lancement</strong>, les aperçus enregistrés sont refaits une fois.</li>
+</ul>
+<h3>Corrections</h3>
+<ul>
+<li><strong>Première séance</strong> : l’application ne reste plus bloquée sur l’écran d’accueil après la création de la séance.</li>
+<li><strong>Masque de couleur</strong> : ajouter un masque de couleur dans l’onglet <strong>Local</strong>, ou choisir <strong>Mask 1</strong> dans Balance des couleurs, empêchait l’enregistrement de tous les réglages de la photo jusqu’à sa fermeture. C’est corrigé.</li>
+<li><strong>Changer les photos sélectionnées</strong> pouvait, dans de rares cas, fermer ChromaLux de façon inattendue. Quitter aussi, pendant le calcul du filtrage d’un tirage.</li>
+<li><strong>Épreuvage écran</strong> et <strong>Alerte gamut</strong>, dans le module <strong>Impression</strong>, agissent de nouveau sur l’aperçu : cochés, ils ne changeaient rien.</li>
+<li><strong>L’aperçu avant impression</strong> d’une photo RAW montre la photo développée. Il pouvait garder l’aperçu JPEG de l’appareil ; l’impression, elle, était juste.</li>
+<li><strong>BdB auto</strong> et <strong>Dominante</strong> sur un JPEG ou un TIFF : la couleur est juste dès que la photo s’ouvre. Elle pouvait garder la moyenne de la photo précédente jusqu’au premier réglage.</li>
+<li><strong>Exporter un DNG créé par ChromaLux</strong> (HDR, Focus Stack, double exposition) fonctionne de nouveau : l’export échouait avec le message « L’analyse de la source a échoué. ».</li>
+<li><strong>Exporter une photo retouchée</strong> que vous avez renommée, étiquetée dans le Finder ou copiée fonctionne sans l’ouvrir d’abord : l’export échouait.</li>
+<li><strong>Deux photos qui échangent leurs noms</strong> gardent chacune leurs réglages quand vous annulez, et leur place dans une planche contact ouverte.</li>
+<li><strong>Après un import</strong>, avec <strong>Ouvrir la collection</strong> sur <strong>Toujours</strong>, la première photo importée s’affiche. Un dossier déposé sur la fenêtre ouvre lui aussi sa première photo.</li>
+<li><strong>Plusieurs photos retouchées affichées ensemble</strong>, après avoir été renommées, étiquetées ou copiées, montrent toutes leurs réglages : seule la photo active les montrait.</li>
+<li><strong>Fausses couleurs</strong> : la carte reste complète quand vous vous déplacez dans une photo RAW agrandie.</li>
+<li><strong>Points magenta dans la vue entière</strong> : une très petite lumière brûlée, comme un reflet sur une croix dorée, devenait magenta quand un grand RAW était montré en entier. Elle reste blanche, comme à 100 %.</li>
+<li><strong>Panneaux à jour quand vous changez de photo</strong> : la ligne <strong>Boîtier</strong>, le <strong>Rendu RAW</strong> et le texte de <strong>Correction optique</strong> décrivent toujours la photo active. Ils pouvaient garder ceux de la photo précédente, sans effet sur l’image.</li>
+<li><strong>Quitter</strong> fonctionne quand la fenêtre Double exposition ou un assemblage HDR ou panorama est ouvert.</li>
+<li><strong>Planches-contacts</strong> : la page s’agrandit d’une rangée à la fois. Une planche trop grande pour être exportée est refusée avec un message, au lieu de perdre des photos.</li>
+<li><strong>Planche-contact sans planche ouverte</strong> : quand vous créez la planche depuis la question posée, vos photos s’y ajoutent aussitôt.</li>
+<li><strong>Aperçu de tirage à 100 %</strong> : il s’ouvre au milieu de la page, et non dans son coin blanc, et garde sa place quand vous changez un réglage.</li>
+<li><strong>Après un NEF « haute efficacité »</strong>, un JPEG, un TIFF ou un PNG n’affiche plus la ligne « Décodage RAW » de la photo précédente, et ses curseurs de hautes lumières sont de nouveau disponibles.</li>
+<li><strong>Photo assemblée</strong> : la regarder ne modifie plus ses réglages.</li>
+<li><strong>Fausses couleurs enregistrées en PNG</strong> : elles se posent sur la photo développée.</li>
+<li><strong>Macs associés</strong> : deux photos qui échangent leurs noms le font sur les deux Macs.</li>
+<li><strong>Fichiers « ._ »</strong> des disques externes : ils n’apparaissent plus dans Toutes les images ni dans les albums intelligents.</li>
+<li><strong>Barre de menus</strong> : elle pouvait rester vide après l’ouverture ou la fermeture d’un module flottant. Elle reste en place.</li>
+<li><strong>Réglages de la prise suivante en RAW + JPEG</strong> : « Copier depuis la dernière » ne reprenait aucun réglage quand le boîtier envoyait aussi un JPEG. Les réglages du RAW précédent sont repris.</li>
+<li><strong>Thème clair ou sombre</strong> : changer de thème garde partout des textes lisibles, y compris dans la fenêtre Réglages, et ne bloque plus l’app quand le second viewer est ouvert.</li>
+<li><strong>Enregistrement pendant une sauvegarde</strong> : dans de rares cas, une note ou un mot-clé donné pendant la sauvegarde de la séance pouvait ne pas être enregistré. C’est corrigé.</li>
+</ul>
+<h3>Mises à jour</h3>
+<ul>
+<li><strong>Pour installer cette version-ci</strong>, arrêtez d’abord le partage <strong>ChromaLux Live</strong> s’il est en cours, puis cliquez sur <strong>Installer et relancer</strong>. Les suivantes ne le demanderont plus.</li>
+<li><strong>Installer et relancer</strong> fonctionne pendant que <strong>ChromaLux Live</strong> partage des images : le partage s’arrête, puis ChromaLux se relance à jour. Le bouton ne faisait rien, et il fallait quitter puis rouvrir ChromaLux.</li>
+<li>Pendant un export ou une capture connectée, une fenêtre dit ce que l’installation attend et propose <strong>Attendre</strong> ou <strong>Installer maintenant</strong>.</li>
+<li>La progression du téléchargement reste de nouveau au-dessus de ChromaLux.</li>
+<li><strong>Rechercher maintenant…</strong> ferme les Réglages, qui bloquaient la fenêtre de mise à jour.</li>
+</ul>
+</body></html>

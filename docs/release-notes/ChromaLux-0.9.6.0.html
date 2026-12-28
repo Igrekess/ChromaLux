@@ -1,0 +1,262 @@
+<!-- sparkle-sign-warning:
+IMPORTANT: This file was signed by Sparkle. Any modifications to this file requires updating signatures in appcasts that reference this file! This will involve re-running generate_appcast or sign_update.
+-->
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><title>ChromaLux 0.9.6.0 — update notes</title><style>body{font:13px -apple-system,sans-serif;margin:12px 16px;line-height:1.45}h2{font-size:15px}h3{font-size:13px}</style></head>
+<body>
+<p>This version installs from ChromaLux: stop <strong>ChromaLux Live</strong> sharing if it is on, choose <strong>ChromaLux &gt; Check for Updates…</strong>, then <strong>Install and Relaunch</strong>. Your photos, sessions, settings and presets stay in place. Some photos you have already adjusted will look different: the sections below say which ones to check before you export them again.</p>
+<h3>Starting render of RAW photos</h3>
+<ul>
+<li><strong>Two renders to choose from</strong>: <strong>Linear</strong> shows the light of the sensor without a curve, so that you build the contrast yourself. <strong>Classic</strong>, new, gives a photo that is ready to show: lighter midtones, denser blacks, slightly richer colors. It is the same for every camera.</li>
+<li><strong>At first launch</strong>, ChromaLux shows the same photo in both renders and asks which one to apply to your new RAW photos. You can change it in <strong>Settings &gt; Editing</strong>, or photo by photo with <strong>RAW appearance</strong>. <strong>Classic strength</strong> sets how far to go from one to the other.</li>
+<li><strong>Natural and Punchy are gone.</strong> Your photos in Natural, the starting render of earlier versions, move to <strong>Linear</strong>, and those in Punchy move to <strong>Classic</strong>. Their settings stay, but they look different: check a photo you have already delivered before you export it again.</li>
+</ul>
+<h3>RAW photos</h3>
+<ul>
+<li><strong>Cleaner grays and skies</strong>: the large patches of color seen on a wall, a sky or a gray background, mostly when you brightened the photo or at high sensitivity, are removed as soon as the photo opens. The noise reduction sliders stay at 0.</li>
+<li><strong>Finer detail</strong>: thin edges and tight textures (fabric, bricks, branches) are more precise, without the jagged look they had in places.</li>
+<li><strong>Color fringes of the lens</strong>: the red, green or purple edge along outlines, stronger towards the borders of the photo, is measured on each photo and removed as soon as it opens. The lens no longer has to be recognized. In <strong>Lens Correction</strong>, the <strong>Chromatic aberration</strong> box turns it off.</li>
+<li><strong>Fujifilm X-Trans, more neutral edges</strong>: thin lines and black and white edges show less green or magenta tint at 100%.</li>
+<li><strong>Isolated bright dots</strong>: photosites that stay lit, common with medium format and long exposures, are corrected automatically.</li>
+<li><strong>Faster exports</strong>, most of all with Fujifilm X-Trans sensors.</li>
+<li><strong>Sharpness of variants</strong>: when a RAW photo has several variants, those whose sharpening you had not set yourself could be shown and exported without the default sharpening; this is fixed, and if you delivered several variants of the same photo, check them and export again any that look too soft.</li>
+<li><strong>Sensor Mono</strong>: a Fujifilm X-Trans photo, or a negative, that had received this black-and-white setting from another photo or from a style could not be exported; this is fixed.</li>
+<li><strong>Sharpness of ChromaLux packages</strong> (.clx and .clxp): a package made from a RAW photo now keeps the default sharpening of all its variants. In a package made before this version, the sharpening <strong>Amount</strong> may have stayed at 0: check it, and raise it if the photo looks too soft.</li>
+<li><strong>A single sharpening control copied</strong>, the Radius for instance, to RAW photos that are not open no longer sets their Amount back to 0. A style, or a preset of the Detail tool, saved with the default sharpening keeps it too, including in <strong>Next Capture Adjustments</strong>.</li>
+<li><strong>Photos you have already adjusted</strong> keep their settings, but their fine detail looks slightly different at 100%. Very bright tones and colored lights change too, at every size: see below.</li>
+<li><strong>New RAW formats</strong>: Olympus and OM System (ORF), Pentax (PEF), Hasselblad (3FR and FFF), Leica (RWL), Nikon Coolpix (NRW), and older Panasonic and Leica cameras (RAW).</li>
+<li><strong>Colors of recent cameras</strong>: photos from the Nikon Z5 II, Z50 II and P1100, Fujifilm X-E5 and GFX100RF, OM System OM-3, Canon PowerShot V1, Panasonic TZ95D and three Phase One cameras opened with dull colors; they now have their own.</li>
+<li><strong>Phase One and Leaf Credo backs</strong>: some files opened too dark, by one stop and sometimes more, because ChromaLux ignored part of the ISO you had chosen. It now takes it into account as the photo opens. The <strong>Camera compensation</strong> box shows it and lets you remove it.</li>
+<li><strong>Black-and-white cameras</strong>: photos from the Leica M Monochrom cameras and the Pentax K-3 III Monochrome opened green; they are now neutral gray.</li>
+<li><strong>RAW files open faster</strong>: Nikon, Sony, Canon CR3 and CR2, Fujifilm, Phase One, Hasselblad, Olympus, OM System, Panasonic, Leica, Pentax and Ricoh files are read faster, especially with lossless compression.</li>
+<li><strong>Compressed Nikon files</strong>: small dark dots could appear in the burnt areas of some files. This is fixed.</li>
+<li><strong>White line on the right or bottom edge</strong>: some RAW photos showed one, a pixel wide, in their preview and Fast JPEG, or on screen when the crop touched that edge. It is gone.</li>
+<li><strong>Painted masks, AI selections and the lasso</strong>: they stay on the subject when you crop, straighten, mirror or rotate the photo, or correct its perspective. Cropping after the mask shifted it, and <strong>Hair, Skin, Clothes AI</strong> or the lasso landed beside the subject on a photo that was already cropped. Your existing masks look as they did: if one of them is shifted, make it again.</li>
+<li><strong>Red veil of painted masks</strong>: on a cropped photo it was drawn beside the real mask. It now covers it exactly.</li>
+<li><strong>High-resolution composite of the Panasonic S1R II</strong>: the 177-megapixel file opens.</li>
+<li><strong>RAW files that ChromaLux cannot develop yet</strong>, such as the small RAW of Nikon and Canon: you see the camera’s preview and a message says so, instead of an export that fails without a reason.</li>
+</ul>
+<h3>Lights and vivid colors</h3>
+<ul>
+<li><strong>Windows, clouds and sunlit foreheads</strong>: in a RAW photo, very bright tones lose their color little by little as they get close to white, without the blue or pink band that could show there.</li>
+<li><strong>Black and white</strong>: windows, clouds and lamps keep their shape and rise to white. In a RAW photo, they used to stop at a flat light gray.</li>
+<li><strong>Blue lights</strong> (LEDs, signs, stage lights): they light the photo instead of darkening it. An object of a very deep blue, or a dusk sky in a photo balanced for lamps, can also get a little lighter.</li>
+<li><strong>Red, pink and orange lights</strong>: no more flat patch with a hard edge in the middle of a lamp or a sign, nor thin white line inside a pink or magenta lamp, on screen, in exports and in prints.</li>
+<li><strong>Over-exposed colored lamps, X-Trans sensors</strong>: they keep their color up to white, without a green hole or a gray patch, even when you lower the exposure. An over-exposed sky or skin also gets more of its color back.</li>
+<li><strong>JPEG, PNG and TIFF photos</strong>: an image you have not adjusted keeps its tones and colors exactly, on screen and in exports, as long as the output space can hold them. ChromaLux used to lighten its light tones a little and to alter its most vivid colors.</li>
+<li><strong>Brightening a JPEG, PNG or TIFF</strong>: when you raise the exposure, clouds and other light tones keep their shape instead of turning plain white.</li>
+<li><strong>Gamut mapping</strong>: the “Legacy” choice in Settings and “Historical” in export recipes are gone, because they now give the same picture as “Perceptual (SCS v1)”. Your settings and recipes stay valid.</li>
+<li><strong>Photos you have already adjusted</strong>, RAW as well as JPEG, PNG and TIFF, keep their settings, but their brightest tones and most vivid colors change. The difference shows most on lamps, signs and over-exposed windows, and in the light skies of a JPEG you had brightened. Before you export again a delivered photo that shows a strong light or a very vivid color, check it.</li>
+</ul>
+<h3>Color adjustments</h3>
+<ul>
+<li><strong>Adjustments that act the way the eye sees</strong>: the same move has the same effect on every hue, and on every skin, light or dark.</li>
+<li><strong>Vibrance</strong> now shows: it strengthens or softens quiet colors with equal force, whatever their hue. A photo where it is already set will look more colorful, or duller with a negative value.</li>
+<li><strong>Color sliders of black and white</strong>: they act like a filter in front of the lens. A moderate move no longer empties a face, a sky or foliage, which used to fall to black.</li>
+<li><strong>Hue and color rotation</strong>: an angle gives the same shift for every color, without making it more vivid or duller.</li>
+<li><strong>Color wheels</strong>: the force is the same all around the wheel. Red is a little weaker than before, cyan clearly stronger.</li>
+<li><strong>Masks and selections by color</strong>: they take as many neighboring colors on one side as on the other, and the eyedropper keeps the color you click.</li>
+<li><strong>Skin protection</strong>: it holds back skin before foliage.</li>
+<li><strong>Photos you have already adjusted</strong> with these tools look different. Check a black-and-white photo, a hue rotation or a strong Vibrance before you export again.</li>
+</ul>
+<h3>ChromaLux packages</h3>
+<ul>
+<li><strong>Pack as Package</strong> reads the package back before it moves the photo to the Trash: it must hold your latest settings, including those you change while it is being packed. If it does not, the photo stays where it is and ChromaLux tells you.</li>
+<li><strong>Packing two photos with the same name</strong> no longer replaces a package or a file already in the folder. When a RAW photo and a JPEG share their metadata, those of the RAW stay with it.</li>
+<li><strong>Unpack Package</strong> gives the photo back with its latest settings, its rating and its metadata. The package goes to the Trash only once the files have been checked.</li>
+<li><strong>Unpacking a package that has just been opened</strong> no longer leaves the package beside the photo.</li>
+<li><strong>Several packages selected</strong>: pasting settings, applying a style, cropping or rotating changes each of them. ChromaLux announced a success, but the packages did not change. If you did this with an earlier version, check those packages and do it again if needed.</li>
+<li><strong>Exporting a package with several variants</strong> gives the variant you chose, and one file for each. It was always the active variant: if you delivered several variants of the same package, check them.</li>
+<li><strong>Deleting a variant</strong> of a package no longer sends the whole package to the session Trash.</li>
+<li><strong>Without an output folder</strong>, a package is exported to the folder it is in. Likewise, <strong>Create Package</strong> used on a package puts the new one beside it.</li>
+<li><strong>The color labels and Finder tags</strong> of a package stay when you change its settings. They also follow the photo when you pack it and when you unpack it.</li>
+<li><strong>Copy Metadata</strong> used on the package you are viewing copies its own metadata. The copy was empty, and pasting it erased those of the other photos: if you did this with an earlier version, check all the metadata of those photos: title, description, keywords, copyright, credits…</li>
+<li><strong>Exporting a package</strong> as JPEG, TIFF or PNG, or using <strong>Create Package</strong> on a package, keeps its title, keywords, credits and rating: they were missing from the resulting files.</li>
+<li><strong>The rating, labels and keywords of a package</strong> show as soon as you pack it, and also when you receive it alone, without its .xmp file. They did not appear, and the rating or label you gave at that point could erase them.</li>
+<li><strong>The name and the albums of the photo</strong> are kept: a photo with a space or an accent in its name came out of the package as “original”, and a packed photo left its albums.</li>
+<li><strong>Renaming, moving or copying a package</strong> right after you adjust it takes your latest settings along: they could be left behind.</li>
+<li><strong>Opening several packages in quick succession</strong>: one of them could lose the files used to edit it, and its settings were no longer saved until it was opened again.</li>
+<li><strong>A package changed on another Mac while you are adjusting it</strong> keeps the settings of the other Mac. Exporting it or adding a variant could replace them with yours, without a word. ChromaLux tells you, and keeps yours aside on this Mac. Unpacking the package no longer erases them.</li>
+<li><strong>A package on a read-only disk</strong> opens without an error message as long as you do not change its settings.</li>
+<li><strong>Quitting right after you adjust several packages</strong> shows the progress of their saving. If one of them cannot be saved, ChromaLux tells you before it closes. Your settings stay on the Mac, and ChromaLux tries again the next time it opens.</li>
+<li><strong>Relaunch ChromaLux</strong>, in the Settings, does open the application again when your latest settings are still being saved: it closed and did not come back.</li>
+</ul>
+<h3>Depth of Field</h3>
+<ul>
+<li><strong>A blur closer to a real lens</strong>: it is computed in the light of the scene, before your adjustments. Small blurred lights become clean, even discs.</li>
+<li><strong>The module is no longer a work in progress</strong>: <strong>Work In Progress</strong> is gone from its title.</li>
+<li><strong>Color fringing</strong>, a new control, 0 by default: it edges blurred lights with green behind the focus and magenta in front. The Helios, Vintage and Anamorphic signatures add a little.</li>
+<li><strong>Distance markers</strong>: when the depth of an object is misjudged, drag a point onto it to give it the distance of another. Three sliders move the near, middle and far planes farther away or closer. The <strong>Markers</strong> icon is under the preview, to the right of <strong>Focus zone</strong>.</li>
+<li><strong>Intensity</strong> replaces the f-number: it is the size of the blur, from 6 to 100.</li>
+<li><strong>The picture follows the panel</strong>, before and after you apply.</li>
+<li><strong>Apply blur</strong> gives control back at once. The detailed depth map is computed afterwards, and an export waits for it.</li>
+<li><strong>Faster export</strong> of photos that carry this blur.</li>
+<li>The layer’s <strong>opacity</strong> doses the blur without changing its character: small lights keep their clean discs.</li>
+<li><strong>A new Relight SCS layer</strong> goes right under Depth of Field: its light is blurred with the photo. You can move it in the <strong>Layers</strong> panel.</li>
+<li><strong>Edges of vertical, square or very wide photos</strong>: a narrow band along one edge could be taken for a foreground and blurred wrongly. A photo without any depth layer or depth mask no longer has this flaw. The others keep their depth map: to remove the band, first delete the depth layers and depth masks saved on that photo, then create a new layer.</li>
+<li><strong>A brush, a masked adjustment or a Relight placed under the Depth of Field</strong> now blurs with the photo instead of keeping a sharp edge.</li>
+<li><strong>Your existing layers</strong> look slightly different. On a cropped photo the blur looks stronger, because it no longer depends on the crop. Before you export a delivered photo again, check this layer and lower its intensity if needed.</li>
+<li><strong>With a mask, or in a mode other than Normal</strong>, on a photo whose lens distortion is corrected: the blur follows the photo up to the corners, instead of sitting beside the subject. These layers look slightly different.</li>
+<li><strong>A photo saved with this version, then opened in an earlier one</strong>: the blur shows, without the correction of the distance markers or the <strong>Color fringing</strong>, which stay saved.</li>
+</ul>
+<h3>Relight SCS</h3>
+<ul>
+<li><strong>Studio light</strong>, a new source you place around the subject: angle, height, distance, size, temperature. It casts shadows and reflections on the person and takes the light already in the photo into account. A new layer starts with it; <strong>Sculpt</strong>, <strong>Diffuse</strong> and <strong>Rim light</strong> are still there.</li>
+<li><strong>Five areas to tick</strong>: face, hair, skin, clothes and objects, instead of one area at a time.</li>
+<li><strong>Colors true to every skin</strong>: a colored light blends with the light of the photo as a gel would, with the studio light as with the brushes.</li>
+<li><strong>Hair, beards and edges</strong>: the background seen between the strands is no longer lit, and the bright line along the edges is much fainter. In fine hair, the light fades with the strands instead of stopping at a sharp edge.</li>
+<li><strong>A more compact panel</strong>: the preview stays in view while you adjust, each slider takes one line, and three groups fold away, <strong>Lamp</strong>, <strong>Color</strong> and <strong>Contour and mask</strong>.</li>
+<li><strong>The picture follows the panel</strong> as soon as the layer exists, and <strong>Apply</strong> no longer waits for a detailed map.</li>
+<li><strong>Photo with a corrected lens</strong>: the light stays on the subject up to the edges of the picture. It used to shift a little with the distortion correction.</li>
+<li><strong>The module is no longer experimental</strong>: <strong>Experimental Preview</strong> is gone from its title.</li>
+<li><strong>Your existing layers</strong> keep their sources, their settings and their corrected masks, but <strong>they look different</strong>: the photo is analyzed again when it opens, in a few seconds. Some parts can be lighter, darker or more modeled. Before you export a delivered photo again, check its Relight SCS layer.</li>
+<li><strong>Going back to an earlier version</strong>: a photo whose Relight SCS layer was saved with this version cannot be exported there, and its preview is missing. The layer is kept: the photo exports again here, with nothing to redo.</li>
+</ul>
+<h3>Vignette</h3>
+<ul>
+<li><strong>New vignette</strong>: a gradual loss of light with no visible transition, which follows the crop. You centre it by hand in the picture, or on the subject.</li>
+<li><strong>Your existing vignettes</strong> do not change. In the module, <strong>Use the new vignette</strong> moves them to the new one.</li>
+</ul>
+<h3>Layers</h3>
+<ul>
+<li><strong>AI selections are named after what they select</strong>: <strong>Whole Person AI</strong>, <strong>Hair, Skin, Clothes AI</strong> (the former AI Selection Brush), <strong>Object AI</strong> and <strong>Background AI</strong> sit together in the Masking menu.</li>
+<li><strong>Object AI works with nothing to install</strong>: click a flower, a car or a product, and ChromaLux selects the object when it stands out from the scene. Until now it needed a downloaded model.</li>
+<li><strong>See the selection before you click</strong>: with <strong>Whole Person AI</strong>, <strong>Object AI</strong> and <strong>Background AI</strong>, the area a click would take turns blue under the pointer, and what is already selected turns orange.</li>
+<li><strong>Layers that ChromaLux cannot read</strong>, because they come from a later version or from a missing module: they stay saved with the photo, and the <strong>Layers</strong> panel says so. They could be erased, at times as soon as the photo opened. Until it can read them, ChromaLux adds no adjustment layer to that photo and refuses to export or print it without them. The <strong>Layers</strong> panel offers to delete them, and <strong>Undo</strong> restores them.</li>
+<li><strong>New Variant</strong> gives a variant without layers: made from a single photo, it took those of the variant you were leaving.</li>
+<li><strong>Deleting a variant together with another photo</strong> shown beside it removes both: the photo could stay, without any message.</li>
+<li><strong>Undoing a command given to several photos</strong> also gives the photo on screen the layers and masks it had before, and <strong>Redo</strong> changes them again: they stayed as the command had left them.</li>
+<li><strong>Undoing New Variant on several RAW photos</strong> removes all the new variants at once, even if you have already looked at them: the first Undo changed nothing, and the next ones failed.</li>
+</ul>
+<h3>Sliders, curves and wheels</h3>
+<ul>
+<li>The <strong>saturation</strong>, <strong>brightness</strong> and <strong>density</strong> sliders have a plain, quieter track again instead of a grey gradient. The color gradients (Temperature, Tint…) stay as they were.</li>
+<li>If the photo changes while you hold a slider, a curve, a level or a color wheel (arrow key, a tethered shot that arrives), the adjustment stays on <strong>the photo you started with</strong>: the rest of the drag could end up in the next photo.</li>
+<li>Likewise, if you change variant during that drag, the variant changes and <strong>the drag ends there</strong>.</li>
+<li>A slider you hold <strong>keeps following the mouse</strong> if another application comes to the front: it stopped, and the rest of the drag was lost.</li>
+<li><strong>Node editor</strong>: an added <strong>Tone</strong> tool now acts as strongly as the original one with the same settings; it was about half as strong. A photo that already has one will look different: check it.</li>
+</ul>
+<h3>Display</h3>
+<ul>
+<li><strong>Every Develop tab in view</strong>: the left column opens wide enough to show them all, and the Relight SCS tab is now named <strong>Relight</strong>. A width you have already set does not change.</li>
+<li><strong>A large JPEG or PNG photo seen whole</strong> keeps the same sharpness: some areas kept turning slightly sharper, then slightly softer.</li>
+<li><strong>Preview resolution</strong>: the <strong>Max dimension</strong> setting, in <strong>Settings &gt; Viewer</strong>, also gives the size of the developed previews saved with the session and that of <strong>FastJPEG</strong> exports. At 2,880 pixels, the starting value, nothing changes. If you choose a larger size, the previews are made again in the background; they then take more time and space.</li>
+<li><strong>Browser</strong>: the thumbnails of JPEG, PNG and TIFF photos show your adjustments.</li>
+<li><strong>Focus loupe</strong>: it finds the zone you picked again, looks for faces inside the crop and shows the centre of a photo without a face. It follows the exposure whenever your hand slows down.</li>
+</ul>
+<h3>Histogram</h3>
+<ul>
+<li><strong>A clearer vectorscope</strong>: hues are spread the way the eye perceives them, with six named colors on the circle and, for each one, the limit of the output space. A single line serves every skin, light or dark. Move the pointer over the photo: the color under it shows in the vectorscope. The gear lets you put red at the top or at the right. When the selected layer has a mask, only the pixels of the mask are in color; the <strong>Mask</strong> button goes back to the whole photo.</li>
+<li><strong>Comparing two photos</strong>: in the Browser, right-click a photo, then <strong>Pin as Reference</strong>. The <strong>A</strong> button that appears in the histogram, the vectorscope and the parade then shows its curves beside those of the current photo (<strong>B|A</strong>) or over them (<strong>A+B</strong>). The reference stays in place when you change photo, so you can match a whole series to it.</li>
+<li><strong>Scopes under the photo</strong>: <strong>View &gt; Panels &gt; Show Scopes</strong> (<strong>⌥⌘B</strong>), or the <strong>Scopes</strong> button in the toolbar, opens the vectorscope and the parade side by side under the viewer. They are hidden at first, and ChromaLux keeps their size.</li>
+<li>With a JPEG, PNG or TIFF photo, the histogram and the other scopes measure <strong>the whole image</strong>: at times they showed only a small part of it.</li>
+<li>Likewise, the print preview and the false color picture you export show the whole photo. <strong>Prints and contact sheets</strong> were not affected.</li>
+<li><strong>Parade</strong>: it keeps one scale, 0 to 1 (EV for Scene).</li>
+</ul>
+<h3>Double exposure</h3>
+<ul>
+<li><strong>Two photos of different sizes or orientations</strong> now combine correctly, RAW, JPEG or both: the first one gives the frame, the second is placed in it whole and centered, and the DNG has the framing of the preview. The window could open empty.</li>
+<li><strong>The position, rotation and scale of B</strong> apply the same way on screen and in the DNG, with any offset: between two RAWs of the same size, an offset of more than one pixel had no effect. A pair you have already registered may look different.</li>
+<li><strong>Thumbwheels</strong> set the position, rotation and scale of B: drag them, or scroll over them, and the picture follows. <strong>Shift</strong> makes the setting ten times finer, and a double-click resets it.</li>
+<li><strong>The thumbnails of A and B</strong> keep the shape of the photos: they were squeezed into a square.</li>
+<li><strong>The preview is as bright as the DNG</strong>: it used to be much darker. The <strong>Show Composite</strong> button brings the view back after <strong>Show A</strong> or <strong>Show B</strong>.</li>
+<li><strong>Swap Reference</strong> also swaps the names and thumbnails: <strong>Show A</strong> used to show the other photo.</li>
+</ul>
+<h3>Session Chart</h3>
+<ul>
+<li><strong>A new module, reserved for ChromaLux Pro</strong>: photograph a color chart under the light of the set, place its four corners, and ChromaLux reads the white balance, the exposure and the colors from it. Apply them to the selected photos, or to every next capture from the same camera.</li>
+<li>You can keep several lights in a session and switch between them. The color correction is offered only when it really brings the photo closer to the chart.</li>
+<li>The module is in <strong>Calibration</strong> and in tethered capture, below <strong>Next Capture Adjustments</strong>.</li>
+<li>It is <strong>still being tested</strong>, like <strong>Characterize a Camera</strong> and the <strong>Profile Editor</strong>: their titles say <strong>Experimental Preview</strong>. Tell us how they do with your chart and your camera.</li>
+</ul>
+<h3>Characterize a Camera</h3>
+<ul>
+<li><strong>A new module, reserved for ChromaLux Pro</strong>, in place of <strong>Colour (chart)</strong> in <strong>Calibration</strong>: photograph a 24-patch chart under each light you work with, and ChromaLux tells you whether your camera’s profile suits it.</li>
+<li>When a correction helps, it creates a corrected profile that you can make this camera’s default. Otherwise, it tells you there is nothing to gain.</li>
+<li>The module is most useful for cameras without a dedicated ChromaLux profile, especially under a warm light.</li>
+</ul>
+<h3>Brief</h3>
+<ul>
+<li><strong>Redesigned PDF report</strong>: the photo, its numbered zones and the instructions read together from the first page, with a header and numbered pages. The general brief comes first, and the references sit side by side.</li>
+<li><strong>Your logo in the header</strong>: choose it once in the Brief module, with <strong>PDF logo</strong>; it is printed on every page.</li>
+<li><strong>Hidden layers</strong>: the instructions of a hidden layer no longer appear in the PDF, and the numbers always match those on the photo.</li>
+<li><strong>Annotation tool left active</strong>: it no longer keeps the clicks when you move to another tool, for example to place the corners of a chart or take a measurement.</li>
+</ul>
+<h3>Print</h3>
+<ul>
+<li><strong>Crop marks</strong>: in the Print module, print fine lines at the four corners to cut straight, along the picture or around its border.</li>
+<li><strong>Border</strong>, white or black, in millimetres. The preview, the print and the export show the same page.</li>
+</ul>
+<h3>Tethered capture</h3>
+<ul>
+<li><strong>The photo appears sooner</strong>: while the RAW file is arriving, the viewer already shows the JPEG it contains. When the capture takes the settings of the photo on screen, and looks like it, this JPEG takes their colors.</li>
+<li><strong>Cable pulled during a burst</strong>: once it is plugged back in, ChromaLux receives the photos the camera has kept in memory. A Fujifilm body could lose them on connection or when Live View opened. Leave the camera on.</li>
+</ul>
+<h3>Taking over a Capture One session</h3>
+<ul>
+<li>The import now always goes through an export created in the <strong>Refractio</strong> application: export the session or catalog in Refractio, then choose <strong>File &gt; Import Refractio Export…</strong>. The command that read a Capture One session directly is gone.</li>
+<li>Sessions you have already imported do not change.</li>
+</ul>
+<h3>Speed and memory</h3>
+<ul>
+<li><strong>Faster exports</strong> to JPEG and TIFF, to several color spaces at once, and for panoramas and HDR merges. The Mac stays awake during this work.</li>
+<li><strong>Rating several hundred photos</strong> at once no longer blocks the window.</li>
+<li><strong>ChromaLux opens faster</strong>, straight on the last photo you were looking at: the first photo of the folder used to show first.</li>
+<li><strong>When you release a slider</strong> on a RAW photo, the final picture comes sooner and in one step.</li>
+<li><strong>The next photo shows sooner</strong>, above all when you go quickly through a folder of RAW photos.</li>
+<li><strong>When you move around a RAW photo at 100%</strong>, the picture fills in almost at once, without stops and starts.</li>
+<li><strong>When you drag a slider at 100%</strong>, the picture follows your hand much better: nearly twice as many frames per second on a 45-megapixel RAW.</li>
+<li><strong>The mask brush</strong> no longer pauses when you release it, even on a mask of several dozen strokes.</li>
+<li><strong>Renaming, copying or moving hundreds of photos</strong> takes much less time, and ChromaLux no longer has to analyze those photos a second time.</li>
+<li><strong>JPEG and TIFF photos</strong> you scroll through are now read only once.</li>
+<li><strong>The Focus Loupe</strong> moves to the face sooner, and on every RAW photo: some were never analyzed.</li>
+<li><strong>Exports and the Focus Loupe</strong> need less memory, and memory taken by another application no longer slows ChromaLux down.</li>
+<li><strong>When you are not touching anything</strong>, ChromaLux hardly uses the processor any more, even with <strong>False Color</strong> on or dozens of photos selected: the Mac runs cooler and its battery lasts longer.</li>
+<li><strong>ChromaLux Live</strong>: on the iPad, the grid shows sooner, and a zoom to 100% no longer waits for the photos nobody is looking at. The images sent for that zoom are about half the size, so they arrive sooner over Wi-Fi.</li>
+<li><strong>Depth, Depth of Field and Relight SCS</strong> are ready sooner: ChromaLux loads the depth model in the background after it opens. The first map could wait about twenty seconds after an installation.</li>
+<li><strong>Exporting a large selection</strong> no longer freezes the window: with 300 photos, it could stay frozen for several minutes before the first file.</li>
+<li><strong>Smoother adjustments</strong> while previews, scopes and saves are updated, including on retouched photos, for the opacity of layers and with Sync All.</li>
+<li><strong>Faster launch and a smaller application.</strong> Compressed TIFFs and JPEGs also open faster.</li>
+<li><strong>Previews on disk</strong>: in <strong>Preferences &gt; Viewer</strong>, you choose the space kept for them. Thumbnails go last.</li>
+<li><strong>A Mac that saves power or runs hot</strong>: ChromaLux prepares only the visible photos, and resumes the others afterwards.</li>
+<li><strong>At the first launch</strong>, the recorded previews are remade once.</li>
+</ul>
+<h3>Fixes</h3>
+<ul>
+<li><strong>First session</strong>: the application no longer stays on its launch screen after the session is created.</li>
+<li><strong>Color mask</strong>: adding a color mask in the <strong>Local</strong> tab, or choosing <strong>Mask 1</strong> in Color Balance, kept every setting of the photo from being saved until it was closed. This is fixed.</li>
+<li><strong>Changing the selected photos</strong> could, on rare occasions, close ChromaLux unexpectedly. Quitting could too, while the filtration of a print was being computed.</li>
+<li><strong>Soft Proof</strong> and <strong>Gamut Warning</strong>, in the <strong>Print</strong> module, act on the preview again: ticking them changed nothing.</li>
+<li><strong>The print preview</strong> of a RAW photo shows the developed photo. It could keep the camera’s own JPEG preview; the print itself was right.</li>
+<li><strong>Auto WB</strong> and <strong>Color Cast</strong> on a JPEG or a TIFF: the color is right as soon as the photo opens. It could keep the average of the previous photo until your first adjustment.</li>
+<li><strong>Exporting a DNG made by ChromaLux</strong> (HDR, Focus Stack, double exposure) works again: the export failed with the message “Export source analysis failed”.</li>
+<li><strong>Exporting a retouched photo</strong> you renamed, tagged in the Finder or copied works without opening it first: the export used to fail.</li>
+<li><strong>Two photos that swap names</strong> each keep their own settings when you undo, and their place in an open contact sheet.</li>
+<li><strong>After an import</strong>, with <strong>Open Collection</strong> set to <strong>Always</strong>, the first imported photo shows. A folder dropped on the window opens its first photo too.</li>
+<li><strong>Several retouched photos shown together</strong>, after being renamed, tagged or copied, all show their settings: only the active photo did.</li>
+<li><strong>False Color</strong>: the map stays complete when you move around an enlarged RAW photo.</li>
+<li><strong>Magenta specks in the whole view</strong>: a very small burnt light, such as a glint on a golden cross, turned magenta when a large RAW was shown whole. It stays white, as at 100%.</li>
+<li><strong>Panels up to date when you change photo</strong>: the <strong>Camera</strong> line, the <strong>RAW appearance</strong> and the text of <strong>Lens Correction</strong> always describe the active photo. They could keep those of the previous photo, with no effect on the picture.</li>
+<li><strong>Quitting</strong> works while the Double Exposure window or an HDR or panorama assembly is open.</li>
+<li><strong>Contact sheets</strong>: the page grows by one row at a time. A sheet too large to export is refused with a message, instead of losing photos.</li>
+<li><strong>Contact sheet with no open board</strong>: when you create the board from the question, your photos are added to it right away.</li>
+<li><strong>Print preview at 100%</strong>: it opens on the middle of the page, not on its white corner, and keeps its place when you change a setting.</li>
+<li><strong>After a high-efficiency NEF</strong>, a JPEG, TIFF or PNG no longer shows the “RAW decoding” line of the previous photo, and its highlight sliders are available again.</li>
+<li><strong>Assembled photo</strong>: looking at it no longer changes its settings.</li>
+<li><strong>False colours saved as PNG</strong> lie over the developed photo.</li>
+<li><strong>Paired Macs</strong>: two photos that exchange their names do so on both Macs.</li>
+<li><strong>“._” files</strong> of external disks no longer appear in All Images nor in smart albums.</li>
+<li><strong>Menu bar</strong>: it could stay empty after a floating module was opened or closed. It stays in place.</li>
+<li><strong>Next capture adjustments in RAW + JPEG</strong>: “Copy from Last” carried nothing over when the camera also sent a JPEG. The adjustments of the previous RAW are carried over.</li>
+<li><strong>Light and Dark themes</strong>: switching theme keeps every text readable, the Settings window included, and no longer holds the app up when the second viewer is open.</li>
+<li><strong>Saving during a backup</strong>: in rare cases, a rating or a keyword given while the session was being backed up could fail to be saved. This is fixed.</li>
+</ul>
+<h3>Updates</h3>
+<ul>
+<li><strong>To install this version</strong>, first stop <strong>ChromaLux Live</strong> sharing if it is on, then click <strong>Install and Relaunch</strong>. Later versions will not ask for it.</li>
+<li><strong>Install and Relaunch</strong> works while <strong>ChromaLux Live</strong> is sharing pictures: sharing stops, then ChromaLux relaunches up to date. The button did nothing, and you had to quit and reopen ChromaLux.</li>
+<li>During an export or a tethered session, a window says what the installation is waiting for and offers <strong>Wait</strong> or <strong>Install Now</strong>.</li>
+<li>The download's progress stays above ChromaLux again.</li>
+<li><strong>Check Now…</strong> closes Settings, which blocked the update window.</li>
+</ul>
+</body></html>
