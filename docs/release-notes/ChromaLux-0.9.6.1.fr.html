@@ -1,0 +1,93 @@
+<!-- sparkle-sign-warning:
+IMPORTANT: This file was signed by Sparkle. Any modifications to this file requires updating signatures in appcasts that reference this file! This will involve re-running generate_appcast or sign_update.
+-->
+<!DOCTYPE html>
+<html lang="fr"><head><meta charset="utf-8"><title>ChromaLux 0.9.6.1 — notes de mise à jour</title><style>body{font:13px -apple-system,sans-serif;margin:12px 16px;line-height:1.45}h2{font-size:15px}h3{font-size:13px}</style></head>
+<body>
+<p>Vos photos, sessions, réglages et préréglages restent en place. Les aperçus de vos RAW se renouvellent une fois, en arrière-plan, au fil de vos sessions.</p>
+<h3>Réglages en direct</h3>
+<ul>
+<li><strong>Une image nette pendant que vous réglez</strong> : en faisant glisser un curseur, la photo garde sa netteté, en vue ajustée comme au zoom. Clarté, Netteté, Texture et Structure se jugent pendant le geste.</li>
+<li><strong>Pas de saut au relâchement</strong> : l’image affichée pendant le geste correspond à celle qui reste ensuite.</li>
+<li><strong>Plus fluide au zoom</strong> : pendant le geste, ChromaLux ne calcule que la partie visible de la photo.</li>
+<li><strong>Balance des blancs en rendu Classique</strong> : la dominante est plus régulière. Les gris moyens ne se colorent plus à l’excès, et les tons clairs suivent mieux la température choisie. Les gris légèrement teintés de vos RAW en Classique paraissent un peu plus neutres.</li>
+<li><strong>À la réouverture d’un RAW</strong>, l’aperçu correspond à l’image recalculée : la photo ne change plus au premier réglage.</li>
+</ul>
+<h3>Retouche</h3>
+<ul>
+<li><strong>L’activité Retouche</strong> réunit les corrections, le portrait, les vêtements, la profondeur de champ et Relight, en cinq onglets sous l’histogramme.</li>
+<li><strong>Vêtements</strong>, nouveau module en préversion expérimentale : atténuez les plis, uniformisez une couleur, changez-la, densifiez un noir ou neutralisez un blanc. Cliquez sur <strong>Détecter les vêtements</strong> pour commencer.</li>
+<li><strong>Yeux, lèvres et dents</strong> : l’iris, les lèvres et les dents ont leurs réglages, à côté du blanc de l’œil. Vous pouvez régler un seul œil.</li>
+<li><strong>Rides et sillons</strong> : deux curseurs adoucissent les fines lignes et les plis du visage en gardant le grain de la peau. Sur un portrait déjà analysé, cliquez sur <strong>Réanalyser</strong>.</li>
+<li><strong>Des zones qui ne se mélangent plus</strong> : cheveux, sourcils et peau sont séparés, et le front est pris en entier.</li>
+<li><strong>Retoucher dans Photoshop ou un autre éditeur</strong>, en préversion expérimentale : sélectionnez une zone, ouvrez-la à la taille réelle et en 16 bits, retouchez, enregistrez. La retouche revient sur un calque, et vous pouvez rouvrir le document plus tard. Vous pouvez supprimer l’arrière-plan pour alléger le document : les parties transparentes laissent voir la photo, bords fondus compris. Le bouton est dans <strong>Outils de correction</strong>.</li>
+<li><strong>IA générative avec Photoshop</strong>, en préversion expérimentale : peignez un masque, écrivez ce que vous voulez y mettre, continuez à travailler. ChromaLux garde vos essais dans le calque. Il faut Photoshop et un compte Adobe : la zone masquée et ce qui l’entoure sont envoyées à Adobe, et chaque demande utilise vos crédits. Avec certains modèles, le contour de la zone peut se voir.</li>
+<li><strong>IA générative avec votre propre ComfyUI</strong>, en préversion expérimentale : la même zone peut être remplie par un modèle installé sur ce Mac ou sur un autre ordinateur de votre réseau, sans compte ni crédits. Donnez son adresse dans <strong>Réglages &gt; IA générative</strong> et cliquez sur <strong>Tester</strong>. La zone masquée et ce qui l’entoure partent vers l’ordinateur que vous avez choisi, seulement quand vous le demandez. Lisez la licence du modèle avant un travail professionnel.</li>
+<li><strong>Accorder à la photo</strong> : les couleurs et la position d’une image créée s’alignent sur la photo qui l’entoure. Décochez la case pour revoir l’image telle que le modèle l’a rendue.</li>
+<li><strong>Deux places pour ces calques</strong> : <strong>Sous les réglages</strong>, pour que tout reste modifiable, ou <strong>Sur la photo gradée</strong>, pour retoucher la photo telle que vous l’avez développée, juste avant le film et le grain. La liste des calques montre où chacun se trouve, et signale ceux qui sont à refaire après un changement de réglages.</li>
+<li><strong>Tout dans un seul fichier</strong> : un paquet ChromaLux (<code>.clx</code>) réunit le RAW intact, ses variantes, son étalonnage et sa retouche, y compris les images venues d’un autre éditeur et leur document de travail. Vous livrez ou archivez un fichier, et la retouche se reprend sur un autre Mac.</li>
+</ul>
+<h3>Relight</h3>
+<ul>
+<li><strong>Éclairez un objet</strong> : un flacon, une statue ou un jouet, avec sa <strong>Matière</strong> (mat, satiné ou brillant). Si la photo en montre plusieurs, choisissez-les par leurs vignettes, un par un ou tous ensemble.</li>
+<li><strong>Boîte à lumière et bande lumineuse</strong> s’ajoutent à la lampe ronde.</li>
+<li><strong>Éclairage d’origine</strong> baisse la lumière de la photo sur le sujet, pour que vos lampes le modèlent davantage.</li>
+</ul>
+<h3>Masques et corrections</h3>
+<ul>
+<li><strong>Une barre au bas de la photo</strong> réunit les outils de masque ou de correction et leurs réglages. Elle s’efface pendant un trait, et se déplace par sa poignée. <code>⌥⇧⌘T</code> la cache.</li>
+<li><strong>Sélection rectangulaire et sélection ovale</strong>, nouveaux outils de masque : un geste suffit pour choisir une zone, la déplacer ou la redimensionner.</li>
+<li><strong>Contour</strong>, nouvel outil de masque : poussez le bord d’une sélection IA, d’un lasso ou d’un masque au pinceau, ou redessinez-en une partie. Le bord s’accroche aux contours de la photo.</li>
+<li><strong>Tablette graphique</strong> : la pression du stylet règle la taille ou l’opacité, pour les masques comme pour les corrections, et le bout gomme efface. Vos choix sont dans <strong>Réglages &gt; Édition &gt; Stylet</strong>.</li>
+<li><strong>Des miniatures dans la liste des calques</strong> : ce que chaque calque modifie, et son masque en noir et blanc.</li>
+<li><strong>Pupitre TourBox (Elite et NEO)</strong> : <strong>Raccourcis clavier</strong> installe en un clic une touche par commande, pour les curseurs, le pinceau, le zoom et le tri. Une molette tournée s’annule en une fois.</li>
+<li>Le cercle du pinceau montre sa taille avant le premier trait.</li>
+<li><strong>Annuler et Rétablir</strong> gardent le pinceau, la gomme ou la sélection en main : vous continuez à peindre après <code>⌘Z</code>.</li>
+</ul>
+<h3>Trouver un module, retrouver une photo</h3>
+<ul>
+<li><strong>Rechercher un module ou un réglage</strong> : <code>⌘K</code> ou la loupe de la barre d’activités. Tapez le début d’un nom, ChromaLux ouvre le module et l’encadre.</li>
+<li><strong>Retrouver une sélection</strong> : collez la liste de noms ou de numéros reçue d’un client, ou déposez le dossier de JPEG qu’il a choisis. ChromaLux retrouve les photos dans la session et en fait un album. Dans <strong>Fichier ▸ Retrouver une sélection…</strong>.</li>
+</ul>
+<h3>Planche contact</h3>
+<ul>
+<li><strong>Planche libre</strong> : posez les photos où vous voulez sur la page, à la taille, à l’angle et dans l’ordre que vous voulez, avec des repères d’alignement. Choisissez <strong>Libre</strong> en haut du panneau.</li>
+<li><strong>Mettre à jour la planche</strong> enregistre la planche ouverte, et non une copie.</li>
+</ul>
+<h3>Fichiers pris en charge</h3>
+<ul>
+<li><strong>DNG déjà dématricés</strong> : le ProRAW d’un iPhone, ou un panorama enregistré en DNG par un autre logiciel, se développe comme un RAW. Les DNG comprimés en JPEG XL ne sont pas pris en charge.</li>
+<li><strong>FITS en couleur</strong> : un fichier à trois plans s’ouvre en couleur, et ses vignettes suivent vos réglages.</li>
+<li><strong>Température des DNG</strong> : la valeur affichée en kelvins est plus juste, avec un écart habituel de 50 à 200 K. L’aspect de la photo telle que prise ne change pas.</li>
+</ul>
+<h3>Capture connectée</h3>
+<ul>
+<li><strong>Photographiez avec un iPhone ou un iPad branché par câble</strong> : cochez <strong>Photographier avec un iPhone ou un iPad</strong> dans le module <strong>Appareil</strong>. Chaque photo prise avec l’app Appareil photo arrive dans la session en une dizaine de secondes. ChromaLux ne copie que les photos prises pendant la séance et n’efface rien sur l’appareil.</li>
+<li>Une photo peut reprendre le nom d’une photo supprimée ou déplacée, par exemple quand vous remettez le compteur à 1.</li>
+</ul>
+<h3>Métadonnées IA</h3>
+<ul>
+<li><strong>LM Studio</strong> peut décrire vos photos, comme Ollama. Le programme peut tourner sur un autre ordinateur de votre réseau : ChromaLux vous le demande avant le premier envoi, puis lui envoie une petite copie de chaque photo, sans son nom. Une adresse sur Internet est refusée.</li>
+<li><strong>Approuver automatiquement</strong> : une case, décochée au départ, écrit les propositions sans relecture.</li>
+<li><strong>Décrire les photos à leur arrivée</strong> : cochez <strong>Métadonnées IA</strong> dans <strong>Après l’import</strong> ou dans <strong>Réglages de la prochaine capture</strong>. Les deux cases sont décochées au départ. Un titre, une description ou des mots-clés déjà présents sont conservés.</li>
+<li>L’analyse part de l’aperçu déjà enregistré quand il est à jour, et demande moins de travail à votre Mac.</li>
+</ul>
+<h3>Provenance des images</h3>
+<ul>
+<li><strong>À vérifier</strong> : ChromaLux garde désormais, par défaut, une empreinte des photos importées et des captures, pour retrouver l’original à partir d’un JPEG ou d’un recadrage. Le registre est chiffré et reste sur votre Mac. À l’arrivée de vos premières photos, ChromaLux vous invite à créer une clé de signature. Pour ne rien enregistrer, décochez <strong>Signer et créer une empreinte pour chaque nouvelle photo</strong> dans <strong>Réglages &gt; Général</strong>.</li>
+<li><strong>Un export signé déclare la retouche</strong> : retouche locale, montage, zone retouchée dans une autre application et partie créée par IA, sans vos réglages. Les montages peuvent maintenant être signés.</li>
+<li>La clé de signature s’exporte et s’importe pour signer avec la même clé sur un autre ordinateur.</li>
+</ul>
+<h3>Parade et affichage à plusieurs photos</h3>
+<ul>
+<li><strong>Trace lissée</strong> : une case des réglages de la <strong>Parade SCS</strong> allège la trace quand le bruit ou le grain l’épaissit. Les alertes lisent toujours chaque pixel.</li>
+<li>Avec plusieurs photos affichées, le nom, les étoiles et les couleurs au bas de la fenêtre suivent la photo sur laquelle vous cliquez.</li>
+</ul>
+<h3>Mises à jour et stabilité</h3>
+<ul>
+<li><strong>Recherche à chaque ouverture</strong> : si vous avez accepté la recherche automatique, ChromaLux cherche une nouvelle version chaque fois que vous l’ouvrez, puis une fois par heure au plus.</li>
+<li>ChromaLux pouvait rester bloqué quand vous le quittiez juste après une mesure de l’assistant DigiTek. C’est corrigé.</li>
+<li><strong>Importation</strong> : choisir un dossier pouvait bloquer la fenêtre, et la copie ne partait pas, tant que macOS attendait votre accord pour lire une autre carte. C’est corrigé.</li>
+<li>La vignette d’un NEF Nikon « haute efficacité » suit maintenant vos réglages.</li>
+</ul>
+</body></html>
