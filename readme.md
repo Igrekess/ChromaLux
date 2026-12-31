@@ -16,7 +16,7 @@ Jusqu’où laisser monter le bleu du soir ? Combien de lumière garder dans la 
 
 **Yan Senez** · Photographe, retoucheur, étalonneur et expert en traitement de l’image
 
-[Voir le film de 59 secondes](https://github.com/Igrekess/ChromaLux/releases/download/v0.9.5-beta/ChromaLux-59s.mp4) · [Feuilleter le dossier de présentation](https://github.com/Igrekess/ChromaLux/releases/download/v0.9.6.0/ChromaLux-Presentation-FR.pdf) · [Demander une démonstration](mailto:yan.senez@gmail.com)
+[Voir le film de 59 secondes](https://github.com/Igrekess/ChromaLux/releases/download/v0.9.5-beta/ChromaLux-59s.mp4) · [Feuilleter le dossier de présentation](https://github.com/Igrekess/ChromaLux/releases/download/v0.9.6.1/ChromaLux-Presentation-FR.pdf) · [Demander une démonstration](mailto:yan.senez@gmail.com)
 
 ### Une barque à Detroit, trois interprétations du même RAW
 
@@ -46,21 +46,23 @@ J’ai aussi photographié cette scène sur film 6 × 9. **[Déplacez le curseur
 
 ### Bêta privée sur Mac
 
-ChromaLux 0.9.6.0 fonctionne sur les Mac à puce Apple sous macOS 26 ou ultérieur. L’accès à l’application se fait sur invitation.
+ChromaLux 0.9.6.1 fonctionne sur les Mac à puce Apple sous macOS 26 ou ultérieur. L’accès à l’application se fait sur invitation.
 
 [Demander une démonstration](mailto:yan.senez@gmail.com) · [Comparer Standard et Pro](https://igrekess.github.io/ChromaLux/editions.html) · [Guides et ressources](https://igrekess.github.io/ChromaLux/telechargement.html)
 
-Le [pack Film Essentials](https://github.com/Igrekess/ChromaLux/releases/download/v0.9.6.0/ChromaLux-Film-Pack-Essentials-0.9.6.0.clpack) contient **78 pellicules et 15 papiers**. Son utilisation nécessite ChromaLux.
+Le [pack Film Essentials](https://github.com/Igrekess/ChromaLux/releases/download/v0.9.6.1/ChromaLux-Film-Pack-Essentials-0.9.6.1.clpack) contient **78 pellicules et 15 papiers**. Son utilisation nécessite ChromaLux.
 
-### Nouveautés de la 0.9.6.0
+### Nouveautés de la 0.9.6.1
 
-- **[Deux rendus de départ](https://igrekess.github.io/ChromaLux/application.html#new-start)** · Linéaire montre la lumière du capteur sans courbe, pour construire vous-même le contraste. Classique donne une photo déjà prête à montrer : tons moyens plus clairs, noirs plus denses, couleurs un peu plus présentes. Au premier lancement, ChromaLux montre la même photo dans les deux rendus, et vous choisissez.
-- **[Profondeur de champ](https://igrekess.github.io/ChromaLux/application.html#new-dof)** · Floutez l’arrière-plan après la prise de vue : les petites lumières deviennent des disques nets et réguliers. Réglez la zone de netteté, la taille du flou et la signature de l’objectif. Si la distance d’un objet est mal estimée, un repère la corrige. La profondeur est estimée sur votre Mac ; rien n’est envoyé en ligne.
-- **[Relight](https://igrekess.github.io/ChromaLux/application.html#new-relight)** · Placez une lampe de studio autour d’une personne après la prise de vue : angle, hauteur, distance, taille et température. Elle porte des ombres et des reflets, et tient compte de la lumière déjà présente. Visage, cheveux, peau, vêtements et objets se cochent séparément. L’éclairage reste un calque modifiable.
+- **[Une image nette pendant le réglage](https://igrekess.github.io/ChromaLux/application.html#new-gesture)** · Faites glisser un curseur : la photo garde sa netteté, en vue ajustée comme au zoom, et ne change pas quand vous le relâchez. Clarté, Netteté et Texture se jugent pendant le geste.
+- **[L’activité Retouche](https://igrekess.github.io/ChromaLux/application.html#new-retouching)** · Corrections, portrait, vêtements, profondeur de champ et Relight se suivent en cinq onglets, sous l’histogramme.
+- **[Retoucher dans votre éditeur](https://igrekess.github.io/ChromaLux/application.html#new-editor)** · Tracez un rectangle, un ovale ou un masque : cette partie de la photo s’ouvre dans Photoshop ou dans un autre éditeur, à sa taille réelle et en 16 bits. À chaque enregistrement, la retouche revient sur un calque, sous vos réglages pour que tout reste modifiable, ou sur la photo gradée, juste avant le film et le grain.
+- **[IA générative, avec Photoshop ou ComfyUI](https://igrekess.github.io/ChromaLux/application.html#new-generative)** · Peignez un masque, écrivez ce que vous voulez y mettre et continuez à travailler. Vos essais restent dans le calque, accordés aux couleurs de la photo. La zone masquée et ce qui l’entoure partent chez Adobe, où chaque demande utilise vos crédits, ou vers votre propre ComfyUI, sur ce Mac ou un autre ordinateur, sans compte ni crédits.
+- **[Tout dans un seul fichier](https://igrekess.github.io/ChromaLux/application.html#new-package)** · Un paquet ChromaLux réunit le RAW intact, ses variantes, son étalonnage et sa retouche, y compris le document de votre éditeur. Vous livrez ou archivez un fichier, et le travail reprend sur un autre Mac.
 
-[Toutes les nouveautés](documentation_utilisateur/ChromaLux-0.9.6.0.md)
+[Toutes les nouveautés](documentation_utilisateur/ChromaLux-0.9.6.1.md)
 
-[Guide illustré 0.9.6.0](documentation_utilisateur/Guide-utilisateur-ChromaLux-FR.pdf) · [Recette Portrait doux](https://github.com/Igrekess/ChromaLux/releases/download/v0.9.6.0/Portrait-doux.clsnodes) · [Signaler un problème](https://github.com/Igrekess/ChromaLux/issues/new/choose)
+[Guide illustré 0.9.6.1](documentation_utilisateur/Guide-utilisateur-ChromaLux-FR.pdf) · [Recette Portrait doux](https://github.com/Igrekess/ChromaLux/releases/download/v0.9.6.1/Portrait-doux.clsnodes) · [Signaler un problème](https://github.com/Igrekess/ChromaLux/issues/new/choose)
 
 Les signalements sont publics. Retirez photos privées, données clients, chemins personnels et numéros de série.
 
@@ -74,7 +76,7 @@ How deep should the evening blue become? How much light should I keep in the win
 
 **Yan Senez** · Photographer, retoucher, colourist and image processing expert
 
-[Explore the website](https://igrekess.github.io/ChromaLux/en/) · [Watch the 59-second film](https://github.com/Igrekess/ChromaLux/releases/download/v0.9.5-beta/ChromaLux-59s.mp4) · [Presentation PDF](https://github.com/Igrekess/ChromaLux/releases/download/v0.9.6.0/ChromaLux-Presentation-EN.pdf) · [Arrange a demo](mailto:yan.senez@gmail.com)
+[Explore the website](https://igrekess.github.io/ChromaLux/en/) · [Watch the 59-second film](https://github.com/Igrekess/ChromaLux/releases/download/v0.9.5-beta/ChromaLux-59s.mp4) · [Presentation PDF](https://github.com/Igrekess/ChromaLux/releases/download/v0.9.6.1/ChromaLux-Presentation-EN.pdf) · [Arrange a demo](mailto:yan.senez@gmail.com)
 
 ### One boat in Detroit, three readings of the same RAW
 
@@ -104,27 +106,29 @@ I also shot this scene on 6 × 9 film. **[Drag the divider across the boat](http
 
 ### Private beta for Mac
 
-ChromaLux 0.9.6.0 runs on Apple silicon Macs with macOS 26 or later. Access to the application is by invitation only.
+ChromaLux 0.9.6.1 runs on Apple silicon Macs with macOS 26 or later. Access to the application is by invitation only.
 
 [Arrange a demo](mailto:yan.senez@gmail.com) · [Compare Standard and Pro](https://igrekess.github.io/ChromaLux/en/editions.html) · [Guides and resources](https://igrekess.github.io/ChromaLux/en/telechargement.html)
 
-[Film Essentials](https://github.com/Igrekess/ChromaLux/releases/download/v0.9.6.0/ChromaLux-Film-Pack-Essentials-0.9.6.0.clpack) includes **78 film stocks and 15 papers**. The pack requires ChromaLux.
+[Film Essentials](https://github.com/Igrekess/ChromaLux/releases/download/v0.9.6.1/ChromaLux-Film-Pack-Essentials-0.9.6.1.clpack) includes **78 film stocks and 15 papers**. The pack requires ChromaLux.
 
-### New in 0.9.6.0
+### New in 0.9.6.1
 
-- **[Two starting renders](https://igrekess.github.io/ChromaLux/en/application.html#new-start)** · Linear shows the light of the sensor without a curve, so that you build the contrast yourself. Classic gives a photograph that is ready to show: lighter midtones, denser blacks, slightly richer colours. At first launch, ChromaLux shows the same photograph in both renders, and you choose.
-- **[Depth of Field](https://igrekess.github.io/ChromaLux/en/application.html#new-dof)** · Blur the background after the shoot: small lights become clean, even discs. Set the focus zone, the size of the blur and the signature of the lens. When the distance of an object is misjudged, a marker corrects it. Depth is estimated on your Mac; nothing is sent online.
-- **[Relight](https://igrekess.github.io/ChromaLux/en/application.html#new-relight)** · Place a studio light around a person after the shoot: angle, height, distance, size and temperature. It casts shadows and reflections, and takes the light already in the photograph into account. Face, hair, skin, clothes and objects are ticked separately. The lighting stays an editable layer.
+- **[A sharp picture while you adjust](https://igrekess.github.io/ChromaLux/en/application.html#new-gesture)** · Drag a slider: the photograph stays sharp, fitted to the window or zoomed in, and does not change when you let go. Clarity, Sharpening and Texture can be judged during the move.
+- **[The Retouch activity](https://igrekess.github.io/ChromaLux/en/application.html#new-retouching)** · Corrections, portrait, clothes, depth of field and Relight follow one another in five tabs, under the histogram.
+- **[Retouch in your own editor](https://igrekess.github.io/ChromaLux/en/application.html#new-editor)** · Draw a rectangle, an oval or a mask: that part of the photograph opens in Photoshop or another editor, at full size and in 16 bits. Each time you save, the retouch comes back on a layer, below your settings so that everything stays editable, or on the graded photograph, just before the film and its grain.
+- **[Generative AI, with Photoshop or ComfyUI](https://igrekess.github.io/ChromaLux/en/application.html#new-generative)** · Paint a mask, write what you want there and keep working. Your tries stay in the layer, matched to the colours of the photograph. The masked area and its surroundings go to Adobe, where each request uses your credits, or to your own ComfyUI, on this Mac or another computer, with no account and no credits.
+- **[Everything in one file](https://igrekess.github.io/ChromaLux/en/application.html#new-package)** · A ChromaLux package holds the untouched RAW file, its variants, its grading and its retouching, including the document of your editor. You deliver or archive one file, and the work goes on from another Mac.
 
-[Everything new](documentation_utilisateur/ChromaLux-0.9.6.0.md)
+[Everything new](documentation_utilisateur/ChromaLux-0.9.6.1.md)
 
-[Illustrated guide 0.9.6.0](documentation_utilisateur/ChromaLux-User-Guide-EN.pdf) · [Portrait doux recipe](https://github.com/Igrekess/ChromaLux/releases/download/v0.9.6.0/Portrait-doux.clsnodes) · [Report an issue](https://github.com/Igrekess/ChromaLux/issues/new/choose)
+[Illustrated guide 0.9.6.1](documentation_utilisateur/ChromaLux-User-Guide-EN.pdf) · [Portrait doux recipe](https://github.com/Igrekess/ChromaLux/releases/download/v0.9.6.1/Portrait-doux.clsnodes) · [Report an issue](https://github.com/Igrekess/ChromaLux/issues/new/choose)
 
 Issues are public. Omit private photographs, client details, personal file paths and serial numbers.
 
 ---
 
-[Archive API 0.6.5](documentation_api/README.md) · [SHA-256](https://github.com/Igrekess/ChromaLux/releases/tag/v0.9.6.0) · [CDDL components](https://github.com/Igrekess/ChromaLux/releases/download/v0.9.6.0/ChromaLux-0.9.6.0-raw-codecs-CDDL-sources.tar.xz)
+[Archive API 0.6.5](documentation_api/README.md) · [SHA-256](https://github.com/Igrekess/ChromaLux/releases/tag/v0.9.6.1) · [CDDL components](https://github.com/Igrekess/ChromaLux/releases/download/v0.9.6.1/ChromaLux-0.9.6.1-raw-codecs-CDDL-sources.tar.xz)
 
 ChromaLux et photographies © Yan Senez. Logiciel propriétaire. Les licences des composants tiers accompagnent l’application. Film Essentials est distribué sous CC BY-SA 4.0. Certaines simulations présentées proviennent de versions antérieures du catalogue.
 
