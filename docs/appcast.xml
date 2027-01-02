@@ -7,6 +7,23 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
         <title>ChromaLux</title>
         <sparkle:bundleIdentifier>org.chromalux.ChromaLux</sparkle:bundleIdentifier>
         <item>
+            <title>0.9.6.2</title>
+            <pubDate>Sat, 02 Jan 2027 02:24:48 +0100</pubDate>
+            <sparkle:channel>testers</sparkle:channel>
+            <sparkle:version>0.9.6.2</sparkle:version>
+            <sparkle:shortVersionString>0.9.6.2</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <sparkle:releaseNotesLink sparkle:edSignature="B+sZmuIAUGIlhie7grNkitVoN/F7AaQjXjVj9z55cMifo0DDttFvhDBg/6QonEXak/oiB3zxToad5xHXw3VgAQ==" sparkle:length="12574">https://igrekess.github.io/ChromaLux/release-notes/ChromaLux-0.9.6.2.html</sparkle:releaseNotesLink>
+            <sparkle:releaseNotesLink xml:lang="fr" sparkle:edSignature="Uq52hVnZdEuRjEf2rZjp5W6jjXhfJRGP7bROuv0Gf20n2lnC+dZ9uKwLpI1zb7nc1/txObIBA+5DgGq4AFqNDQ==" sparkle:length="13888">https://igrekess.github.io/ChromaLux/release-notes/ChromaLux-0.9.6.2.fr.html</sparkle:releaseNotesLink>
+            <enclosure url="https://github.com/Igrekess/ChromaLux/releases/download/v0.9.6.2/ChromaLux-0.9.6.2.dmg" length="308583943" type="application/octet-stream" sparkle:edSignature="9lDIT1Nsbcqx71TUcGVZ95qEmp4aiuM6CcAgZlmj3zbfJ7FDd//nHkrKM5yVeLackioYEU1tnMXWgBDeqiPJDQ=="/>
+            <sparkle:deltas>
+                <enclosure url="https://github.com/Igrekess/ChromaLux/releases/download/v0.9.6.2/ChromaLux0.9.6.2-0.9.6.1.delta" sparkle:deltaFrom="0.9.6.1" length="8521418" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976496" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="rYObp7hF3RiRjT8bEakA2pZfH2KUyVDpUuVVy2L0E7sD+FbzknYXiZPFqe4nkCT5ui8KmU5jT0vuxZoOn+SfAQ=="/>
+                <enclosure url="https://github.com/Igrekess/ChromaLux/releases/download/v0.9.6.2/ChromaLux0.9.6.2-0.9.6.0.delta" sparkle:deltaFrom="0.9.6.0" length="22956138" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976496" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="pNgqZviS7X6CwOrHQO6H7dsQN22Ez9l5t4M1SVTt+TjXxpiCxiGp3wo6Uppm/nvTO1ZfJfWkSA8v1LmwbU/jDw=="/>
+                <enclosure url="https://github.com/Igrekess/ChromaLux/releases/download/v0.9.6.2/ChromaLux0.9.6.2-0.9.5.19.delta" sparkle:deltaFrom="0.9.5.19" length="30453970" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976496" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="K/pF2gfNh1dg8JJzn/K9Ywr/baL1L6CVLdkybUqqBolol5leJ05GR9NJGwBe8uZN6C/bZfoKSVUhttKjnAP1Cw=="/>
+            </sparkle:deltas>
+        </item>
+        <item>
             <title>0.9.6.1</title>
             <pubDate>Thu, 31 Dec 2026 15:21:00 +0100</pubDate>
             <sparkle:channel>testers</sparkle:channel>
@@ -40,21 +57,6 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
             </sparkle:deltas>
         </item>
         <item>
-            <title>0.9.5.19</title>
-            <pubDate>Thu, 24 Dec 2026 10:47:28 +0100</pubDate>
-            <sparkle:channel>testers</sparkle:channel>
-            <sparkle:version>0.9.5.19</sparkle:version>
-            <sparkle:shortVersionString>0.9.5.19</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <sparkle:releaseNotesLink sparkle:edSignature="Sj0iEL62n2G1fzevhk+49mmwBg0Nk9GrOpeemKvw3zd+DfQ/VLLF37mqgln/YuIRV+uLPKSKWy4NAzPhCsXTCg==" sparkle:length="12119">https://igrekess.github.io/ChromaLux/release-notes/ChromaLux-0.9.5.19.html</sparkle:releaseNotesLink>
-            <sparkle:releaseNotesLink xml:lang="fr" sparkle:edSignature="FTAv0VI5WSrW3b8VLCpxqrYijVvGUJ3jdefRRYp0ai7mt32p1ddH3piiw7SNnshNyPqvQav9srR4TjrOOrweBg==" sparkle:length="13784">https://igrekess.github.io/ChromaLux/release-notes/ChromaLux-0.9.5.19.fr.html</sparkle:releaseNotesLink>
-            <enclosure url="https://github.com/Igrekess/ChromaLux/releases/download/v0.9.5.19/ChromaLux-0.9.5.19.dmg" length="381189063" type="application/octet-stream" sparkle:edSignature="L/A+b4QRfJ41PAtOyeVAGTqS5d2moERUST/8q1rDAC+bHXoy3jI7ri60oPI7M5OEODr20wp3wupdkMA5tNMnCg=="/>
-            <sparkle:deltas>
-                <enclosure url="https://github.com/Igrekess/ChromaLux/releases/download/v0.9.5.19/ChromaLux0.9.5.19-0.9.5.18.delta" sparkle:deltaFrom="0.9.5.18" length="4308958" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976496" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="8vpWJa2EQZ8CyoFpA1WV+8hjRcrf4k3yFJX3t/aUfeTQUSjgFmDJyFoWQb4F9bVjItF74WqfRMMntrOGE9h7Dg=="/>
-            </sparkle:deltas>
-        </item>
-        <item>
             <title>0.9.5.17</title>
             <pubDate>Mon, 21 Dec 2026 00:07:51 +0100</pubDate>
             <sparkle:channel>internal</sparkle:channel>
@@ -69,6 +71,6 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     </channel>
 </rss>
 <!-- sparkle-signatures:
-edSignature: rqW0TP4KO7YD59Y4B3I+ei5xredt9AJV/YrOBlzCaO4UiMdp6dk+Q9Wfof0gbl1v2zuTWbz7OGaZ2C82r5XhCw==
-length: 8521
+edSignature: YeuDNLeChSSHcbVrBqmKa9doPViKSkwqaka3rcVLJiUsIgVEFPB/oAtlRJcBxYohTqoK6+k+CJVwgvrJneRJDg==
+length: 9358
 -->
